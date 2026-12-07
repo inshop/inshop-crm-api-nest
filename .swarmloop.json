@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dockerfile": ".swarmloop/Dockerfile",
+  "setup": "if [ -f package.json ]; then npm ci; fi",
+  "cache": [
+    "/home/sandbox/.npm",
+    "/home/sandbox/.cache/composer",
+    "/home/sandbox/.cache/ms-playwright"
+  ],
+  "design": {
+    "approval": "planner"
+  }
+}

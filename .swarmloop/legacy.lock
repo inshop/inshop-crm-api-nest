@@ -1,0 +1,5 @@
+# Legacy repositories pinned for the parity run environment; the Dockerfile sources this file and nothing else holds these values.
+LEGACY_API_URL=https://github.com/inshop/inshop-crm-api.git
+LEGACY_API_SHA=052966f5f2fdb89024fcdb857c9e3ed46d5cab68
+LEGACY_ADMIN_URL=https://github.com/inshop/inshop-crm-admin.git
+LEGACY_ADMIN_SHA=bc135443b13e096dbef917e8562cf325d5e99009
