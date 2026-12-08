@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients/{id}.{_format}"
+    ],
+    "test": "read as group Demo [P:api:GET /clients/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Client",
+      "@id": "/clients/1",
+      "@type": "Client",
+      "addresses": [
+        {
+          "@id": "/addresses/50",
+          "@type": "Address",
+          "apartment": "145",
+          "building": "9",
+          "city": "North Carolanne",
+          "comment": "Sophia Lang MD",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Thailand",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "2022 Sigurd Extension Suite 805\nPort Yadira, DE 26597",
+          "id": 50,
+          "isActive": true,
+          "postCode": "94400",
+          "region": "358 Sporer Walk\nEnricomouth, AR 55644-1126",
+          "street": "8794 VonRueden Ramp Apt. 328",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/40",
+          "@type": "Address",
+          "apartment": "199",
+          "building": "164",
+          "city": "Chesterfort",
+          "comment": "Millie Dickinson",
+          "country": {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "157 Kathryn Green Suite 475\nNew Salmaland, MS 98929-5842",
+          "id": 40,
+          "isActive": true,
+          "postCode": "70076-6434",
+          "region": "3609 Alexys Forks Suite 500\nNew Adolf, GA 50947",
+          "street": "554 Rae Ville",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/26",
+          "@type": "Address",
+          "apartment": "65",
+          "building": "87",
+          "city": "West Adelaland",
+          "comment": "Alexzander Nienow",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "8548 Von Views Suite 546\nLake Rooseveltville, CT 55489",
+          "id": 26,
+          "isActive": true,
+          "postCode": "34149-0115",
+          "region": "7638 Enrique Gateway\nNorth Lexishire, FL 54189-0233",
+          "street": "51442 Bartoletti Trail",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/13",
+          "@type": "Address",
+          "apartment": "175",
+          "building": "169",
+          "city": "Baumbachland",
+          "comment": "Antonietta Hudson",
+          "country": {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "25761 Lamar Way\nAdamton, CO 68668-0455",
+          "id": 13,
+          "isActive": true,
+          "postCode": "58674",
+          "region": "37806 Everette Views Apt. 787\nSouth Aditya, CA 04767",
+          "street": "21750 Koss Prairie",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "contacts": [
+        {
+          "@id": "/contacts/2",
+          "@type": "Contact",
+          "contactType": {
+            "@id": "/contact_types/2",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mobile",
+            "updatedAt": "2018-06-16T11:56:39+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 2,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "angus02@rogahn.com"
+        },
+        {
+          "@id": "/contacts/1",
+          "@type": "Contact",
+          "contactType": {
+            "@id": "/contact_types/1",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:28+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Phone",
+            "updatedAt": "2018-06-16T11:56:28+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "+1.619.817.5189"
+        }
+      ],
+      "createdAt": "2024-01-10T19:29:32+00:00",
+      "createdBy": null,
+      "description": "Impedit quo sit deserunt error necessitatibus nulla saepe. Ut quibusdam nihil recusandae esse. Eligendi non fugit omnis recusandae tempore id enim.",
+      "id": 1,
+      "isActive": true,
+      "labels": [],
+      "name": "Ashly Smitham",
+      "projects": [
+        {
+          "@id": "/projects/3",
+          "@type": "Project",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 3,
+          "isActive": true,
+          "name": "Pat Lebsack MD",
+          "status": {
+            "@id": "/project_statuses/1",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:46:22+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "Open",
+            "updatedAt": "2018-06-17T10:46:22+00:00",
+            "updatedBy": "admin"
+          },
+          "type": {
+            "@id": "/project_types/1",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "Internal",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/2",
+          "@type": "Project",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 2,
+          "isActive": true,
+          "name": "Dulce Metz DDS",
+          "status": {
+            "@id": "/project_statuses/1",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:46:22+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "Open",
+            "updatedAt": "2018-06-17T10:46:22+00:00",
+            "updatedBy": "admin"
+          },
+          "type": {
+            "@id": "/project_types/2",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "External",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/1",
+          "@type": "Project",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Kamille Lemke",
+          "status": {
+            "@id": "/project_statuses/1",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:46:22+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "Open",
+            "updatedAt": "2018-06-17T10:46:22+00:00",
+            "updatedBy": "admin"
+          },
+          "type": {
+            "@id": "/project_types/2",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "External",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null,
+      "username": "christelle.renner@yahoo.com"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
