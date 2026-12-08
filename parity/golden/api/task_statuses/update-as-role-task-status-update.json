@@ -1,0 +1,53 @@
+{
+  "database": {
+    "count": 6,
+    "history": [
+      {
+        "action": "update",
+        "data": "a:1:{s:4:\"name\";s:7:\"Renamed\";}",
+        "id": 434,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\TaskStatus",
+        "object_id": "5",
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "task_status": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "id": 5,
+        "is_active": true,
+        "name": "Renamed",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /task_statuses/{id}.{_format}"
+    ],
+    "test": "update as ROLE_TASK_STATUS_UPDATE [P:api:PUT /task_statuses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/TaskStatus",
+      "@id": "/task_statuses/5",
+      "@type": "TaskStatus",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "id": 5,
+      "isActive": true,
+      "name": "Renamed",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

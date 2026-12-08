@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /tasks.{_format}"
+    ],
+    "test": "filter createdAt[strictly_before]=2024-01-15T10%3A00%3A00%2B00%3A00 as Demo [P:api:GET /tasks.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Task",
+      "@id": "/tasks",
+      "@type": "hydra:Collection",
+      "hydra:member": [],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "deadline[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.name",
+            "required": false,
+            "variable": "project.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.client.name",
+            "required": false,
+            "variable": "project.client.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "assignee.name",
+            "required": false,
+            "variable": "assignee.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "order[status.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.name",
+            "required": false,
+            "variable": "order[project.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "project.client.name",
+            "required": false,
+            "variable": "order[project.client.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "assignee.name",
+            "required": false,
+            "variable": "order[assignee.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "timeEstimated",
+            "required": false,
+            "variable": "order[timeEstimated]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "timeSpent",
+            "required": false,
+            "variable": "order[timeSpent]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "deadline",
+            "required": false,
+            "variable": "order[deadline]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/tasks{?deadline[before],deadline[strictly_before],deadline[after],deadline[strictly_after],createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],status.id,status.id[],project.name,project.client.name,assignee.name,name,order[id],order[status.id],order[project.name],order[project.client.name],order[assignee.name],order[name],order[timeEstimated],order[timeSpent],order[deadline],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 0,
+      "hydra:view": {
+        "@id": "/tasks?createdAt%5Bstrictly_before%5D=2024-01-15T10%3A00%3A00%2B00%3A00&itemsPerPage=5",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "task_status": [
+      {
+        "created_at": "2018-06-17T09:06:06",
+        "created_by": "admin",
+        "id": 1,
+        "is_active": true,
+        "name": "To do",
+        "updated_at": "2018-06-17T09:06:06",
+        "updated_by": "admin"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /task_statuses/{id}.{_format}"
+    ],
+    "test": "no token PUT item [P:api:PUT /task_statuses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "JWT Token not found"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

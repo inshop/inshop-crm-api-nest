@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /project_types/{id}.{_format}"
+    ],
+    "test": "bad token GET item [P:api:GET /project_types/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

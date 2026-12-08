@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /tasks/{id}.{_format}"
+    ],
+    "test": "bad token GET item [P:api:GET /tasks/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

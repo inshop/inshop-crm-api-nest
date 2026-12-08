@@ -1,0 +1,100 @@
+{
+  "database": {
+    "count": 96,
+    "history": [],
+    "task": [
+      {
+        "assignee_id": 1,
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "deadline": "2024-01-15",
+        "description": "Made by the parity suite",
+        "google_event_id": null,
+        "id": 91,
+        "is_active": true,
+        "name": "Created",
+        "project_id": 1,
+        "status_id": 1,
+        "time_estimated": 180,
+        "time_spent": 120,
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /tasks/{id}.{_format}"
+    ],
+    "test": "update without a status as Demo [P:api:PUT /tasks/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Task",
+      "@id": "/tasks/91",
+      "@type": "Task",
+      "assignee": {
+        "@id": "/users/1",
+        "@type": "User",
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "email": "demo",
+        "id": 1,
+        "isActive": true,
+        "name": "Roxanne Doyle",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null,
+        "username": "demo"
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "deadline": "2024-01-15T00:00:00+00:00",
+      "description": "Made by the parity suite",
+      "id": 91,
+      "isActive": true,
+      "name": "Created",
+      "project": {
+        "@id": "/projects/1",
+        "@type": "Project",
+        "client": {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "createdAt": "2024-01-10T19:29:32+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Ashly Smitham",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Kamille Lemke",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "status": {
+        "@id": "/task_statuses/1",
+        "@type": "TaskStatus",
+        "createdAt": "2018-06-17T09:06:06+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "To do",
+        "updatedAt": "2018-06-17T09:06:06+00:00",
+        "updatedBy": "admin"
+      },
+      "timeEstimated": 3,
+      "timeSpent": 2,
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

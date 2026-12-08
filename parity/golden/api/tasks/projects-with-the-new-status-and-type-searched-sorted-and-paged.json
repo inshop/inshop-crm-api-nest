@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /projects.{_format}"
+    ],
+    "test": "projects with the new status and type, searched, sorted and paged [P:api:GET /projects.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Project",
+      "@id": "/projects",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/projects/31",
+          "@type": "Project",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "description": null,
+          "documents": [],
+          "id": 31,
+          "isActive": true,
+          "name": "Scenario project",
+          "status": {
+            "@id": "/project_statuses/4",
+            "@type": "ProjectStatus",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": "1",
+            "id": 4,
+            "isActive": true,
+            "name": "Scenario status",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": "1"
+          },
+          "tasks": [
+            {
+              "@id": "/tasks/92",
+              "@type": "Task",
+              "assignee": null,
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": "1",
+              "deadline": "2024-01-16T00:00:00+00:00",
+              "description": null,
+              "id": 92,
+              "isActive": true,
+              "name": "Scenario task 2024-01-16",
+              "status": {
+                "@id": "/task_statuses/4",
+                "@type": "TaskStatus",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": "1",
+                "id": 4,
+                "isActive": true,
+                "name": "Scenario task status",
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": "1"
+              },
+              "timeEstimated": 0,
+              "timeSpent": 0,
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": "1"
+            },
+            {
+              "@id": "/tasks/91",
+              "@type": "Task",
+              "assignee": null,
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": "1",
+              "deadline": "2024-01-14T00:00:00+00:00",
+              "description": null,
+              "id": 91,
+              "isActive": true,
+              "name": "Scenario task 2024-01-14",
+              "status": {
+                "@id": "/task_statuses/4",
+                "@type": "TaskStatus",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": "1",
+                "id": 4,
+                "isActive": true,
+                "name": "Scenario task status",
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": "1"
+              },
+              "timeEstimated": 0,
+              "timeSpent": 0,
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": "1"
+            }
+          ],
+          "type": {
+            "@id": "/project_types/4",
+            "@type": "ProjectType",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": "1",
+            "id": 4,
+            "isActive": true,
+            "name": "Scenario type",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": "1"
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "status.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "type.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "type.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client.name",
+            "required": false,
+            "variable": "client.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "status.id",
+            "required": false,
+            "variable": "order[status.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "type.id",
+            "required": false,
+            "variable": "order[type.id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client.name",
+            "required": false,
+            "variable": "order[client.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/projects{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,status.id,status.id[],type.id,type.id[],client.name,order[id],order[name],order[status.id],order[type.id],order[client.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 1,
+      "hydra:view": {
+        "@id": "/projects?name=Scenario&status.id=4&type.id=4&order%5Bname%5D=asc&itemsPerPage=1",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

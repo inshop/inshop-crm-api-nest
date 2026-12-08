@@ -1,0 +1,26 @@
+{
+  "database": {
+    "count": 4,
+    "history": [],
+    "task_status": []
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /task_statuses/{id}.{_format}"
+    ],
+    "test": "delete an unknown id as Demo [P:api:DELETE /task_statuses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Not Found",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 404
+  }
+}

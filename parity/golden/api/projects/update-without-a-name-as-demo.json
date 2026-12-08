@@ -1,0 +1,82 @@
+{
+  "database": {
+    "count": 32,
+    "history": [],
+    "project": [
+      {
+        "client_id": 1,
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "description": "Made by the parity suite",
+        "id": 31,
+        "is_active": true,
+        "name": "Created",
+        "status_id": 1,
+        "type_id": 1,
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /projects/{id}.{_format}"
+    ],
+    "test": "update without a name as Demo [P:api:PUT /projects/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Project",
+      "@id": "/projects/31",
+      "@type": "Project",
+      "client": {
+        "@id": "/clients/1",
+        "@type": "Client",
+        "createdAt": "2024-01-10T19:29:32+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Ashly Smitham",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "description": "Made by the parity suite",
+      "documents": [],
+      "id": 31,
+      "isActive": true,
+      "name": "Created",
+      "status": {
+        "@id": "/project_statuses/1",
+        "@type": "ProjectStatus",
+        "createdAt": "2018-06-17T10:46:22+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "Open",
+        "updatedAt": "2018-06-17T10:46:22+00:00",
+        "updatedBy": "admin"
+      },
+      "tasks": [],
+      "type": {
+        "@id": "/project_types/1",
+        "@type": "ProjectType",
+        "createdAt": "2018-07-19T20:31:09+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "Internal",
+        "updatedAt": "2018-07-19T20:31:12+00:00",
+        "updatedBy": null
+      },
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

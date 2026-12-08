@@ -1,0 +1,25 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "project_type": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /project_types.{_format}"
+    ],
+    "test": "expired token POST collection [P:api:POST /project_types.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}
