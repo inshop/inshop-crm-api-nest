@@ -51,7 +51,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 | Folder            | Job                                                                                                   |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
 | `src/`            | The new API. `app.module.ts` is the one root module; `config/` holds the settings and their defaults. |
-| `parity/`         | The parity suite: recordings, stubs, the normaliser, golden files. Added by later tasks.              |
+| `parity/`         | The parity suite: recordings, stubs, the normaliser, golden files.                                    |
 | `docs/`           | Documents; `docs/PARITY.md` is the coverage list.                                                     |
 | `.swarmloop/`     | The environment image (`Dockerfile`) and the legacy repository pins (`legacy.lock`).                  |
 | `scripts/checks/` | The check scripts that are not an existing tool: structure, layers and smoke, with fixtures.          |
@@ -59,7 +59,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 
 ## Part 3: Processes
 
-No process has its own file yet. Each file under `architecture/` will describe one process and be linked here, one line each.
+- [Parity harness](architecture/parity-harness.md): how the legacy API starts on a fixed clock, how goldens are recorded, normalised and compared.
 
 ## Part 4: Decisions
 

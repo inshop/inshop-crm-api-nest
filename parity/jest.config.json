@@ -1,0 +1,19 @@
+{
+  "testEnvironment": "node",
+  "rootDir": "..",
+  "roots": ["<rootDir>/parity/api"],
+  "testMatch": ["<rootDir>/parity/api/**/*.spec.ts"],
+  "testPathIgnorePatterns": ["\\.unit\\.spec\\.ts$"],
+  "maxWorkers": 1,
+  "extensionsToTreatAsEsm": [".ts"],
+  "moduleNameMapper": { "^(\\.{1,2}/.*)\\.js$": "$1" },
+  "transform": {
+    "^(?!.*/suite-(setup|teardown)\\.ts$).+\\.ts$": [
+      "ts-jest",
+      { "useESM": true }
+    ]
+  },
+  "globalSetup": "<rootDir>/parity/harness/stack/suite-setup.ts",
+  "globalTeardown": "<rootDir>/parity/harness/stack/suite-teardown.ts",
+  "setupFilesAfterEnv": ["<rootDir>/parity/harness/stack/file-setup.ts"]
+}
