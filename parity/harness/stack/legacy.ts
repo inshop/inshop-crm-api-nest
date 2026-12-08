@@ -7,30 +7,11 @@ import {
 } from 'node:fs';
 import { join, resolve } from 'node:path';
 import type { ParitySettings } from '../settings.ts';
+import { parseDotenv } from './dotenv.ts';
 import { start } from './processes.ts';
 
 const FIXTURE_JWT_DIR = 'parity/fixtures/jwt';
-const DOTENV_LINE = /^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)$/;
-
-function unquote(raw: string): string {
-  const value = raw.trim();
-  const quote = value[0];
-  if ((quote === '"' || quote === "'") && value.endsWith(quote)) {
-    return value.slice(1, -1);
-  }
-  return value.replace(/\s+#.*$/, '');
-}
-
-function parseDotenv(text: string): Record<string, string> {
-  const values: Record<string, string> = {};
-  for (const line of text.split('\n')) {
-    const match = DOTENV_LINE.exec(line);
-    if (match?.[1] !== undefined && !line.trimStart().startsWith('#')) {
-      values[match[1]] = unquote(match[2] ?? '');
-    }
-  }
-  return values;
-}
+const WARMUP_LIMIT_MS = 60_000;
 
 /** The legacy app copy the stack runs: the legacy hard-codes its JWT keys under its own project dir. */
 function legacyAppDir(settings: ParitySettings): string {
@@ -174,4 +155,12 @@ export async function startLegacy(settings: ParitySettings): Promise<void> {
     settings,
     { port: settings.legacyPort },
   );
+  // The first sign-in builds the prod cache, the security firewall and the database connection, and
+  // outlasts a test's timeout, so a refused one is made here. It writes nothing.
+  await fetch(`http://127.0.0.1:${String(settings.legacyPort)}/login`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ username: 'demo', password: 'warm-up' }),
+    signal: AbortSignal.timeout(WARMUP_LIMIT_MS),
+  });
 }

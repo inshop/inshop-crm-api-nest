@@ -1,5 +1,5 @@
 import { readParitySettings } from '../settings.ts';
-import { clockEnv } from './clock.ts';
+import { clockEnv, clockInstant } from './clock.ts';
 
 describe('clockEnv', () => {
   const settings = readParitySettings({ PARITY_CLOCK: '2030-02-03 04:05:06' });
@@ -28,5 +28,11 @@ describe('clockEnv', () => {
     expect(env.FAKETIME).toBe('2030-02-03 04:05:06');
     expect(env.TZ).toBe('UTC');
     expect(env.LD_PRELOAD).toMatch(/libfaketime\.so\.1$/);
+  });
+
+  it('gives the fixed clock as a UTC instant', () => {
+    expect(clockInstant(settings).toISOString()).toBe(
+      '2030-02-03T04:05:06.000Z',
+    );
   });
 });

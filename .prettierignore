@@ -5,3 +5,4 @@ package-lock.json
 .swarmloop/
 parity/golden
 parity/fixtures
+/test-results
