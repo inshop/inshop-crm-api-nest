@@ -8,7 +8,12 @@ Every setting and its default is in `parity/harness/settings.ts` and listed in `
 
 ## Start
 
-`npm run parity:up` (`stack/up.ts`) starts PostgreSQL and restores the snapshot, starts the stubs, and for the legacy target php-fpm8.1 and nginx serving `/opt/legacy/api/public` (copied under `PARITY_RUN_DIR`, so `/opt/legacy` is never written; the copy links `templates` to `src/Resources/views`, because the legacy `twig.yaml` reads `templates/` while its mail views live in `src/Resources/views`, and without the link the remind-password mail cannot render). The legacy `.env` values plus the test settings (`DATABASE_URL`, the test JWT keypair in `parity/fixtures/jwt/`, `MAILER_DSN` on the mail stub) are built in `stack/legacy.ts`. `npm run parity:down` stops every process by its pid file.
+`npm run parity:up` (`stack/up.ts`) starts PostgreSQL and restores the snapshot, starts the stubs, and for the legacy target php-fpm8.1 and nginx serving `/opt/legacy/api/public` (copied under `PARITY_RUN_DIR`, so `/opt/legacy` is never written). The legacy `.env` values plus the test settings (`DATABASE_URL`, the test JWT keypair in `parity/fixtures/jwt/`, `MAILER_DSN` on the mail stub) are built in `stack/legacy.ts`. `npm run parity:down` stops every process by its pid file.
+
+The stack differs from the legacy's own setup in two places, both in `stack/legacy.ts`:
+
+- `APP_ENV=prod` and `APP_DEBUG=0`. `Dockerfile.php-fpm` builds on `FROM inshopgroup/docker-inshop-crm-api-php-fpm-prod:php8.1` and `Dockerfile.nginx` on `FROM inshopgroup/docker-inshop-crm-api-nginx-prod:latest`, so the legacy is served as production; its `.env` says `APP_ENV=dev`, whose profiler calls `uniqid()` and never returns on the frozen clock (every request hangs).
+- The legacy code is copied (`ADD ./ /var/www` in `Dockerfile.php-fpm`) into `PARITY_RUN_DIR/legacy-app`, and its JWT keys are the test keypair.
 
 Every process (PostgreSQL, php-fpm, nginx, every `php bin/console` call, the stubs) is started through `stack/processes.ts`, which adds the environment of `stack/clock.ts`: libfaketime freezes wall time at `PARITY_CLOCK`, so all of them run on the same fixed instant.
 
@@ -42,10 +47,20 @@ A test names the coverage-list rows it records in its title as `[P:<id>]`; recor
 
 Every outside service gets one stub under `parity/stubs/<service>/` that records into `PARITY_RUN_DIR`. The legacy code was searched (`composer.json`, `config/packages/*.yaml`, `src/`):
 
-| Service                                                     | Setting that points the legacy at it | Stub or reason                                                                                           |
-| ----------------------------------------------------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------- |
-| Mail (symfony/mailer, `EmailSender`)                        | `MAILER_DSN`                         | `parity/stubs/mail/`, an SMTP server on `PARITY_MAIL_PORT`; tests read it through `readMail()`           |
-| Messenger                                                   | none                                 | Not installed (no `messenger.yaml`); mail is sent synchronously, so `MESSENGER_TRANSPORT_DSN` is not set |
-| File storage (oneup/flysystem, vich uploader, liip imagine) | none                                 | Local adapter under the legacy `var/files`; no network                                                   |
-| HTTP clients, AWS SDK                                       | none                                 | Not in `composer.json`; the API makes no outside HTTP call                                               |
-| Database                                                    | `DATABASE_URL`                       | The parity PostgreSQL itself                                                                             |
+| Service                                                     | Setting that points the legacy at it                                   | Stub or reason                                                                                                                                                                    |
+| ----------------------------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Mail (symfony/mailer, `EmailSender`)                        | `MAILER_DSN`                                                           | `parity/stubs/mail/`, an SMTP server on `PARITY_MAIL_PORT`; tests read it through `readMail()`                                                                                    |
+| Messenger                                                   | none                                                                   | Not installed (no `messenger.yaml`); mail is sent synchronously, so `MESSENGER_TRANSPORT_DSN` is not set                                                                          |
+| File storage (oneup/flysystem, vich uploader, liip imagine) | none                                                                   | Local adapter under the legacy `var/files`; no network                                                                                                                            |
+| HTTP clients, AWS SDK                                       | none                                                                   | Not in `composer.json`; the API makes no outside HTTP call                                                                                                                        |
+| Google Calendar                                             | `GOOGLE_API_KEY`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` in `.env` | No stub: `google/apiclient` is not in `composer.json` and nothing in `src/` or `config/` calls Google; `User` (`google_*` columns) and `Task` (`google_event_id`) only store data |
+| Database                                                    | `DATABASE_URL`                                                         | The parity PostgreSQL itself                                                                                                                                                      |
+
+## Legacy defects recorded as they are
+
+A golden records what the legacy answers, defects included; the harness never patches the legacy to hide one.
+
+- **The legacy sends no mail.** `config/packages/twig.yaml` sets `default_path` to `%kernel.project_dir%/templates`, but the mail views are in `src/Resources/views/emails/`, there is no `templates/` directory, and neither Dockerfile adds one. `EmailSender` renders `emails/<name>` and Twig fails with `There are no registered paths for namespace "__main__"`, so the request answers 500 and no mail is sent. Two endpoints use `EmailSender` and are affected: the client remind-password endpoint (`api:POST /frontend/remind/password`, `ClientRemindPasswordCollectionController`, `remind.html.twig`) and the client signup endpoint (`api:POST /frontend/signup`, `ClientSignupPostCollectionController`, `signup.html.twig`).
+- The smoke golden `remind-password.json` records the 500 with its body normalised, the reset token row the request stored, and an empty `mail` (the stub's inbox). The signup endpoint is recorded by the task that records the auth area.
+- `MAILER_DSN` stays on the mail stub, so any mail the legacy did send would be recorded. That the stub records mail is proven by `parity/stubs/mail/server.unit.spec.ts`, which sends one through SMTP.
+- The harness adds no `templates` link to the legacy copy: that would record behaviour the legacy's own setup does not have.

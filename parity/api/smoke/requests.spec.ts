@@ -25,7 +25,15 @@ describe('smoke requests', () => {
       headers: JSON_HEADERS,
       body: JSON.stringify({ username: 'demo', password: 'demo' }),
     });
-    await matchesGolden('login [P:api:POST /login]', response);
+    // gesdinet stores the refresh token it issues: that row is the write's state.
+    const database = {
+      refresh_tokens: await query(
+        'SELECT id, refresh_token, username, valid::text AS valid FROM refresh_tokens ORDER BY id',
+      ),
+    };
+    await matchesGolden('login [P:api:POST /login]', response, {
+      database: database as Json,
+    });
   });
 
   it('collection as admin [P:api:GET /roles.{_format}]', async () => {

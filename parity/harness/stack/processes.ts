@@ -155,6 +155,11 @@ export async function stop(
   } catch {
     return;
   }
+  if (!Number.isInteger(pid) || pid <= 0) {
+    // an empty or damaged pid file must never signal pid 0, which is our own process group
+    rmSync(pidPath, { force: true });
+    return;
+  }
   try {
     process.kill(-pid, 'SIGTERM');
   } catch {

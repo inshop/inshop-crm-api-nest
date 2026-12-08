@@ -1,4 +1,14 @@
 {
+  "database": {
+    "refresh_tokens": [
+      {
+        "id": 1,
+        "refresh_token": "<refresh_token:1>",
+        "username": "1",
+        "valid": "2024-01-15 18:00:00"
+      }
+    ]
+  },
   "meta": {
     "rows": [
       "api:POST /login"
