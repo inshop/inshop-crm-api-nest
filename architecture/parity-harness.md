@@ -41,7 +41,7 @@ A test names the coverage-list rows it records in its title as `[P:<id>]`; recor
 
 ## Logins
 
-`auth/login.ts` has `loginAsUser`, `loginAsGroup` and `loginAsRole`, each a `POST /login` (json_login) that returns the JWT and the gesdinet refresh token, cached per test file. `auth/principals.ts` lists the fixture user (`demo`/`demo`), the group `Demo` and every role of `RoleFixtures`. For a group or role no fixture user holds, `auth/grant.ts` creates a user through SQL on the snapshot. `parity/api/smoke/logins.spec.ts` proves each principal gets a token on the legacy API.
+`auth/login.ts` has `loginAsUser`, `loginAsGroup` and `loginAsRole`, each a `POST /login` (json_login) that returns the JWT and the gesdinet refresh token, cached per test file. `auth/principals.ts` lists the fixture user (`demo`/`demo`), the group `Demo` and every role of `RoleFixtures`. For a group or role no fixture user holds, `auth/grant.ts` creates a user through SQL on the snapshot. `auth/single-role.ts` `loginAsOnlyRole` makes a group that holds only the given role and an active user in it, through SQL on the restored snapshot the same way for both targets (password hash copied from the fixture user), logs it in through `POST /login` and caches the login per test file. `parity/api/smoke/logins.spec.ts` proves each principal gets a token on the legacy API.
 
 ## Stubs
 
