@@ -1,0 +1,811 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /addresses.{_format}"
+    ],
+    "test": "list first page [P:api:GET /addresses.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/addresses",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/addresses/53",
+          "@type": "Address",
+          "apartment": null,
+          "building": "52",
+          "city": "Filled 52",
+          "client": {
+            "@id": "/clients/5",
+            "@type": "Client",
+            "createdAt": "2024-01-08T11:20:43+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Lazaro Spinka",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": null,
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "district": null,
+          "id": 53,
+          "isActive": true,
+          "postCode": null,
+          "region": null,
+          "street": "Filled street 52",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        },
+        {
+          "@id": "/addresses/52",
+          "@type": "Address",
+          "apartment": null,
+          "building": "51",
+          "city": "Filled 51",
+          "client": {
+            "@id": "/clients/5",
+            "@type": "Client",
+            "createdAt": "2024-01-08T11:20:43+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Lazaro Spinka",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": null,
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "district": null,
+          "id": 52,
+          "isActive": true,
+          "postCode": null,
+          "region": null,
+          "street": "Filled street 51",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        },
+        {
+          "@id": "/addresses/51",
+          "@type": "Address",
+          "apartment": null,
+          "building": "50",
+          "city": "Filled 50",
+          "client": {
+            "@id": "/clients/5",
+            "@type": "Client",
+            "createdAt": "2024-01-08T11:20:43+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Lazaro Spinka",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": null,
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "district": null,
+          "id": 51,
+          "isActive": true,
+          "postCode": null,
+          "region": null,
+          "street": "Filled street 50",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        },
+        {
+          "@id": "/addresses/50",
+          "@type": "Address",
+          "apartment": "145",
+          "building": "9",
+          "city": "North Carolanne",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Sophia Lang MD",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Thailand",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "2022 Sigurd Extension Suite 805\nPort Yadira, DE 26597",
+          "id": 50,
+          "isActive": true,
+          "postCode": "94400",
+          "region": "358 Sporer Walk\nEnricomouth, AR 55644-1126",
+          "street": "8794 VonRueden Ramp Apt. 328",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/49",
+          "@type": "Address",
+          "apartment": "56",
+          "building": "112",
+          "city": "Haleyside",
+          "client": {
+            "@id": "/clients/4",
+            "@type": "Client",
+            "createdAt": "2023-12-28T04:42:15+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Alysha Effertz",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Mary Pfeffer",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "79677 Cronin Turnpike Suite 573\nTremblaymouth, AR 67994",
+          "id": 49,
+          "isActive": true,
+          "postCode": "42729",
+          "region": "8154 Laurie Centers Apt. 337\nVandervorttown, MN 42142-6680",
+          "street": "96930 Chelsie Route Suite 201",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/48",
+          "@type": "Address",
+          "apartment": "50",
+          "building": "126",
+          "city": "Lake Karl",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Emily Crist",
+          "country": {
+            "@id": "/countries/2",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "45097 Vladimir Spur\nPort Astrid, KS 90201",
+          "id": 48,
+          "isActive": true,
+          "postCode": "72487-0179",
+          "region": "651 Nikolaus Squares\nKiehnville, MD 82568-6030",
+          "street": "6776 Beier Isle",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/47",
+          "@type": "Address",
+          "apartment": "46",
+          "building": "47",
+          "city": "West Cleoratown",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Jacinthe Fritsch",
+          "country": {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "812 Oberbrunner Garden\nHellermouth, NJ 16605-9864",
+          "id": 47,
+          "isActive": true,
+          "postCode": "18059",
+          "region": "274 Bechtelar Villages\nNew Anabel, NH 34514-0716",
+          "street": "544 Harris Ferry",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/46",
+          "@type": "Address",
+          "apartment": "7",
+          "building": "167",
+          "city": "East Lue",
+          "client": {
+            "@id": "/clients/4",
+            "@type": "Client",
+            "createdAt": "2023-12-28T04:42:15+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Alysha Effertz",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Prof. Ryder Little",
+          "country": {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "509 Farrell Inlet Suite 703\nMorrisstad, DE 34427",
+          "id": 46,
+          "isActive": true,
+          "postCode": "30637-3578",
+          "region": "75917 Elisabeth Turnpike Apt. 307\nJedediahton, KS 04602-1016",
+          "street": "672 Mohammad Drives Apt. 140",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/45",
+          "@type": "Address",
+          "apartment": "140",
+          "building": "28",
+          "city": "Port Kennedimouth",
+          "client": {
+            "@id": "/clients/2",
+            "@type": "Client",
+            "createdAt": "2024-01-01T09:52:35+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Alvena Dibbert",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Dr. Arely Morissette",
+          "country": {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "172 Irma View\nLake Ellenbury, IL 65195",
+          "id": 45,
+          "isActive": true,
+          "postCode": "60199",
+          "region": "23616 Willow Ways\nJasperfurt, VT 74977-0942",
+          "street": "74923 Stamm Cape",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/44",
+          "@type": "Address",
+          "apartment": "33",
+          "building": "120",
+          "city": "Morarbury",
+          "client": {
+            "@id": "/clients/5",
+            "@type": "Client",
+            "createdAt": "2024-01-08T11:20:43+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Lazaro Spinka",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Mrs. Jana Mraz",
+          "country": {
+            "@id": "/countries/2",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "937 Will Union\nEast Tyraport, PA 93873-5827",
+          "id": 44,
+          "isActive": true,
+          "postCode": "82029-0569",
+          "region": "9890 Maximus Spur Suite 518\nHammesville, CT 04871",
+          "street": "50316 Joan Course Apt. 487",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/43",
+          "@type": "Address",
+          "apartment": "7",
+          "building": "169",
+          "city": "Port Gaymouth",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Fabiola Gottlieb",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Thailand",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "351 Sawayn Parkway\nHahnhaven, CT 37196-9744",
+          "id": 43,
+          "isActive": true,
+          "postCode": "90456-9749",
+          "region": "16570 Reichert Summit\nSkilesbury, LA 31508",
+          "street": "1467 Hoppe Road",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/42",
+          "@type": "Address",
+          "apartment": "162",
+          "building": "48",
+          "city": "North Simeonmouth",
+          "client": {
+            "@id": "/clients/7",
+            "@type": "Client",
+            "createdAt": "2023-12-17T13:33:01+00:00",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "name": "Dane Ondricka",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Ashtyn Hagenes",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "444 Kessler Meadows\nPort Mary, MN 00079",
+          "id": 42,
+          "isActive": true,
+          "postCode": "77980",
+          "region": "949 Wintheiser Drive Apt. 023\nJodiehaven, NC 61745-5591",
+          "street": "4748 Otto Harbor Suite 749",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/41",
+          "@type": "Address",
+          "apartment": "108",
+          "building": "90",
+          "city": "South Letitia",
+          "client": {
+            "@id": "/clients/7",
+            "@type": "Client",
+            "createdAt": "2023-12-17T13:33:01+00:00",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "name": "Dane Ondricka",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Aliyah Hackett",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "5949 Johns Brooks\nZechariahchester, IN 32215",
+          "id": 41,
+          "isActive": true,
+          "postCode": "42126-9421",
+          "region": "3487 Upton Station\nOsbaldoland, MA 55989",
+          "street": "20208 Fredrick Knolls Apt. 875",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/40",
+          "@type": "Address",
+          "apartment": "199",
+          "building": "164",
+          "city": "Chesterfort",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Millie Dickinson",
+          "country": {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "157 Kathryn Green Suite 475\nNew Salmaland, MS 98929-5842",
+          "id": 40,
+          "isActive": true,
+          "postCode": "70076-6434",
+          "region": "3609 Alexys Forks Suite 500\nNew Adolf, GA 50947",
+          "street": "554 Rae Ville",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/39",
+          "@type": "Address",
+          "apartment": "127",
+          "building": "141",
+          "city": "East Brennan",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Sibyl Rogahn",
+          "country": {
+            "@id": "/countries/2",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "9969 Corbin Prairie Suite 444\nPadbergshire, MI 72434-1654",
+          "id": 39,
+          "isActive": true,
+          "postCode": "30844-0216",
+          "region": "38058 Hand Throughway\nPort Jalen, WV 59552-3627",
+          "street": "5429 Rico Orchard",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "postCode"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "country.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "region"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "district"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "street"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "building"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "apartment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "comment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "order[postCode]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "order[country.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "order[region]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "order[district]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "order[street]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "order[building]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "order[apartment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "order[comment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/addresses{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],postCode,country.name,region,district,street,building,apartment,comment,order[id],order[postCode],order[country.name],order[region],order[district],order[street],order[building],order[apartment],order[comment],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 53,
+      "hydra:view": {
+        "@id": "/addresses?itemsPerPage=15&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?itemsPerPage=15&page=1",
+        "hydra:last": "/addresses?itemsPerPage=15&page=4",
+        "hydra:next": "/addresses?itemsPerPage=15&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
