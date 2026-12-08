@@ -61,6 +61,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 ## Part 3: Processes
 
 - [Parity harness](architecture/parity-harness.md): how the legacy API starts on a fixed clock, how goldens are recorded, normalised and compared.
+- [Parity e2e](architecture/parity-e2e.md): how the legacy admin is served, how a screen state is captured, recorded and compared at two widths, and how a screen area adds its tests.
 - [Parity coverage](architecture/parity-coverage.md): how the coverage list is made, how a test records a row, and how the check works out each status and fails.
 
 ## Part 4: Decisions
@@ -74,3 +75,4 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 7. 2026-12-08: This base replaces task nest-base, whose branch could not get past environment setup.
 8. 2026-12-08: The project is ESM (`"type": "module"`) because the installed Nest packages are ES modules only; Jest runs in ESM mode for the same reason.
 9. 2026-12-08: A folder with only subfolders is exempt from the minimum of 3 files, and `parity/api`, `parity/e2e`, `parity/scenarios` and `parity/golden` are test and fixture folders the structure check skips, because a grouping folder is not a split of files and recorded tests and goldens are data. The parity suite's settings live in `parity/harness/settings.ts`, because `parity/` never imports `src/`.
+10. 2026-12-08: `@playwright/test` is pinned to the environment image's Playwright version, 1.65.2, so the Chromium the image installs is the one the tests drive.

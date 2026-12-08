@@ -13,6 +13,11 @@
     "rewriteRelativeImportExtensions": true,
     "noEmit": true
   },
-  "include": ["src/**/*", "parity/**/*", "scripts/**/*"],
+  "include": [
+    "src/**/*",
+    "parity/**/*",
+    "scripts/**/*",
+    "playwright.config.ts"
+  ],
   "exclude": ["scripts/checks/fixtures", "dist", "node_modules"]
 }

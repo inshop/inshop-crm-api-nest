@@ -7,6 +7,12 @@ export function targetBaseUrl(settings: ParitySettings): string {
     : settings.newUrl;
 }
 
+export function adminBaseUrl(settings: ParitySettings): string {
+  return settings.adminTarget === 'legacy'
+    ? `http://127.0.0.1:${String(settings.adminPort)}`
+    : settings.newAdminUrl;
+}
+
 export function targetDatabase(settings: ParitySettings): string {
   return settings.target === 'legacy'
     ? settings.legacyDatabase

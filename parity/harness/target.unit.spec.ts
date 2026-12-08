@@ -1,7 +1,12 @@
 import { createServer } from 'node:http';
 import type { Server } from 'node:http';
 import { readParitySettings } from './settings.ts';
-import { request, targetBaseUrl, targetDatabase } from './target.ts';
+import {
+  adminBaseUrl,
+  request,
+  targetBaseUrl,
+  targetDatabase,
+} from './target.ts';
 
 describe('target access', () => {
   const env = {
@@ -21,6 +26,22 @@ describe('target access', () => {
     const settings = readParitySettings({ ...env, PARITY_TARGET: 'new' });
     expect(targetBaseUrl(settings)).toBe('http://127.0.0.1:4123');
     expect(targetDatabase(settings)).toBe('new_db');
+  });
+
+  it('legacy picks its own admin URL', () => {
+    const settings = readParitySettings({
+      PARITY_ADMIN_TARGET: 'legacy',
+      PARITY_ADMIN_PORT: '8124',
+    });
+    expect(adminBaseUrl(settings)).toBe('http://127.0.0.1:8124');
+  });
+
+  it('new picks its own admin URL', () => {
+    const settings = readParitySettings({
+      PARITY_ADMIN_TARGET: 'new',
+      PARITY_NEW_ADMIN_URL: 'http://127.0.0.1:4124',
+    });
+    expect(adminBaseUrl(settings)).toBe('http://127.0.0.1:4124');
   });
 
   describe('request', () => {

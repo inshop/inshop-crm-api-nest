@@ -19,6 +19,8 @@
     "parity:snapshot": "node parity/harness/stack/snapshot.ts",
     "parity:api": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config parity/jest.config.json",
     "parity:record": "PARITY_MODE=record npm run parity:api",
+    "parity:e2e": "playwright test",
+    "parity:e2e:record": "PARITY_MODE=record npm run parity:e2e",
     "parity:routes": "node parity/coverage/dump.ts",
     "parity:coverage": "node parity/coverage/main.ts"
   },
@@ -38,6 +40,7 @@
   "devDependencies": {
     "@nestjs/cli": "^12.0.15",
     "@nestjs/testing": "^12.6.3",
+    "@playwright/test": "1.65.2",
     "@types/jest": "^30.0.0",
     "@types/smtp-server": "^3.5.13",
     "@types/supertest": "^7.2.1",

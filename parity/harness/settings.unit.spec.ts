@@ -16,6 +16,12 @@ describe('readParitySettings', () => {
     newUrl: 'http://127.0.0.1:3000',
     newDatabase: 'inshop_crm',
     goldenDir: 'parity/golden',
+    adminTarget: 'legacy',
+    legacyAdminDir: '/opt/legacy/admin',
+    legacyNodeBin: '/opt/node-legacy/bin',
+    adminPort: 8089,
+    newAdminUrl: 'http://127.0.0.1:3001',
+    screenshotTolerance: 0,
   };
 
   it('gives the defaults for an empty environment', () => {
@@ -43,6 +49,12 @@ describe('readParitySettings', () => {
         PARITY_NEW_URL: 'http://127.0.0.1:4000',
         PARITY_NEW_DATABASE: 'fresh',
         PARITY_GOLDEN_DIR: 'gold',
+        PARITY_ADMIN_TARGET: 'new',
+        PARITY_LEGACY_ADMIN_DIR: '/admin',
+        PARITY_LEGACY_NODE_BIN: '/node/bin',
+        PARITY_ADMIN_PORT: '9003',
+        PARITY_NEW_ADMIN_URL: 'http://127.0.0.1:4001',
+        PARITY_SCREENSHOT_TOLERANCE: '0.01',
       }),
     ).toEqual({
       target: 'new',
@@ -57,6 +69,12 @@ describe('readParitySettings', () => {
       newUrl: 'http://127.0.0.1:4000',
       newDatabase: 'fresh',
       goldenDir: 'gold',
+      adminTarget: 'new',
+      legacyAdminDir: '/admin',
+      legacyNodeBin: '/node/bin',
+      adminPort: 9003,
+      newAdminUrl: 'http://127.0.0.1:4001',
+      screenshotTolerance: 0.01,
     });
   });
 
@@ -70,6 +88,18 @@ describe('readParitySettings', () => {
     expect(() => readParitySettings({ PARITY_MODE: 'write' })).toThrow(
       'PARITY_MODE must be one of compare, record',
     );
+  });
+
+  it('throws on an invalid PARITY_ADMIN_TARGET', () => {
+    expect(() => readParitySettings({ PARITY_ADMIN_TARGET: 'old' })).toThrow(
+      'PARITY_ADMIN_TARGET must be one of legacy, new',
+    );
+  });
+
+  it('throws on an invalid PARITY_SCREENSHOT_TOLERANCE', () => {
+    expect(() =>
+      readParitySettings({ PARITY_SCREENSHOT_TOLERANCE: '2' }),
+    ).toThrow('PARITY_SCREENSHOT_TOLERANCE must be a number from 0 to 1');
   });
 
   it('throws on an invalid port', () => {

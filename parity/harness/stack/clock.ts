@@ -33,3 +33,8 @@ export function clockEnv(
     TZ: 'UTC',
   };
 }
+
+/** The fixed clock as one UTC instant, for the processes and the browser alike. */
+export function clockInstant(settings: ParitySettings): Date {
+  return new Date(`${settings.clock.replace(' ', 'T')}Z`);
+}

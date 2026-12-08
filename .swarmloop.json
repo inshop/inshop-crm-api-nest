@@ -22,6 +22,7 @@
     "npm run build",
     "npm run smoke",
     "npm run parity:api",
+    "npm run parity:e2e",
     "npm run parity:coverage"
   ]
 }
