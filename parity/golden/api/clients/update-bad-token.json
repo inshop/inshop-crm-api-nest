@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:PUT /clients/{id}.{_format}"
+    ],
+    "test": "update [P:api:PUT /clients/{id}.{_format}] bad token"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}
