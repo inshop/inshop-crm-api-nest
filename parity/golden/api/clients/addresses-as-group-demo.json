@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients/{id}/addresses.{_format}"
+    ],
+    "test": "addresses as group Demo [P:api:GET /clients/{id}/addresses.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/clients/1/addresses",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/addresses/50",
+          "@type": "Address",
+          "apartment": "145",
+          "building": "9",
+          "city": "North Carolanne",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Sophia Lang MD",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Thailand",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "2022 Sigurd Extension Suite 805\nPort Yadira, DE 26597",
+          "id": 50,
+          "isActive": true,
+          "postCode": "94400",
+          "region": "358 Sporer Walk\nEnricomouth, AR 55644-1126",
+          "street": "8794 VonRueden Ramp Apt. 328",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/40",
+          "@type": "Address",
+          "apartment": "199",
+          "building": "164",
+          "city": "Chesterfort",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Millie Dickinson",
+          "country": {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "157 Kathryn Green Suite 475\nNew Salmaland, MS 98929-5842",
+          "id": 40,
+          "isActive": true,
+          "postCode": "70076-6434",
+          "region": "3609 Alexys Forks Suite 500\nNew Adolf, GA 50947",
+          "street": "554 Rae Ville",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/26",
+          "@type": "Address",
+          "apartment": "65",
+          "building": "87",
+          "city": "West Adelaland",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Alexzander Nienow",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "8548 Von Views Suite 546\nLake Rooseveltville, CT 55489",
+          "id": 26,
+          "isActive": true,
+          "postCode": "34149-0115",
+          "region": "7638 Enrique Gateway\nNorth Lexishire, FL 54189-0233",
+          "street": "51442 Bartoletti Trail",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/13",
+          "@type": "Address",
+          "apartment": "175",
+          "building": "169",
+          "city": "Baumbachland",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "comment": "Antonietta Hudson",
+          "country": {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "25761 Lamar Way\nAdamton, CO 68668-0455",
+          "id": 13,
+          "isActive": true,
+          "postCode": "58674",
+          "region": "37806 Everette Views Apt. 787\nSouth Aditya, CA 04767",
+          "street": "21750 Koss Prairie",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "postCode"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "country.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "region"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "district"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "street"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "building"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "apartment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "comment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "order[postCode]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "order[country.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "order[region]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "order[district]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "order[street]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "order[building]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "order[apartment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "order[comment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/clients/1/addresses{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],postCode,country.name,region,district,street,building,apartment,comment,order[id],order[postCode],order[country.name],order[region],order[district],order[street],order[building],order[apartment],order[comment],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 4
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

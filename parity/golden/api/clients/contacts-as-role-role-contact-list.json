@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients/{id}/contacts.{_format}"
+    ],
+    "test": "contacts as role ROLE_CONTACT_LIST [P:api:GET /clients/{id}/contacts.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Contact",
+      "@id": "/clients/1/contacts",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/contacts/2",
+          "@type": "Contact",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "contactType": {
+            "@id": "/contact_types/2",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mobile",
+            "updatedAt": "2018-06-16T11:56:39+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 2,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "angus02@rogahn.com"
+        },
+        {
+          "@id": "/contacts/1",
+          "@type": "Contact",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "contactType": {
+            "@id": "/contact_types/1",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:28+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Phone",
+            "updatedAt": "2018-06-16T11:56:28+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "+1.619.817.5189"
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "value",
+            "required": false,
+            "variable": "value"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "contactType.name",
+            "required": false,
+            "variable": "contactType.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "value",
+            "required": false,
+            "variable": "order[value]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "contactType.name",
+            "required": false,
+            "variable": "order[contactType.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/clients/1/contacts{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],value,contactType.name,order[id],order[value],order[contactType.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 2
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

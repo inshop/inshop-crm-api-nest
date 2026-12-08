@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /contact_types.{_format}"
+    ],
+    "test": "list first page [P:api:GET /contact_types.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ContactType",
+      "@id": "/contact_types",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/contact_types/7",
+          "@type": "ContactType",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "id": 7,
+          "isActive": true,
+          "name": "Filled 6",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        },
+        {
+          "@id": "/contact_types/6",
+          "@type": "ContactType",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "id": 6,
+          "isActive": true,
+          "name": "Filled 5",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        },
+        {
+          "@id": "/contact_types/5",
+          "@type": "ContactType",
+          "createdAt": "2018-06-16T11:56:28+00:00",
+          "createdBy": null,
+          "id": 5,
+          "isActive": true,
+          "name": "WWW",
+          "updatedAt": "2018-06-16T11:56:28+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/contact_types{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 7,
+      "hydra:view": {
+        "@id": "/contact_types?itemsPerPage=3&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contact_types?itemsPerPage=3&page=1",
+        "hydra:last": "/contact_types?itemsPerPage=3&page=3",
+        "hydra:next": "/contact_types?itemsPerPage=3&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

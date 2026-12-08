@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "rows": [
+      "entity:Address",
+      "api:POST /addresses.{_format}",
+      "api:GET /addresses/{id}.{_format}",
+      "api:PUT /addresses/{id}.{_format}",
+      "api:DELETE /addresses/{id}.{_format}"
+    ],
+    "test": "flow read [P:entity:Address] [P:api:POST /addresses.{_format}] [P:api:GET /addresses/{id}.{_format}] [P:api:PUT /addresses/{id}.{_format}] [P:api:DELETE /addresses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/addresses/51",
+      "@type": "Address",
+      "apartment": null,
+      "building": "2",
+      "city": "Flowtown updated",
+      "client": {
+        "@id": "/clients/5",
+        "@type": "Client",
+        "createdAt": "2024-01-08T11:20:43+00:00",
+        "createdBy": null,
+        "id": 5,
+        "isActive": true,
+        "name": "Lazaro Spinka",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "comment": null,
+      "country": {
+        "@id": "/countries/4",
+        "@type": "Country",
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "id": 4,
+        "isActive": true,
+        "name": "Kazakhstan",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "district": null,
+      "id": 51,
+      "isActive": true,
+      "postCode": null,
+      "region": null,
+      "street": "Flow street updated",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

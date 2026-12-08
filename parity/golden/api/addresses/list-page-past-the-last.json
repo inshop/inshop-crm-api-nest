@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /addresses.{_format}"
+    ],
+    "test": "list page past the last [P:api:GET /addresses.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/addresses",
+      "@type": "hydra:Collection",
+      "hydra:member": [],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "postCode"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "country.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "region"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "district"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "street"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "building"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "apartment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "comment"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "postCode",
+            "required": false,
+            "variable": "order[postCode]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "country.name",
+            "required": false,
+            "variable": "order[country.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "region",
+            "required": false,
+            "variable": "order[region]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "district",
+            "required": false,
+            "variable": "order[district]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "street",
+            "required": false,
+            "variable": "order[street]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "building",
+            "required": false,
+            "variable": "order[building]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "apartment",
+            "required": false,
+            "variable": "order[apartment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "comment",
+            "required": false,
+            "variable": "order[comment]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/addresses{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],postCode,country.name,region,district,street,building,apartment,comment,order[id],order[postCode],order[country.name],order[region],order[district],order[street],order[building],order[apartment],order[comment],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 53,
+      "hydra:view": {
+        "@id": "/addresses?itemsPerPage=15&page=5",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/addresses?itemsPerPage=15&page=1",
+        "hydra:last": "/addresses?itemsPerPage=15&page=4",
+        "hydra:previous": "/addresses?itemsPerPage=15&page=4"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

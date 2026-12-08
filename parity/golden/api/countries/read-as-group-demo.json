@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /countries/{id}.{_format}"
+    ],
+    "test": "read as group Demo [P:api:GET /countries/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Country",
+      "@id": "/countries/1",
+      "@type": "Country",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "id": 1,
+      "isActive": true,
+      "name": "Thailand",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

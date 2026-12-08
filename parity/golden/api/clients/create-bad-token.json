@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:POST /clients.{_format}"
+    ],
+    "test": "create [P:api:POST /clients.{_format}] bad token"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:POST /addresses.{_format}"
+    ],
+    "test": "create [P:api:POST /addresses.{_format}] no token"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "JWT Token not found"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

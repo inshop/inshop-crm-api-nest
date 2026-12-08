@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /addresses/{id}.{_format}"
+    ],
+    "test": "read as role ROLE_ADDRESS_SHOW [P:api:GET /addresses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/addresses/2",
+      "@type": "Address",
+      "apartment": "90",
+      "building": "107",
+      "city": "Breitenbergland",
+      "client": {
+        "@id": "/clients/2",
+        "@type": "Client",
+        "createdAt": "2024-01-01T09:52:35+00:00",
+        "createdBy": null,
+        "id": 2,
+        "isActive": true,
+        "name": "Alvena Dibbert",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "comment": "Curtis Olson",
+      "country": {
+        "@id": "/countries/3",
+        "@type": "Country",
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "id": 3,
+        "isActive": true,
+        "name": "Montserrat",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "district": "27681 Kohler Pass Apt. 520\nSouth Bridgette, AK 47706",
+      "id": 2,
+      "isActive": true,
+      "postCode": "54654",
+      "region": "8886 Fay Crossing\nNathenside, MS 17926",
+      "street": "48292 Steuber Pike",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

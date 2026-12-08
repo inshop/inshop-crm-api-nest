@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "rows": [
+      "entity:Country",
+      "api:POST /countries.{_format}",
+      "api:GET /countries/{id}.{_format}",
+      "api:PUT /countries/{id}.{_format}",
+      "api:DELETE /countries/{id}.{_format}"
+    ],
+    "test": "flow read [P:entity:Country] [P:api:POST /countries.{_format}] [P:api:GET /countries/{id}.{_format}] [P:api:PUT /countries/{id}.{_format}] [P:api:DELETE /countries/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Country",
+      "@id": "/countries/6",
+      "@type": "Country",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "id": 6,
+      "isActive": true,
+      "name": "Flow updated",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

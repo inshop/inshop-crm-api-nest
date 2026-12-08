@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /addresses/{id}.{_format}"
+    ],
+    "test": "read as group Demo [P:api:GET /addresses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Address",
+      "@id": "/addresses/1",
+      "@type": "Address",
+      "apartment": "171",
+      "building": "135",
+      "city": "Eloyton",
+      "client": {
+        "@id": "/clients/5",
+        "@type": "Client",
+        "createdAt": "2024-01-08T11:20:43+00:00",
+        "createdBy": null,
+        "id": 5,
+        "isActive": true,
+        "name": "Lazaro Spinka",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "comment": "Deion Braun DVM",
+      "country": {
+        "@id": "/countries/3",
+        "@type": "Country",
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "id": 3,
+        "isActive": true,
+        "name": "Montserrat",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "district": "97438 Olson Circles\nEast Savionberg, AZ 60532-8116",
+      "id": 1,
+      "isActive": true,
+      "postCode": "88122-7732",
+      "region": "4800 Rippin Ferry\nStoneview, CT 10026",
+      "street": "75065 Agnes Lake",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients.{_format}"
+    ],
+    "test": "list filter, search, order and page combined [P:api:GET /clients.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Client",
+      "@id": "/clients",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/clients/1",
+          "@type": "Client",
+          "contacts": [
+            {
+              "@id": "/contacts/2",
+              "@type": "Contact",
+              "contactType": {
+                "@id": "/contact_types/2",
+                "@type": "ContactType",
+                "createdAt": "2018-06-16T11:56:39+00:00",
+                "createdBy": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mobile",
+                "updatedAt": "2018-06-16T11:56:39+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null,
+              "value": "angus02@rogahn.com"
+            },
+            {
+              "@id": "/contacts/1",
+              "@type": "Contact",
+              "contactType": {
+                "@id": "/contact_types/1",
+                "@type": "ContactType",
+                "createdAt": "2018-06-16T11:56:28+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Phone",
+                "updatedAt": "2018-06-16T11:56:28+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null,
+              "value": "+1.619.817.5189"
+            }
+          ],
+          "createdAt": "2024-01-10T19:29:32+00:00",
+          "createdBy": null,
+          "description": "Impedit quo sit deserunt error necessitatibus nulla saepe. Ut quibusdam nihil recusandae esse. Eligendi non fugit omnis recusandae tempore id enim.",
+          "id": 1,
+          "isActive": true,
+          "labels": [],
+          "name": "Ashly Smitham",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/clients/5",
+          "@type": "Client",
+          "contacts": [
+            {
+              "@id": "/contacts/10",
+              "@type": "Contact",
+              "contactType": {
+                "@id": "/contact_types/2",
+                "@type": "ContactType",
+                "createdAt": "2018-06-16T11:56:39+00:00",
+                "createdBy": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Mobile",
+                "updatedAt": "2018-06-16T11:56:39+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null,
+              "value": "herta36@yahoo.com"
+            },
+            {
+              "@id": "/contacts/9",
+              "@type": "Contact",
+              "contactType": {
+                "@id": "/contact_types/1",
+                "@type": "ContactType",
+                "createdAt": "2018-06-16T11:56:28+00:00",
+                "createdBy": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Phone",
+                "updatedAt": "2018-06-16T11:56:28+00:00",
+                "updatedBy": null
+              },
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null,
+              "value": "712.815.8718"
+            }
+          ],
+          "createdAt": "2024-01-08T11:20:43+00:00",
+          "createdBy": null,
+          "description": "Qui illo excepturi dolores architecto omnis laboriosam dolor temporibus. Adipisci odit dolore repudiandae ea dolores dolorum. Molestiae vel quam alias deserunt.",
+          "id": 5,
+          "isActive": true,
+          "labels": [],
+          "name": "Lazaro Spinka",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "labels.id",
+            "required": false,
+            "variable": "labels.id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "labels.id",
+            "required": false,
+            "variable": "labels.id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "contacts.value",
+            "required": false,
+            "variable": "contacts.value"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "description",
+            "required": false,
+            "variable": "description"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "description",
+            "required": false,
+            "variable": "order[description]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/clients{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,labels.id,labels.id[],contacts.value,description,order[id],order[name],order[description],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 6,
+      "hydra:view": {
+        "@id": "/clients?name=a&contacts.value=a&createdAt%5Bafter%5D=2023-01-01T00%3A00%3A00&order%5Bname%5D=asc&itemsPerPage=2&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/clients?name=a&contacts.value=a&createdAt%5Bafter%5D=2023-01-01T00%3A00%3A00&order%5Bname%5D=asc&itemsPerPage=2&page=1",
+        "hydra:last": "/clients?name=a&contacts.value=a&createdAt%5Bafter%5D=2023-01-01T00%3A00%3A00&order%5Bname%5D=asc&itemsPerPage=2&page=3",
+        "hydra:next": "/clients?name=a&contacts.value=a&createdAt%5Bafter%5D=2023-01-01T00%3A00%3A00&order%5Bname%5D=asc&itemsPerPage=2&page=3",
+        "hydra:previous": "/clients?name=a&contacts.value=a&createdAt%5Bafter%5D=2023-01-01T00%3A00%3A00&order%5Bname%5D=asc&itemsPerPage=2&page=1"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
