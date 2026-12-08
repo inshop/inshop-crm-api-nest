@@ -18,7 +18,9 @@
     "parity:down": "node parity/harness/stack/down.ts",
     "parity:snapshot": "node parity/harness/stack/snapshot.ts",
     "parity:api": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config parity/jest.config.json",
-    "parity:record": "PARITY_MODE=record npm run parity:api"
+    "parity:record": "PARITY_MODE=record npm run parity:api",
+    "parity:routes": "node parity/coverage/dump.ts",
+    "parity:coverage": "node parity/coverage/main.ts"
   },
   "keywords": [],
   "author": "",
