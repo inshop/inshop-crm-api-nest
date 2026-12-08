@@ -1,3 +1,4 @@
+import { CREATE_INVALID, POST, PUT, UPDATE_INVALID } from './cases.ts';
 import { matchesGolden } from '../client/golden.ts';
 import { databaseState, historyMark } from '../client/state.ts';
 import { send } from '../client/send.ts';
@@ -7,8 +8,6 @@ import type { Json } from '../../harness/normalise/core.ts';
 const AREA = 'countries';
 const PATH = '/countries';
 const TABLES = ['country'];
-const POST = '[P:api:POST /countries.{_format}]';
-const PUT = '[P:api:PUT /countries/{id}.{_format}]';
 const DELETE = '[P:api:DELETE /countries/{id}.{_format}]';
 
 async function demoToken(): Promise<string> {
@@ -63,12 +62,7 @@ describe('countries writes', () => {
     );
   });
 
-  it.each([
-    ['blank name', { name: '' }],
-    ['missing name', {}],
-    ['name of the wrong type', { name: 12 }],
-    ['null name', { name: null }],
-  ] as [string, Json][])(`create with %s ${POST}`, async (name, body) => {
+  it.each(CREATE_INVALID)(`create with %s ${POST}`, async (name, body) => {
     await recordWrite(
       `create with ${name} ${POST}`,
       PATH,
@@ -106,10 +100,7 @@ describe('countries writes', () => {
     );
   });
 
-  it.each([
-    ['blank name', { name: '' }],
-    ['name of the wrong type', { name: 12 }],
-  ] as [string, Json][])(`update with %s ${PUT}`, async (name, body) => {
+  it.each(UPDATE_INVALID)(`update with %s ${PUT}`, async (name, body) => {
     const path = await create('To update badly');
     await recordWrite(
       `update with ${name} ${PUT}`,

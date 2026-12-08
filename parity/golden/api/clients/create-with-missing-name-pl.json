@@ -1,0 +1,173 @@
+{
+  "database": {
+    "client": [
+      {
+        "created_at": "2024-01-10T19:29:32",
+        "created_by": null,
+        "description": "Impedit quo sit deserunt error necessitatibus nulla saepe. Ut quibusdam nihil recusandae esse. Eligendi non fugit omnis recusandae tempore id enim.",
+        "id": 1,
+        "is_active": true,
+        "name": "Ashly Smitham",
+        "password": "211be80fe286d122c356604ce3e9391f",
+        "token": "1258292329586",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "christelle.renner@yahoo.com"
+      },
+      {
+        "created_at": "2024-01-01T09:52:35",
+        "created_by": null,
+        "description": "Totam et sed ratione amet et. Rerum adipisci nemo velit nihil. Aut praesentium perferendis hic autem.",
+        "id": 2,
+        "is_active": true,
+        "name": "Alvena Dibbert",
+        "password": "9e0370c5d6b33b9d5d3dd63a1d430f50",
+        "token": "8139935859086",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "dwisoky@yahoo.com"
+      },
+      {
+        "created_at": "2024-01-03T19:40:54",
+        "created_by": null,
+        "description": "Veritatis quae architecto rem ipsam rerum. Illo delectus sequi praesentium odio fugiat repudiandae. Eum magnam labore fuga fugiat rerum praesentium.",
+        "id": 3,
+        "is_active": true,
+        "name": "Rylan Collier",
+        "password": "ad05aed75533efc7aececd550d506fe7",
+        "token": "8509425578900",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "tcrooks@mcglynn.net"
+      },
+      {
+        "created_at": "2023-12-28T04:42:15",
+        "created_by": null,
+        "description": "Ullam enim non fuga odit quia explicabo. Ut est rem ab sint alias voluptatum laboriosam quis. Nesciunt minus consectetur quos.",
+        "id": 4,
+        "is_active": true,
+        "name": "Alysha Effertz",
+        "password": "bb14f6e0c4645e7d2e0ba6edb58e98f3",
+        "token": "2633134746995",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "ssanford@hotmail.com"
+      },
+      {
+        "created_at": "2024-01-08T11:20:43",
+        "created_by": null,
+        "description": "Qui illo excepturi dolores architecto omnis laboriosam dolor temporibus. Adipisci odit dolore repudiandae ea dolores dolorum. Molestiae vel quam alias deserunt.",
+        "id": 5,
+        "is_active": true,
+        "name": "Lazaro Spinka",
+        "password": "b3eb36e7cc9007a61d83aa8d2f390d70",
+        "token": "6228092678776",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "bergstrom.sigurd@lind.com"
+      },
+      {
+        "created_at": "2023-12-25T01:24:48",
+        "created_by": null,
+        "description": "Quaerat ab nesciunt inventore laboriosam. Architecto ut animi non minima non. Ut dolorem eum in ea eum.",
+        "id": 6,
+        "is_active": true,
+        "name": "Trever Schiller",
+        "password": "fdb75ec4d295157f0704e19f26979517",
+        "token": "2822928893926",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "vernice60@smith.info"
+      },
+      {
+        "created_at": "2023-12-17T13:33:01",
+        "created_by": null,
+        "description": "Nam non corporis libero quisquam error voluptatem. Voluptatibus incidunt unde itaque facere facere veritatis. Ea itaque velit a veniam nostrum quasi repellendus.",
+        "id": 7,
+        "is_active": true,
+        "name": "Dane Ondricka",
+        "password": "39922cb75d18a4b98540c263ec4fe4a8",
+        "token": "9457948544515",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "garnett.klocko@stroman.info"
+      },
+      {
+        "created_at": "2023-12-23T08:00:55",
+        "created_by": null,
+        "description": "Unde iure occaecati perspiciatis eum animi natus voluptatem. Non quae et nihil rerum et vel omnis. Nulla explicabo aliquam a est animi.",
+        "id": 8,
+        "is_active": true,
+        "name": "Torrey Veum",
+        "password": "005d9284e36efc7fafa4ea3d025847d7",
+        "token": "0595502230524",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "natalia40@beatty.com"
+      },
+      {
+        "created_at": "2024-01-07T17:54:02",
+        "created_by": null,
+        "description": "Explicabo tempore eum voluptatem et odit. Accusantium aut dolorem illum commodi quibusdam voluptas rerum. Impedit quo aut atque.",
+        "id": 9,
+        "is_active": true,
+        "name": "Naomie Von",
+        "password": "9419773b852df4b2e8657020dfb20bce",
+        "token": "1111279141659",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "zelma.altenwerth@rohan.com"
+      },
+      {
+        "created_at": "2023-12-24T17:52:01",
+        "created_by": null,
+        "description": "Cupiditate incidunt nostrum culpa numquam praesentium voluptas provident. Aut omnis quo omnis error harum. Occaecati aut blanditiis provident sed adipisci consequatur.",
+        "id": 10,
+        "is_active": true,
+        "name": "Rebekah Ullrich",
+        "password": "7ce8e02d82e522a910e33852dfe64b32",
+        "token": "9257077890640",
+        "token_created_at": "2024-01-15T10:00:00",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "naomie.armstrong@yahoo.com"
+      }
+    ],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /clients.{_format}"
+    ],
+    "test": "create with missing name [P:api:POST /clients.{_format}] (pl)"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "name: This value should not be blank.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "name"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

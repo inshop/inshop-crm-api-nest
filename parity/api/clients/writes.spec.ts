@@ -1,28 +1,15 @@
+import { CREATE_INVALID, POST, VALID } from './cases.ts';
 import { recordWrite } from './record-write.ts';
 import { send } from '../client/send.ts';
 import { loginAsGroup } from '../../harness/auth/login.ts';
 import { request } from '../../harness/target.ts';
-import type { Json } from '../../harness/normalise/core.ts';
-
-const POST = '[P:api:POST /clients.{_format}]';
-const VALID = { name: 'New client', username: 'new.client@example.com' };
 
 async function demoToken(): Promise<string> {
   return (await loginAsGroup('Demo')).token;
 }
 
 describe('clients create', () => {
-  it.each([
-    ['blank name', { ...VALID, name: '' }],
-    ['missing name', { username: VALID.username }],
-    ['blank username', { ...VALID, username: '' }],
-    ['missing username', { name: VALID.name }],
-    ['username that is not an email', { ...VALID, username: 'not-an-email' }],
-    [
-      'username of an existing client',
-      { ...VALID, username: 'dwisoky@yahoo.com' },
-    ],
-  ] as [string, Json][])('create with %s %s', async (name, body) => {
+  it.each(CREATE_INVALID)('create with %s %s', async (name, body) => {
     const token = await demoToken();
     await recordWrite(`create with ${name} ${POST}`, () =>
       send('/clients', token, 'POST', body),
