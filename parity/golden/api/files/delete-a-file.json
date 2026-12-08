@@ -1,0 +1,32 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [],
+    "file": [],
+    "history": [
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:25:\"Ms. Loren Jacobi (ID: 20)\";}",
+        "id": 435,
+        "logged_at": "2024-01-15 10:00:00",
+        "object_class": "App\\Entity\\File",
+        "object_id": null,
+        "username": "demo",
+        "version": 1705312800
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /files/{id}.{_format}"
+    ],
+    "test": "delete a file [P:api:DELETE /files/{id}.{_format}]"
+  },
+  "response": {
+    "body": "",
+    "headers": {
+      "cache-control": "no-cache, private"
+    },
+    "status": 204
+  }
+}

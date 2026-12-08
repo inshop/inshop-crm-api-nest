@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files/{id}.{_format}"
+    ],
+    "test": "GET /files/1 with an expired token [P:api:GET /files/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

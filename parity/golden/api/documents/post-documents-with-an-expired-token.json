@@ -1,0 +1,26 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [],
+    "file": [],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /documents.{_format}"
+    ],
+    "test": "POST /documents with an expired token [P:api:POST /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

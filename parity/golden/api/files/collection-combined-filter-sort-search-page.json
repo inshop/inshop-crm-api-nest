@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files.{_format}"
+    ],
+    "test": "collection combined filter sort search page [P:api:GET /files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/files",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/files/15",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/14",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/13",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/12",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/11",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:totalItems": 20,
+      "hydra:view": {
+        "@id": "/files?originalName=a&order%5Bid%5D=asc&createdAt%5Bafter%5D=2024-01-01&itemsPerPage=5&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/files?originalName=a&order%5Bid%5D=asc&createdAt%5Bafter%5D=2024-01-01&itemsPerPage=5&page=1",
+        "hydra:last": "/files?originalName=a&order%5Bid%5D=asc&createdAt%5Bafter%5D=2024-01-01&itemsPerPage=5&page=4",
+        "hydra:next": "/files?originalName=a&order%5Bid%5D=asc&createdAt%5Bafter%5D=2024-01-01&itemsPerPage=5&page=3",
+        "hydra:previous": "/files?originalName=a&order%5Bid%5D=asc&createdAt%5Bafter%5D=2024-01-01&itemsPerPage=5&page=1"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

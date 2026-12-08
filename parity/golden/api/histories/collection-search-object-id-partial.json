@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories.{_format}"
+    ],
+    "test": "collection search object id partial [P:api:GET /histories.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/429",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "1",
+            "refreshToken": "<refresh_token:1>",
+            "valid": "15-01-2024 18:00:00"
+          },
+          "id": 429,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\RefreshToken",
+          "objectId": "1",
+          "username": "demo",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/418",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "108",
+            "building": "90",
+            "city": "South Letitia",
+            "comment": "Aliyah Hackett",
+            "district": "5949 Johns Brooks\nZechariahchester, IN 32215",
+            "id": "41",
+            "isActive": "yes",
+            "postCode": "42126-9421",
+            "region": "3487 Upton Station\nOsbaldoland, MA 55989",
+            "street": "20208 Fredrick Knolls Apt. 875"
+          },
+          "id": 418,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "41",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/408",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "94",
+            "building": "188",
+            "city": "Jessicaborough",
+            "comment": "Chance O'Kon",
+            "district": "4461 Lew Center Apt. 740\nSouth Crystalberg, NM 34292",
+            "id": "31",
+            "isActive": "yes",
+            "postCode": "56574-6919",
+            "region": "36170 Kaycee Dale\nKevinton, IL 30715",
+            "street": "5801 Hoppe Harbors Apt. 159"
+          },
+          "id": 408,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "31",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/398",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "33",
+            "building": "108",
+            "city": "East Siennaport",
+            "comment": "Chadrick Weber",
+            "district": "55421 Vinnie Prairie\nKihnton, OH 26973",
+            "id": "21",
+            "isActive": "yes",
+            "postCode": "21240",
+            "region": "470 Wilfredo Rapids\nPort Amaya, KS 20707",
+            "street": "648 Johnson Orchard Suite 111"
+          },
+          "id": 398,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "21",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/396",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "156",
+            "building": "178",
+            "city": "Roweburgh",
+            "comment": "Bria Simonis",
+            "district": "2348 Manuela Meadow\nOkunevachester, SC 51672-0411",
+            "id": "19",
+            "isActive": "yes",
+            "postCode": "73514",
+            "region": "117 Shakira Point\nLake Nakiaberg, NE 57782",
+            "street": "9089 Kelvin Light Apt. 354"
+          },
+          "id": 396,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "19",
+          "username": "Unknown",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 120,
+      "hydra:view": {
+        "@id": "/histories?itemsPerPage=5&objectId=1&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/histories?itemsPerPage=5&objectId=1&page=1",
+        "hydra:last": "/histories?itemsPerPage=5&objectId=1&page=24",
+        "hydra:next": "/histories?itemsPerPage=5&objectId=1&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

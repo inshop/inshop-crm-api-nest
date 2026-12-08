@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories.{_format}"
+    ],
+    "test": "collection sort object id descending [P:api:GET /histories.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/428",
+          "@type": "History",
+          "action": "login",
+          "data": [],
+          "id": 428,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "",
+          "objectId": null,
+          "username": "demo",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/130",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "91",
+            "isActive": "yes",
+            "name": "Calendar",
+            "role": "ROLE_OTHER_CALENDAR"
+          },
+          "id": 130,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Role",
+          "objectId": "91",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/368",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "11-01-2024",
+            "id": "90",
+            "isActive": "yes",
+            "name": "Amanda Ferry",
+            "timeEstimated": "1740",
+            "timeSpent": "900"
+          },
+          "id": 368,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "90",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/129",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "90",
+            "isActive": "yes",
+            "name": "Search",
+            "role": "ROLE_OTHER_SEARCH"
+          },
+          "id": 129,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Role",
+          "objectId": "90",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/377",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Mozell Considine (ID: 14)",
+            "id": "90",
+            "isActive": "yes",
+            "name": "GreenYellow"
+          },
+          "id": 377,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "90",
+          "username": "Unknown",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 429,
+      "hydra:view": {
+        "@id": "/histories?itemsPerPage=5&order%5BobjectId%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/histories?itemsPerPage=5&order%5BobjectId%5D=desc&page=1",
+        "hydra:last": "/histories?itemsPerPage=5&order%5BobjectId%5D=desc&page=86",
+        "hydra:next": "/histories?itemsPerPage=5&order%5BobjectId%5D=desc&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /documents/{id}/files.{_format}"
+    ],
+    "test": "GET /documents/1/files with a bad token [P:api:GET /documents/{id}/files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

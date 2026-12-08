@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /documents.{_format}"
+    ],
+    "test": "collection sort name descending [P:api:GET /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Document",
+      "@id": "/documents",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/documents/4",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Pat Lebsack MD",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Dulce Metz DDS",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Kamille Lemke",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/13",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Yasmine Macejkovic PhD",
+              "size": "61178527202",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 4,
+          "isActive": true,
+          "name": "YellowGreen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/85",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/13",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Yasmine Macejkovic PhD",
+              "size": "61178527202",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 85,
+          "isActive": true,
+          "name": "Yellow",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/17",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/2",
+            "@type": "Client",
+            "createdAt": "2024-01-01T09:52:35+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Alvena Dibbert",
+            "projects": [
+              {
+                "@id": "/projects/6",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 6,
+                "isActive": true,
+                "name": "Dr. Odessa Thompson IV",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/5",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 5,
+                "isActive": true,
+                "name": "Weston Pfannerstill",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/4",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 4,
+                "isActive": true,
+                "name": "Cyril Medhurst",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/1",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Rosamond Anderson",
+              "size": "29140945298",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 17,
+          "isActive": true,
+          "name": "Yellow",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/22",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/3",
+            "@type": "Client",
+            "createdAt": "2024-01-03T19:40:54+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Rylan Collier",
+            "projects": [
+              {
+                "@id": "/projects/9",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 9,
+                "isActive": true,
+                "name": "Prof. Jaeden Zemlak",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/8",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 8,
+                "isActive": true,
+                "name": "Dannie Bechtelar",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/7",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 7,
+                "isActive": true,
+                "name": "Prof. Jerome Gibson IV",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/6",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Newell Robel",
+              "size": "46808039747",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 22,
+          "isActive": true,
+          "name": "WhiteSmoke",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/30",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/4",
+            "@type": "Client",
+            "createdAt": "2023-12-28T04:42:15+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Alysha Effertz",
+            "projects": [
+              {
+                "@id": "/projects/12",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 12,
+                "isActive": true,
+                "name": "Kenneth Kuphal",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/11",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 11,
+                "isActive": true,
+                "name": "Hertha Koch Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/10",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 10,
+                "isActive": true,
+                "name": "Kassandra Rice",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/19",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 19,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Werner Smitham Sr.",
+              "size": "899696812",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 30,
+          "isActive": true,
+          "name": "White",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/documents{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,client,client[],order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 90,
+      "hydra:view": {
+        "@id": "/documents?itemsPerPage=5&order%5Bname%5D=desc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/documents?itemsPerPage=5&order%5Bname%5D=desc&page=1",
+        "hydra:last": "/documents?itemsPerPage=5&order%5Bname%5D=desc&page=18",
+        "hydra:next": "/documents?itemsPerPage=5&order%5Bname%5D=desc&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

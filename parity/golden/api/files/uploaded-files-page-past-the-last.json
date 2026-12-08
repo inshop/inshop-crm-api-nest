@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files.{_format}"
+    ],
+    "test": "uploaded files page past the last [P:api:GET /files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/files",
+      "@type": "hydra:Collection",
+      "hydra:member": [],
+      "hydra:totalItems": 21,
+      "hydra:view": {
+        "@id": "/files?itemsPerPage=10&page=4",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/files?itemsPerPage=10&page=1",
+        "hydra:last": "/files?itemsPerPage=10&page=3",
+        "hydra:previous": "/files?itemsPerPage=10&page=3"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories/{entity}/{entityId}"
+    ],
+    "test": "scenario: history of the new document [P:api:GET /histories/{entity}/{entityId}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/431",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": " (ID: 21)",
+            "id": "91",
+            "isActive": "yes",
+            "name": "Scenario document"
+          },
+          "id": 431,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "91",
+          "username": "demo",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories/Document/91{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 1
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

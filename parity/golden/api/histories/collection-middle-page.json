@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories.{_format}"
+    ],
+    "test": "collection middle page [P:api:GET /histories.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/229",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Freda Kohler (ID: 18)",
+            "id": "32",
+            "isActive": "yes",
+            "name": "PaleTurquoise"
+          },
+          "id": 229,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "32",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/228",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Prof. Sterling Swaniawski (ID: 11)",
+            "id": "31",
+            "isActive": "yes",
+            "name": "Orchid"
+          },
+          "id": 228,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "31",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/227",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Werner Smitham Sr. (ID: 19)",
+            "id": "30",
+            "isActive": "yes",
+            "name": "White"
+          },
+          "id": 227,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "30",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/226",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Vern Emmerich (ID: 3)",
+            "id": "29",
+            "isActive": "yes",
+            "name": "DimGray"
+          },
+          "id": 226,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "29",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/225",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Brandon Schamberger (ID: 16)",
+            "id": "28",
+            "isActive": "yes",
+            "name": "Green"
+          },
+          "id": 225,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "28",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/224",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "25-12-2023",
+            "id": "36",
+            "isActive": "yes",
+            "name": "Rey Rippin",
+            "timeEstimated": "1440",
+            "timeSpent": "1320"
+          },
+          "id": 224,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "36",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/223",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "19-01-2024",
+            "id": "35",
+            "isActive": "yes",
+            "name": "Domenico Conroy",
+            "timeEstimated": "1020",
+            "timeSpent": "1380"
+          },
+          "id": 223,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "35",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/222",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "26-01-2024",
+            "id": "34",
+            "isActive": "yes",
+            "name": "Dorian Kihn V",
+            "timeEstimated": "1800",
+            "timeSpent": "1620"
+          },
+          "id": 222,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "34",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/221",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "05-01-2024",
+            "id": "33",
+            "isActive": "yes",
+            "name": "Lou Farrell",
+            "timeEstimated": "1200",
+            "timeSpent": "900"
+          },
+          "id": 221,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "33",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/220",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "19-01-2024",
+            "id": "32",
+            "isActive": "yes",
+            "name": "Gilda Hegmann",
+            "timeEstimated": "1560",
+            "timeSpent": "1080"
+          },
+          "id": 220,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "32",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/219",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "31-01-2024",
+            "id": "31",
+            "isActive": "yes",
+            "name": "Edison O'Reilly Sr.",
+            "timeEstimated": "900",
+            "timeSpent": "1500"
+          },
+          "id": 219,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "31",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/218",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "07-01-2024",
+            "id": "30",
+            "isActive": "yes",
+            "name": "Ms. Ova Ullrich Sr.",
+            "timeEstimated": "1200",
+            "timeSpent": "900"
+          },
+          "id": 218,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "30",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/217",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "01-02-2024",
+            "id": "29",
+            "isActive": "yes",
+            "name": "Dolores Muller",
+            "timeEstimated": "1560",
+            "timeSpent": "1440"
+          },
+          "id": 217,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "29",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/216",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "deadline": "05-01-2024",
+            "id": "28",
+            "isActive": "yes",
+            "name": "Novella Schuster",
+            "timeEstimated": "1080",
+            "timeSpent": "1200"
+          },
+          "id": 216,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Task",
+          "objectId": "28",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/215",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "12",
+            "isActive": "yes",
+            "name": "Kenneth Kuphal"
+          },
+          "id": 215,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Project",
+          "objectId": "12",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/214",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "11",
+            "isActive": "yes",
+            "name": "Hertha Koch Sr."
+          },
+          "id": 214,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Project",
+          "objectId": "11",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/213",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "10",
+            "isActive": "yes",
+            "name": "Kassandra Rice"
+          },
+          "id": 213,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Project",
+          "objectId": "10",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/212",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "8",
+            "isActive": "yes",
+            "value": "anderson.jarvis@mayert.net"
+          },
+          "id": 212,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Contact",
+          "objectId": "8",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/211",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "7",
+            "isActive": "yes",
+            "value": "(859) 816-4504"
+          },
+          "id": 211,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Contact",
+          "objectId": "7",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/210",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "description": "Ullam enim non fuga odit quia explicabo. Ut est rem ab sint alias voluptatum laboriosam quis. Nesciunt minus consectetur quos.",
+            "id": "4",
+            "isActive": "yes",
+            "name": "Alysha Effertz",
+            "tokenCreatedAt": "15-01-2024 10:00:00"
+          },
+          "id": 210,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Client",
+          "objectId": "4",
+          "username": "Unknown",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 429,
+      "hydra:view": {
+        "@id": "/histories?itemsPerPage=20&page=11",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/histories?itemsPerPage=20&page=1",
+        "hydra:last": "/histories?itemsPerPage=20&page=22",
+        "hydra:next": "/histories?itemsPerPage=20&page=12",
+        "hydra:previous": "/histories?itemsPerPage=20&page=10"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

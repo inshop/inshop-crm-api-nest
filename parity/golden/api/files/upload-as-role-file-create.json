@@ -1,0 +1,56 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [],
+    "file": [
+      {
+        "content_url": null,
+        "created_at": "2024-01-15 10:00:00",
+        "created_by": "1",
+        "id": 25,
+        "is_active": true,
+        "mime_type": null,
+        "original_name": null,
+        "size": null,
+        "updated_at": "2024-01-15 10:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "history": [
+      {
+        "action": "create",
+        "data": "a:2:{s:2:\"id\";s:2:\"25\";s:8:\"isActive\";s:3:\"yes\";}",
+        "id": 434,
+        "logged_at": "2024-01-15 10:00:00",
+        "object_class": "App\\Entity\\File",
+        "object_id": "25",
+        "username": "demo",
+        "version": 1705312800
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:POST /files"
+    ],
+    "test": "upload as ROLE_FILE_CREATE [P:api:POST /files]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/files/25",
+      "@type": "https://schema.org/MediaObject",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "isActive": true,
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "location": "/files/25"
+    },
+    "status": 201
+  }
+}

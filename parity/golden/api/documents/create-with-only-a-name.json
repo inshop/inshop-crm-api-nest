@@ -1,0 +1,59 @@
+{
+  "database": {
+    "document": [
+      {
+        "client_id": null,
+        "created_at": "2024-01-15 10:00:00",
+        "created_by": "1",
+        "id": 91,
+        "is_active": true,
+        "name": "Parity bare document",
+        "updated_at": "2024-01-15 10:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "document_file": [],
+    "file": [],
+    "history": [
+      {
+        "action": "create",
+        "data": "a:3:{s:2:\"id\";s:2:\"91\";s:4:\"name\";s:20:\"Parity bare document\";s:8:\"isActive\";s:3:\"yes\";}",
+        "id": 430,
+        "logged_at": "2024-01-15 10:00:00",
+        "object_class": "App\\Entity\\Document",
+        "object_id": "91",
+        "username": "demo",
+        "version": 1705312800
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:POST /documents.{_format}"
+    ],
+    "test": "create with only a name [P:api:POST /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Document",
+      "@id": "/documents/91",
+      "@type": "Document",
+      "client": null,
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "files": [],
+      "id": 91,
+      "isActive": true,
+      "name": "Parity bare document",
+      "projects": [],
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "location": "/documents/91"
+    },
+    "status": 201
+  }
+}

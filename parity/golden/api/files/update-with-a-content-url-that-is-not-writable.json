@@ -1,0 +1,52 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [
+      {
+        "document_id": 29,
+        "file_id": 3
+      }
+    ],
+    "file": [
+      {
+        "content_url": "testfile.txt",
+        "created_at": "2024-01-15 10:00:00",
+        "created_by": null,
+        "id": 3,
+        "is_active": true,
+        "mime_type": "plain/text",
+        "original_name": "Vern Emmerich",
+        "size": "67620178592",
+        "updated_at": "2024-01-15 10:00:00",
+        "updated_by": null
+      }
+    ],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /files/{id}.{_format}"
+    ],
+    "test": "update with a content url that is not writable [P:api:PUT /files/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "file: This value should not be null.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "ad32d13f-c3d4-423b-909a-857b961eb720",
+          "message": "This value should not be null.",
+          "propertyPath": "file"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /documents.{_format}"
+    ],
+    "test": "collection search client by id [P:api:GET /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Internal Server Error",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 500
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories.{_format}"
+    ],
+    "test": "collection combined filter sort search page [P:api:GET /histories.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/158",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Freda Kohler (ID: 18)",
+            "id": "6",
+            "isActive": "yes",
+            "name": "FloralWhite"
+          },
+          "id": 158,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "6",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/159",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Rosamond Anderson (ID: 1)",
+            "id": "7",
+            "isActive": "yes",
+            "name": "DarkMagenta"
+          },
+          "id": 159,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "7",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/160",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Werner Smitham Sr. (ID: 19)",
+            "id": "8",
+            "isActive": "yes",
+            "name": "PowderBlue"
+          },
+          "id": 160,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "8",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/161",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Kavon Larson (ID: 8)",
+            "id": "9",
+            "isActive": "yes",
+            "name": "MintCream"
+          },
+          "id": 161,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "9",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/177",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "files": "Miss Abigayle Rohan PhD (ID: 5)",
+            "id": "10",
+            "isActive": "yes",
+            "name": "MediumSeaGreen"
+          },
+          "id": 177,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Document",
+          "objectId": "10",
+          "username": "Unknown",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 90,
+      "hydra:view": {
+        "@id": "/histories?objectClass=document&loggedAt%5Bafter%5D=2024-01-01&order%5Bid%5D=asc&itemsPerPage=5&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/histories?objectClass=document&loggedAt%5Bafter%5D=2024-01-01&order%5Bid%5D=asc&itemsPerPage=5&page=1",
+        "hydra:last": "/histories?objectClass=document&loggedAt%5Bafter%5D=2024-01-01&order%5Bid%5D=asc&itemsPerPage=5&page=18",
+        "hydra:next": "/histories?objectClass=document&loggedAt%5Bafter%5D=2024-01-01&order%5Bid%5D=asc&itemsPerPage=5&page=3",
+        "hydra:previous": "/histories?objectClass=document&loggedAt%5Bafter%5D=2024-01-01&order%5Bid%5D=asc&itemsPerPage=5&page=1"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /documents/{id}/files.{_format}"
+    ],
+    "test": "files of an unknown document [P:api:GET /documents/{id}/files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/documents/99999/files",
+      "@type": "hydra:Collection",
+      "hydra:member": [],
+      "hydra:totalItems": 0
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
