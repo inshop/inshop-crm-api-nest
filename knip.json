@@ -9,5 +9,6 @@
     "scripts/checks/fixtures/**",
     "parity/harness/normalise/fixtures/**"
   ],
-  "ignoreBinaries": ["initdb", "pg_ctl"]
+  "ignoreBinaries": ["initdb", "pg_ctl"],
+  "ignoreDependencies": ["@types/smtp-server"]
 }
