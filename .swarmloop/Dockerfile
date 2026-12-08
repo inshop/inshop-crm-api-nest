@@ -61,8 +61,13 @@ RUN useradd --create-home --uid 1000 --shell /bin/bash sandbox \
  && mkdir -p /var/run/postgresql \
  && chown sandbox:sandbox /var/run/postgresql
 
-# Playwright's Chromium: system libraries as root, the browser into the run user's default cache.
+ENV PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright
+
+# Playwright's Chromium: system libraries as root, the browser into /opt/ms-playwright,
+# outside the run caches of .swarmloop.json, so no cache mount hides it.
 RUN npx -y playwright@${PLAYWRIGHT_VERSION} install-deps chromium \
+ && mkdir -p "$PLAYWRIGHT_BROWSERS_PATH" \
+ && chown sandbox:sandbox "$PLAYWRIGHT_BROWSERS_PATH" \
  && rm -rf /var/lib/apt/lists/*
 USER sandbox
 RUN npx -y playwright@${PLAYWRIGHT_VERSION} install chromium
