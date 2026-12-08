@@ -31,10 +31,20 @@ function stackEnv(
   return clockEnv(settings, { ...process.env, ...options.env });
 }
 
+// A zombie has exited but nobody has reaped it yet (a container without an init).
+function isZombie(pid: number): boolean {
+  try {
+    const stat = readFileSync(`/proc/${String(pid)}/stat`, 'utf8');
+    return stat.slice(stat.lastIndexOf(')') + 2).startsWith('Z');
+  } catch {
+    return false;
+  }
+}
+
 function isAlive(pid: number): boolean {
   try {
     process.kill(pid, 0);
-    return true;
+    return !isZombie(pid);
   } catch {
     return false;
   }
