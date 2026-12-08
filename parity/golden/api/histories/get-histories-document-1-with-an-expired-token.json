@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories/{entity}/{entityId}"
+    ],
+    "test": "GET /histories/Document/1 with an expired token [P:api:GET /histories/{entity}/{entityId}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

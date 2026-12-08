@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files/{id}.{_format}"
+    ],
+    "test": "GET /files/1 with no token [P:api:GET /files/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "JWT Token not found"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

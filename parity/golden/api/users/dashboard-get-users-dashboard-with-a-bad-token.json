@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /users/dashboard"
+    ],
+    "test": "dashboard GET /users/dashboard with a bad token [P:api:GET /users/dashboard]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

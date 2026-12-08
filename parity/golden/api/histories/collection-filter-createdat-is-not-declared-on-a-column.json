@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories.{_format}"
+    ],
+    "test": "collection filter createdAt is not declared on a column [P:api:GET /histories.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/429",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "id": "1",
+            "refreshToken": "<refresh_token:1>",
+            "valid": "15-01-2024 18:00:00"
+          },
+          "id": 429,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\RefreshToken",
+          "objectId": "1",
+          "username": "demo",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/428",
+          "@type": "History",
+          "action": "login",
+          "data": [],
+          "id": 428,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "",
+          "objectId": null,
+          "username": "demo",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/427",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "145",
+            "building": "9",
+            "city": "North Carolanne",
+            "comment": "Sophia Lang MD",
+            "district": "2022 Sigurd Extension Suite 805\nPort Yadira, DE 26597",
+            "id": "50",
+            "isActive": "yes",
+            "postCode": "94400",
+            "region": "358 Sporer Walk\nEnricomouth, AR 55644-1126",
+            "street": "8794 VonRueden Ramp Apt. 328"
+          },
+          "id": 427,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "50",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/426",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "56",
+            "building": "112",
+            "city": "Haleyside",
+            "comment": "Mary Pfeffer",
+            "district": "79677 Cronin Turnpike Suite 573\nTremblaymouth, AR 67994",
+            "id": "49",
+            "isActive": "yes",
+            "postCode": "42729",
+            "region": "8154 Laurie Centers Apt. 337\nVandervorttown, MN 42142-6680",
+            "street": "96930 Chelsie Route Suite 201"
+          },
+          "id": 426,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "49",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/425",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "50",
+            "building": "126",
+            "city": "Lake Karl",
+            "comment": "Emily Crist",
+            "district": "45097 Vladimir Spur\nPort Astrid, KS 90201",
+            "id": "48",
+            "isActive": "yes",
+            "postCode": "72487-0179",
+            "region": "651 Nikolaus Squares\nKiehnville, MD 82568-6030",
+            "street": "6776 Beier Isle"
+          },
+          "id": 425,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "48",
+          "username": "Unknown",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 429,
+      "hydra:view": {
+        "@id": "/histories?itemsPerPage=5&createdAt%5Bafter%5D=2024-01-15&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/histories?itemsPerPage=5&createdAt%5Bafter%5D=2024-01-15&page=1",
+        "hydra:last": "/histories?itemsPerPage=5&createdAt%5Bafter%5D=2024-01-15&page=86",
+        "hydra:next": "/histories?itemsPerPage=5&createdAt%5Bafter%5D=2024-01-15&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

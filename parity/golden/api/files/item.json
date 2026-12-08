@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files/{id}.{_format}",
+      "entity:File"
+    ],
+    "test": "item [P:api:GET /files/{id}.{_format}][P:entity:File]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/files/1",
+      "@type": "https://schema.org/MediaObject",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "isActive": true,
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

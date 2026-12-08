@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files.{_format}"
+    ],
+    "test": "collection past the last page [P:api:GET /files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/files",
+      "@type": "hydra:Collection",
+      "hydra:member": [],
+      "hydra:totalItems": 20
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

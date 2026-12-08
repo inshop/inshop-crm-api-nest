@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories/{id}.{_format}"
+    ],
+    "test": "GET /histories/153 with no token [P:api:GET /histories/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "JWT Token not found"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

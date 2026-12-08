@@ -1,0 +1,3439 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /documents.{_format}"
+    ],
+    "test": "collection with the default page size [P:api:GET /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Document",
+      "@id": "/documents",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/documents/90",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/14",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Mozell Considine",
+              "size": "93169320134",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 90,
+          "isActive": true,
+          "name": "GreenYellow",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/89",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/5",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Miss Abigayle Rohan PhD",
+              "size": "122717773845",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 89,
+          "isActive": true,
+          "name": "Pink",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/88",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/6",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Newell Robel",
+              "size": "46808039747",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 88,
+          "isActive": true,
+          "name": "MidnightBlue",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/87",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/10",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Austyn Kutch",
+              "size": "1773755170",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 87,
+          "isActive": true,
+          "name": "Orange",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/86",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/10",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Austyn Kutch",
+              "size": "1773755170",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 86,
+          "isActive": true,
+          "name": "Aqua",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/85",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/13",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Yasmine Macejkovic PhD",
+              "size": "61178527202",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 85,
+          "isActive": true,
+          "name": "Yellow",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/84",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/14",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Mozell Considine",
+              "size": "93169320134",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 84,
+          "isActive": true,
+          "name": "LightBlue",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/83",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/14",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Mozell Considine",
+              "size": "93169320134",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 83,
+          "isActive": true,
+          "name": "Moccasin",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/82",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "projects": [
+              {
+                "@id": "/projects/30",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 30,
+                "isActive": true,
+                "name": "Mr. Conor Ferry PhD",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/29",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 29,
+                "isActive": true,
+                "name": "Harvey Braun",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/28",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 28,
+                "isActive": true,
+                "name": "Dr. Donavon Goyette",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/11",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Sterling Swaniawski",
+              "size": "109620800278",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 82,
+          "isActive": true,
+          "name": "Azure",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/81",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/16",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Brandon Schamberger",
+              "size": "87213955903",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 81,
+          "isActive": true,
+          "name": "OrangeRed",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/80",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/7",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Alena Armstrong",
+              "size": "106531927105",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 80,
+          "isActive": true,
+          "name": "OliveDrab",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/79",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/18",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Freda Kohler",
+              "size": "30741618494",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 79,
+          "isActive": true,
+          "name": "OrangeRed",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/78",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/7",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Alena Armstrong",
+              "size": "106531927105",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 78,
+          "isActive": true,
+          "name": "Teal",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/77",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/10",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 10,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Austyn Kutch",
+              "size": "1773755170",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 77,
+          "isActive": true,
+          "name": "LightGray",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/76",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/14",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 14,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Mozell Considine",
+              "size": "93169320134",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 76,
+          "isActive": true,
+          "name": "RoyalBlue",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/75",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/9",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 9,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Sydney Jacobson",
+              "size": "15105666788",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 75,
+          "isActive": true,
+          "name": "MediumAquaMarine",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/74",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/1",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Rosamond Anderson",
+              "size": "29140945298",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 74,
+          "isActive": true,
+          "name": "LightPink",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/73",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/9",
+            "@type": "Client",
+            "createdAt": "2024-01-07T17:54:02+00:00",
+            "createdBy": null,
+            "id": 9,
+            "isActive": true,
+            "name": "Naomie Von",
+            "projects": [
+              {
+                "@id": "/projects/27",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 27,
+                "isActive": true,
+                "name": "Mrs. Halie Powlowski",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/26",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 26,
+                "isActive": true,
+                "name": "Kellie Dickinson",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/25",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 25,
+                "isActive": true,
+                "name": "Dr. Lamar Stehr II",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/5",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Miss Abigayle Rohan PhD",
+              "size": "122717773845",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 73,
+          "isActive": true,
+          "name": "ForestGreen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/72",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/5",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 5,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Miss Abigayle Rohan PhD",
+              "size": "122717773845",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 72,
+          "isActive": true,
+          "name": "LightSalmon",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/71",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/1",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Rosamond Anderson",
+              "size": "29140945298",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 71,
+          "isActive": true,
+          "name": "Magenta",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/70",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/18",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Freda Kohler",
+              "size": "30741618494",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 70,
+          "isActive": true,
+          "name": "Orchid",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/69",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/11",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 11,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Sterling Swaniawski",
+              "size": "109620800278",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 69,
+          "isActive": true,
+          "name": "LightSeaGreen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/68",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/19",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 19,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Werner Smitham Sr.",
+              "size": "899696812",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 68,
+          "isActive": true,
+          "name": "Cyan",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/67",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/17",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Hassie Kozey",
+              "size": "19381315615",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 67,
+          "isActive": true,
+          "name": "Linen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/66",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/20",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 20,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Ms. Loren Jacobi",
+              "size": "24564014493",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 66,
+          "isActive": true,
+          "name": "GreenYellow",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/65",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/16",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 16,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Brandon Schamberger",
+              "size": "87213955903",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 65,
+          "isActive": true,
+          "name": "AliceBlue",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/64",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/8",
+            "@type": "Client",
+            "createdAt": "2023-12-23T08:00:55+00:00",
+            "createdBy": null,
+            "id": 8,
+            "isActive": true,
+            "name": "Torrey Veum",
+            "projects": [
+              {
+                "@id": "/projects/24",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 24,
+                "isActive": true,
+                "name": "Emmie Grant",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/23",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 23,
+                "isActive": true,
+                "name": "Caterina Barton III",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/22",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 22,
+                "isActive": true,
+                "name": "Jayme Stamm Sr.",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/2",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 2,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Miss Janis Abernathy",
+              "size": "16720956333",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 64,
+          "isActive": true,
+          "name": "White",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/63",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/7",
+            "@type": "Client",
+            "createdAt": "2023-12-17T13:33:01+00:00",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "name": "Dane Ondricka",
+            "projects": [
+              {
+                "@id": "/projects/21",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 21,
+                "isActive": true,
+                "name": "Dr. Kyle Hammes",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/20",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 20,
+                "isActive": true,
+                "name": "Mrs. Alice Becker",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/19",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 19,
+                "isActive": true,
+                "name": "Noemi Torphy",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/17",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 17,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Hassie Kozey",
+              "size": "19381315615",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 63,
+          "isActive": true,
+          "name": "Linen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/62",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/7",
+            "@type": "Client",
+            "createdAt": "2023-12-17T13:33:01+00:00",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "name": "Dane Ondricka",
+            "projects": [
+              {
+                "@id": "/projects/21",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 21,
+                "isActive": true,
+                "name": "Dr. Kyle Hammes",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/20",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 20,
+                "isActive": true,
+                "name": "Mrs. Alice Becker",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/19",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 19,
+                "isActive": true,
+                "name": "Noemi Torphy",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/20",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 20,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Ms. Loren Jacobi",
+              "size": "24564014493",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 62,
+          "isActive": true,
+          "name": "Tomato",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/61",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/7",
+            "@type": "Client",
+            "createdAt": "2023-12-17T13:33:01+00:00",
+            "createdBy": null,
+            "id": 7,
+            "isActive": true,
+            "name": "Dane Ondricka",
+            "projects": [
+              {
+                "@id": "/projects/21",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 21,
+                "isActive": true,
+                "name": "Dr. Kyle Hammes",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/20",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 20,
+                "isActive": true,
+                "name": "Mrs. Alice Becker",
+                "status": {
+                  "@id": "/project_statuses/3",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:26:45+00:00",
+                  "createdBy": null,
+                  "id": 3,
+                  "isActive": true,
+                  "name": "Closed",
+                  "updatedAt": "2018-06-17T10:27:48+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/19",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 19,
+                "isActive": true,
+                "name": "Noemi Torphy",
+                "status": {
+                  "@id": "/project_statuses/2",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T09:17:39+00:00",
+                  "createdBy": null,
+                  "id": 2,
+                  "isActive": true,
+                  "name": "In Progress",
+                  "updatedAt": "2018-06-17T09:17:39+00:00",
+                  "updatedBy": null
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/7",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Alena Armstrong",
+              "size": "106531927105",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 61,
+          "isActive": true,
+          "name": "OldLace",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/documents{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,client,client[],order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 90,
+      "hydra:view": {
+        "@id": "/documents?page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/documents?page=1",
+        "hydra:last": "/documents?page=3",
+        "hydra:next": "/documents?page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

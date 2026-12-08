@@ -1,0 +1,432 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /users/dashboard"
+    ],
+    "test": "dashboard of the Demo group [P:api:GET /users/dashboard]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/User",
+      "@id": "/users",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "clients_30": [
+            {
+              "cnt": 1,
+              "name": "2023-12-17"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-18"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-19"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-20"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-21"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-22"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-23"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-24"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-25"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-26"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-27"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-28"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-29"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-30"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-31"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-01"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-02"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-03"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-04"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-05"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-06"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-07"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-08"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-09"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-10"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-11"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-12"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-13"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-14"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-15"
+            }
+          ],
+          "events_30": [
+            {
+              "cnt": null,
+              "name": "2023-12-17"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-18"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-19"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-20"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-21"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-22"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-23"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-24"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-25"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-26"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-27"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-28"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-29"
+            },
+            {
+              "cnt": 1,
+              "name": "2023-12-30"
+            },
+            {
+              "cnt": null,
+              "name": "2023-12-31"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-01"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-02"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-03"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-04"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-05"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-06"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-07"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-08"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-09"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-10"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-11"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-12"
+            },
+            {
+              "cnt": 1,
+              "name": "2024-01-13"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-14"
+            },
+            {
+              "cnt": null,
+              "name": "2024-01-15"
+            }
+          ],
+          "user_30": [
+            {
+              "cnt": 12,
+              "id": 1,
+              "name": "Roxanne Doyle"
+            }
+          ],
+          "user_365": [
+            {
+              "cnt": 12,
+              "id": 1,
+              "name": "Roxanne Doyle"
+            }
+          ],
+          "user_7": [
+            {
+              "cnt": 4,
+              "id": 1,
+              "name": "Roxanne Doyle"
+            }
+          ],
+          "user_time_30": [
+            {
+              "cnt": "300",
+              "id": 1,
+              "name": "Roxanne Doyle"
+            }
+          ],
+          "user_time_365": [
+            {
+              "cnt": "300",
+              "id": 1,
+              "name": "Roxanne Doyle"
+            }
+          ],
+          "user_time_7": [
+            {
+              "cnt": "100",
+              "id": 1,
+              "name": "Roxanne Doyle"
+            }
+          ]
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "email",
+            "required": false,
+            "variable": "email"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "groups.name",
+            "required": false,
+            "variable": "groups.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "email",
+            "required": false,
+            "variable": "order[email]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "groups.name",
+            "required": false,
+            "variable": "order[groups.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/users/dashboard{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,email,groups.name,order[id],order[name],order[email],order[groups.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 1
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

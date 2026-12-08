@@ -1,0 +1,27 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [],
+    "file": [],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /documents.{_format}"
+    ],
+    "test": "create with files of the wrong type [P:api:POST /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "The type of the \"files\" attribute must be \"array\", \"string\" given.",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 400
+  }
+}

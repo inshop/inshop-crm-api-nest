@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories/{id}.{_format}",
+      "entity:History"
+    ],
+    "test": "item is denied to every user [P:api:GET /histories/{id}.{_format}][P:entity:History]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Access Denied.",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 403
+  }
+}

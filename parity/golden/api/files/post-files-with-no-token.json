@@ -1,0 +1,26 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [],
+    "file": [],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /files"
+    ],
+    "test": "POST /files with no token [P:api:POST /files]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "JWT Token not found"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

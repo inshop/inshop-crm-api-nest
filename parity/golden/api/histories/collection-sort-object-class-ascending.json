@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories.{_format}"
+    ],
+    "test": "collection sort object class ascending [P:api:GET /histories.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/History",
+      "@id": "/histories",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/histories/428",
+          "@type": "History",
+          "action": "login",
+          "data": [],
+          "id": 428,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "",
+          "objectId": null,
+          "username": "demo",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/380",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "78",
+            "building": "189",
+            "city": "North Velda",
+            "comment": "Elijah Schmidt",
+            "district": "8544 Vinnie Mission\nNew Dayana, CA 29933",
+            "id": "3",
+            "isActive": "yes",
+            "postCode": "57276",
+            "region": "87684 Susie Wells\nDevinmouth, NY 24184",
+            "street": "31678 Ford Garden"
+          },
+          "id": 380,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "3",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/379",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "90",
+            "building": "107",
+            "city": "Breitenbergland",
+            "comment": "Curtis Olson",
+            "district": "27681 Kohler Pass Apt. 520\nSouth Bridgette, AK 47706",
+            "id": "2",
+            "isActive": "yes",
+            "postCode": "54654",
+            "region": "8886 Fay Crossing\nNathenside, MS 17926",
+            "street": "48292 Steuber Pike"
+          },
+          "id": 379,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "2",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/378",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "171",
+            "building": "135",
+            "city": "Eloyton",
+            "comment": "Deion Braun DVM",
+            "district": "97438 Olson Circles\nEast Savionberg, AZ 60532-8116",
+            "id": "1",
+            "isActive": "yes",
+            "postCode": "88122-7732",
+            "region": "4800 Rippin Ferry\nStoneview, CT 10026",
+            "street": "75065 Agnes Lake"
+          },
+          "id": 378,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "1",
+          "username": "Unknown",
+          "version": 1705312800
+        },
+        {
+          "@id": "/histories/381",
+          "@type": "History",
+          "action": "create",
+          "data": {
+            "apartment": "110",
+            "building": "147",
+            "city": "Lourdesfort",
+            "comment": "Brandy White",
+            "district": "743 Schamberger Grove Apt. 347\nSpinkastad, WY 98882-8419",
+            "id": "4",
+            "isActive": "yes",
+            "postCode": "42000-5748",
+            "region": "63237 Nikolaus Dale Apt. 568\nNew Michaelaton, DE 42957-0038",
+            "street": "5945 Torp Center"
+          },
+          "id": 381,
+          "loggedAt": "2024-01-15T10:00:00+00:00",
+          "objectClass": "App\\Entity\\Address",
+          "objectId": "4",
+          "username": "Unknown",
+          "version": 1705312800
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "loggedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "action"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "objectId"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "objectClass"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "username"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "action",
+            "required": false,
+            "variable": "order[action]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectId",
+            "required": false,
+            "variable": "order[objectId]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "objectClass",
+            "required": false,
+            "variable": "order[objectClass]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "username",
+            "required": false,
+            "variable": "order[username]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "loggedAt",
+            "required": false,
+            "variable": "order[loggedAt]"
+          }
+        ],
+        "hydra:template": "/histories{?loggedAt[before],loggedAt[strictly_before],loggedAt[after],loggedAt[strictly_after],id,id[],action,objectId,objectClass,username,order[id],order[action],order[objectId],order[objectClass],order[username],order[loggedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 429,
+      "hydra:view": {
+        "@id": "/histories?itemsPerPage=5&order%5BobjectClass%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/histories?itemsPerPage=5&order%5BobjectClass%5D=asc&page=1",
+        "hydra:last": "/histories?itemsPerPage=5&order%5BobjectClass%5D=asc&page=86",
+        "hydra:next": "/histories?itemsPerPage=5&order%5BobjectClass%5D=asc&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

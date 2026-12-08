@@ -1,0 +1,173 @@
+{
+  "database": {
+    "document": [
+      {
+        "client_id": 1,
+        "created_at": "2024-01-15 10:00:00",
+        "created_by": "1",
+        "id": 91,
+        "is_active": true,
+        "name": "Scenario document",
+        "updated_at": "2024-01-15 10:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "document_file": [
+      {
+        "document_id": 91,
+        "file_id": 21
+      }
+    ],
+    "file": [
+      {
+        "content_url": null,
+        "created_at": "2024-01-15 10:00:00",
+        "created_by": "1",
+        "id": 21,
+        "is_active": true,
+        "mime_type": null,
+        "original_name": null,
+        "size": null,
+        "updated_at": "2024-01-15 10:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "history": [
+      {
+        "action": "create",
+        "data": "a:4:{s:2:\"id\";s:2:\"91\";s:4:\"name\";s:17:\"Scenario document\";s:8:\"isActive\";s:3:\"yes\";s:5:\"files\";s:9:\" (ID: 21)\";}",
+        "id": 431,
+        "logged_at": "2024-01-15 10:00:00",
+        "object_class": "App\\Entity\\Document",
+        "object_id": "91",
+        "username": "demo",
+        "version": 1705312800
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:POST /documents.{_format}"
+    ],
+    "test": "scenario: create a document that links the file [P:api:POST /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Document",
+      "@id": "/documents/91",
+      "@type": "Document",
+      "client": {
+        "@id": "/clients/1",
+        "@type": "Client",
+        "createdAt": "2024-01-10T19:29:32+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Ashly Smitham",
+        "projects": [
+          {
+            "@id": "/projects/3",
+            "@type": "Project",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "description": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Pat Lebsack MD",
+            "status": {
+              "@id": "/project_statuses/1",
+              "@type": "ProjectStatus",
+              "createdAt": "2018-06-17T10:46:22+00:00",
+              "createdBy": "admin",
+              "id": 1,
+              "isActive": true,
+              "name": "Open",
+              "updatedAt": "2018-06-17T10:46:22+00:00",
+              "updatedBy": "admin"
+            },
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/projects/2",
+            "@type": "Project",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "description": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Dulce Metz DDS",
+            "status": {
+              "@id": "/project_statuses/1",
+              "@type": "ProjectStatus",
+              "createdAt": "2018-06-17T10:46:22+00:00",
+              "createdBy": "admin",
+              "id": 1,
+              "isActive": true,
+              "name": "Open",
+              "updatedAt": "2018-06-17T10:46:22+00:00",
+              "updatedBy": "admin"
+            },
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          {
+            "@id": "/projects/1",
+            "@type": "Project",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "description": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Kamille Lemke",
+            "status": {
+              "@id": "/project_statuses/1",
+              "@type": "ProjectStatus",
+              "createdAt": "2018-06-17T10:46:22+00:00",
+              "createdBy": "admin",
+              "id": 1,
+              "isActive": true,
+              "name": "Open",
+              "updatedAt": "2018-06-17T10:46:22+00:00",
+              "updatedBy": "admin"
+            },
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          }
+        ],
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "files": [
+        {
+          "@id": "/files/21",
+          "@type": "https://schema.org/MediaObject",
+          "contentUrl": null,
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "id": 21,
+          "isActive": true,
+          "mimeType": null,
+          "originalName": null,
+          "size": null,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1"
+        }
+      ],
+      "id": 91,
+      "isActive": true,
+      "name": "Scenario document",
+      "projects": [],
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "location": "/documents/91"
+    },
+    "status": 201
+  }
+}

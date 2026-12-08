@@ -1,0 +1,68 @@
+{
+  "database": {
+    "document": [],
+    "document_file": [
+      {
+        "document_id": 7,
+        "file_id": 1
+      },
+      {
+        "document_id": 15,
+        "file_id": 1
+      },
+      {
+        "document_id": 17,
+        "file_id": 1
+      },
+      {
+        "document_id": 19,
+        "file_id": 1
+      },
+      {
+        "document_id": 40,
+        "file_id": 1
+      },
+      {
+        "document_id": 71,
+        "file_id": 1
+      },
+      {
+        "document_id": 74,
+        "file_id": 1
+      }
+    ],
+    "file": [
+      {
+        "content_url": "testfile.txt",
+        "created_at": "2024-01-15 10:00:00",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "mime_type": "plain/text",
+        "original_name": "Rosamond Anderson",
+        "size": "29140945298",
+        "updated_at": "2024-01-15 10:00:00",
+        "updated_by": null
+      }
+    ],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /files/{id}.{_format}"
+    ],
+    "test": "DELETE /files/1 with a bad token [P:api:DELETE /files/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

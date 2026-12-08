@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /histories/{entity}/{entityId}"
+    ],
+    "test": "entity history of an unknown entity name [P:api:GET /histories/{entity}/{entityId}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Internal Server Error",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 500
+  }
+}

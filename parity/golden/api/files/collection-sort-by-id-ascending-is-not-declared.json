@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /files.{_format}"
+    ],
+    "test": "collection sort by id ascending is not declared [P:api:GET /files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/files",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/files/20",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/19",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/18",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/17",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/16",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/15",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/14",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/13",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/12",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/11",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/10",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/9",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/8",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/7",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/6",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/5",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/4",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/3",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/2",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/files/1",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:totalItems": 20,
+      "hydra:view": {
+        "@id": "/files?order%5Bid%5D=asc",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

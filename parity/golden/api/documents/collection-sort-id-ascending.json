@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /documents.{_format}"
+    ],
+    "test": "collection sort id ascending [P:api:GET /documents.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Document",
+      "@id": "/documents",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/documents/1",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Pat Lebsack MD",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Dulce Metz DDS",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Kamille Lemke",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/7",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 7,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Alena Armstrong",
+              "size": "106531927105",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 1,
+          "isActive": true,
+          "name": "LightGreen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/2",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Pat Lebsack MD",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Dulce Metz DDS",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Kamille Lemke",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/6",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 6,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Newell Robel",
+              "size": "46808039747",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 2,
+          "isActive": true,
+          "name": "DeepPink",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/3",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Pat Lebsack MD",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Dulce Metz DDS",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Kamille Lemke",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/12",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 12,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Ms. Trycia Casper V",
+              "size": "72604794875",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 3,
+          "isActive": true,
+          "name": "SlateGray",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/4",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Pat Lebsack MD",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Dulce Metz DDS",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Kamille Lemke",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/13",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 13,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Prof. Yasmine Macejkovic PhD",
+              "size": "61178527202",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 4,
+          "isActive": true,
+          "name": "YellowGreen",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/documents/5",
+          "@type": "Document",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "projects": [
+              {
+                "@id": "/projects/3",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 3,
+                "isActive": true,
+                "name": "Pat Lebsack MD",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/2",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 2,
+                "isActive": true,
+                "name": "Dulce Metz DDS",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              },
+              {
+                "@id": "/projects/1",
+                "@type": "Project",
+                "createdAt": "2024-01-15T10:00:00+00:00",
+                "createdBy": null,
+                "description": null,
+                "id": 1,
+                "isActive": true,
+                "name": "Kamille Lemke",
+                "status": {
+                  "@id": "/project_statuses/1",
+                  "@type": "ProjectStatus",
+                  "createdAt": "2018-06-17T10:46:22+00:00",
+                  "createdBy": "admin",
+                  "id": 1,
+                  "isActive": true,
+                  "name": "Open",
+                  "updatedAt": "2018-06-17T10:46:22+00:00",
+                  "updatedBy": "admin"
+                },
+                "updatedAt": "2024-01-15T10:00:00+00:00",
+                "updatedBy": null
+              }
+            ],
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "files": [
+            {
+              "@id": "/files/18",
+              "@type": "https://schema.org/MediaObject",
+              "contentUrl": "testfile.txt",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 18,
+              "isActive": true,
+              "mimeType": "plain/text",
+              "originalName": "Freda Kohler",
+              "size": "30741618494",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 5,
+          "isActive": true,
+          "name": "PaleTurquoise",
+          "projects": [],
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "client",
+            "required": false,
+            "variable": "client[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/documents{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,client,client[],order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 90,
+      "hydra:view": {
+        "@id": "/documents?itemsPerPage=5&order%5Bid%5D=asc&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/documents?itemsPerPage=5&order%5Bid%5D=asc&page=1",
+        "hydra:last": "/documents?itemsPerPage=5&order%5Bid%5D=asc&page=18",
+        "hydra:next": "/documents?itemsPerPage=5&order%5Bid%5D=asc&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
