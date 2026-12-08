@@ -23,14 +23,15 @@ This repository holds the new inshop CRM API, a NestJS service in strict TypeScr
 
 ### States
 
-The coverage check computes the status of each row of the coverage list:
+The coverage check prints `not covered` as `pending` and `recorded on legacy` as `recorded`, and computes the status of each row of the coverage list:
 
-| Status             | Meaning                                                                  |
-| ------------------ | ------------------------------------------------------------------------ |
-| not covered        | No test carries the row's id.                                            |
-| recorded on legacy | A test with the id has a golden file written by the legacy target.       |
-| holds on new       | The same test passes against the new target with the golden unchanged.   |
-| named difference   | The new target differs on purpose, and the requirements name the change. |
+| Status             | Meaning                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------- |
+| not covered        | No test carries the row's id.                                                         |
+| recorded on legacy | A test with the id has a golden file written by the legacy target.                    |
+| holds on new       | The same test passes against the new target with the golden unchanged.                |
+| named difference   | The new target differs on purpose, and the requirements name the change.              |
+| absent             | The request names it, but the legacy code does not have it; kept by hand in the list. |
 
 ### Flow
 
@@ -60,6 +61,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 ## Part 3: Processes
 
 - [Parity harness](architecture/parity-harness.md): how the legacy API starts on a fixed clock, how goldens are recorded, normalised and compared.
+- [Parity coverage](architecture/parity-coverage.md): how the coverage list is made, how a test records a row, and how the check works out each status and fails.
 
 ## Part 4: Decisions
 

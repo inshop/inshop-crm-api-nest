@@ -2,7 +2,8 @@
   "entry": [
     "src/main.ts",
     "parity/{api,e2e}/*/normalise.ts",
-    "parity/stubs/*/main.ts"
+    "parity/stubs/*/main.ts",
+    "parity/coverage/{dump,main}.ts"
   ],
   "jest": { "config": ["jest.config.json", "parity/jest.config.json"] },
   "ignore": [

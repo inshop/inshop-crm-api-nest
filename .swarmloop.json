@@ -21,6 +21,7 @@
     "npm run knip",
     "npm run build",
     "npm run smoke",
-    "npm run parity:api"
+    "npm run parity:api",
+    "npm run parity:coverage"
   ]
 }
