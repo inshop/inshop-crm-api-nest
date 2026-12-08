@@ -26,7 +26,9 @@ RUN apt-get update \
  && for module in ctype iconv intl mbstring dom simplexml tokenizer fileinfo openssl sodium json pdo_pgsql; do \
       php -m | grep -qix "$module" || { echo "missing PHP module: $module" >&2; exit 1; }; \
     done
-COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+# Composer 2.4.1 (released 2022-08-20) is the release the getcomposer.org installer served on 23.08.2022,
+# which the production image inshopgroup/docker-inshop-crm-api-php-fpm-prod:php8.1 installed; it serves only the legacy API's committed composer.lock.
+COPY --from=composer:2.4.1 /usr/bin/composer /usr/bin/composer
 
 # PostgreSQL 16 server and client tools from the PGDG repository; no cluster is created
 # (force-confold keeps that setting when PGDG upgrades postgresql-common).
@@ -67,7 +69,7 @@ RUN npx -y playwright@${PLAYWRIGHT_VERSION} install chromium
 USER root
 
 # Legacy API and admin at the commits pinned in legacy.lock, the only place that holds them.
-COPY .swarmloop/legacy.lock /tmp/legacy.lock
+COPY legacy.lock /tmp/legacy.lock
 RUN . /tmp/legacy.lock \
  && git clone "$LEGACY_API_URL" /opt/legacy/api \
  && git -C /opt/legacy/api checkout --detach "$LEGACY_API_SHA" \
@@ -79,7 +81,10 @@ RUN . /tmp/legacy.lock \
 
 USER sandbox
 WORKDIR /opt/legacy/api
-RUN composer install --no-interaction --prefer-dist
+# The legacy API installs from its committed composer.lock, unchanged. A failed install ends the step with Composer's own error.
+RUN composer install --no-interaction --prefer-dist > /tmp/composer-install.log 2>&1 \
+ && cat /tmp/composer-install.log && rm /tmp/composer-install.log \
+ || { status=$?; echo "composer install failed (exit $status); Composer's output:" >&2; tail -n 50 /tmp/composer-install.log >&2; exit "$status"; }
 WORKDIR /opt/legacy/admin
 RUN PATH="$LEGACY_NODE_BIN:$PATH" yarn install --frozen-lockfile
 
