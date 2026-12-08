@@ -1,7 +1,10 @@
 {
   "testEnvironment": "node",
-  "roots": ["<rootDir>/src"],
-  "testRegex": "\\.spec\\.ts$",
+  "roots": ["<rootDir>/src", "<rootDir>/parity", "<rootDir>/scripts"],
+  "testMatch": [
+    "<rootDir>/src/**/*.spec.ts",
+    "<rootDir>/{parity,scripts}/**/*.unit.spec.ts"
+  ],
   "extensionsToTreatAsEsm": [".ts"],
   "moduleNameMapper": { "^(\\.{1,2}/.*)\\.js$": "$1" },
   "transform": { "^.+\\.ts$": ["ts-jest", { "useESM": true }] }
