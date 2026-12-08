@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "rows": [
+      "entity:Contact",
+      "api:POST /contacts.{_format}",
+      "api:GET /contacts/{id}.{_format}",
+      "api:PUT /contacts/{id}.{_format}",
+      "api:DELETE /contacts/{id}.{_format}"
+    ],
+    "test": "flow read [P:entity:Contact] [P:api:POST /contacts.{_format}] [P:api:GET /contacts/{id}.{_format}] [P:api:PUT /contacts/{id}.{_format}] [P:api:DELETE /contacts/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Contact",
+      "@id": "/contacts/21",
+      "@type": "Contact",
+      "client": {
+        "@id": "/clients/2",
+        "@type": "Client",
+        "createdAt": "2024-01-01T09:52:35+00:00",
+        "createdBy": null,
+        "id": 2,
+        "isActive": true,
+        "name": "Alvena Dibbert",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "contactType": {
+        "@id": "/contact_types/1",
+        "@type": "ContactType",
+        "createdAt": "2018-06-16T11:56:28+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Phone",
+        "updatedAt": "2018-06-16T11:56:28+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "id": 21,
+      "isActive": true,
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1",
+      "value": "+48 600 100 200"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

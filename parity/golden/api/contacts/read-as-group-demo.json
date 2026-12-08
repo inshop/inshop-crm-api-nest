@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /contacts/{id}.{_format}"
+    ],
+    "test": "read as group Demo [P:api:GET /contacts/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Contact",
+      "@id": "/contacts/1",
+      "@type": "Contact",
+      "client": {
+        "@id": "/clients/1",
+        "@type": "Client",
+        "createdAt": "2024-01-10T19:29:32+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Ashly Smitham",
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "contactType": {
+        "@id": "/contact_types/1",
+        "@type": "ContactType",
+        "createdAt": "2018-06-16T11:56:28+00:00",
+        "createdBy": null,
+        "id": 1,
+        "isActive": true,
+        "name": "Phone",
+        "updatedAt": "2018-06-16T11:56:28+00:00",
+        "updatedBy": null
+      },
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "id": 1,
+      "isActive": true,
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null,
+      "value": "+1.619.817.5189"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
