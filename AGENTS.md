@@ -5,7 +5,8 @@ Rules for every change in this repository. Each is checked by a check (commands 
 ## Numbers
 
 - A product file has at most 400 counted lines (blank lines and comments do not count). A function has complexity 20 at most.
-- A folder holds at most 12 product files; a subfolder holds at least 3. A file name does not repeat its folder. No folder is named `utils`, `helpers`, `misc` or `common`. Tests and fixtures do not count.
+- A folder holds at most 12 product files; a subfolder holds at least 3, unless it holds only subfolders and no file of its own (a grouping folder, anywhere, `src/` included). A file name does not repeat its folder. No folder is named `utils`, `helpers`, `misc` or `common`. Tests and fixtures do not count.
+- The recorded suite folders `parity/api`, `parity/e2e`, `parity/scenarios` and `parity/golden`, with everything under them, are test and fixture folders: the structure check skips them.
 - A change to the limits is made here and in the checks together.
 
 ## Size and shape
@@ -34,7 +35,7 @@ Rules for every change in this repository. Each is checked by a check (commands 
 ## Code
 
 - An outside service sits behind an interface of its kind.
-- Time, configuration and logs each go through one place. The settings and their defaults live in `src/config/`; no value that belongs there is written in the code.
+- Time, configuration and logs each go through one place. The settings and their defaults live in `src/config/`; no value that belongs there is written in the code. The parity suite's settings and defaults live in `parity/harness/settings.ts`, because `parity/` never imports `src/`.
 - A secret is never logged, put in a URL or sent to a client.
 
 ## Database
