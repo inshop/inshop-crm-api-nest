@@ -13,7 +13,7 @@
     "structure": "node scripts/checks/structure.mts",
     "deps": "depcruise --config .dependency-cruiser.cjs . && node scripts/checks/layers.mts",
     "knip": "knip",
-    "smoke": "npm run build && node scripts/checks/smoke.mts",
+    "smoke": "node scripts/checks/smoke.mts",
     "parity:up": "node parity/harness/stack/up.ts",
     "parity:down": "node parity/harness/stack/down.ts",
     "parity:snapshot": "node parity/harness/stack/snapshot.ts",

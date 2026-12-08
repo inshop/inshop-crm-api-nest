@@ -45,7 +45,7 @@ describe('contacts collection', () => {
     ['middle page', 4],
     ['last page', LAST_PAGE],
     ['page past the last', LAST_PAGE + 1],
-  ])('%s %s', async (name, page) => {
+  ])(`list %s ${ROW}`, async (name, page) => {
     const title = `list ${name} ${ROW}`;
     const response = await get(
       `itemsPerPage=${String(PAGE_SIZE)}&page=${String(page)}`,
@@ -76,7 +76,7 @@ describe('contacts collection', () => {
     ['order contact type name descending', 'order[contactType.name]=desc'],
     ['order createdAt ascending', 'order[createdAt]=asc'],
     ['order updatedAt descending', 'order[updatedAt]=desc'],
-  ])('%s %s', async (name, query) => {
+  ])(`list %s ${ROW}`, async (name, query) => {
     await matchesGolden(AREA, `list ${name} ${ROW}`, await get(query));
   });
 

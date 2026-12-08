@@ -68,7 +68,7 @@ describe('contact_types writes', () => {
     ['missing name', {}],
     ['name of the wrong type', { name: 12 }],
     ['null name', { name: null }],
-  ] as [string, Json][])('create with %s %s', async (name, body) => {
+  ] as [string, Json][])(`create with %s ${POST}`, async (name, body) => {
     await recordWrite(
       `create with ${name} ${POST}`,
       PATH,
@@ -109,7 +109,7 @@ describe('contact_types writes', () => {
   it.each([
     ['blank name', { name: '' }],
     ['name of the wrong type', { name: 12 }],
-  ] as [string, Json][])('update with %s %s', async (name, body) => {
+  ] as [string, Json][])(`update with %s ${PUT}`, async (name, body) => {
     const path = await create('To update badly');
     await recordWrite(
       `update with ${name} ${PUT}`,

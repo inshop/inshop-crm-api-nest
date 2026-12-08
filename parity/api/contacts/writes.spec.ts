@@ -82,7 +82,7 @@ describe('contacts writes', () => {
     );
   });
 
-  it.each(INVALID)('create with %s %s', async (name, body) => {
+  it.each(INVALID)(`create with %s ${POST}`, async (name, body) => {
     await recordWrite(
       `create with ${name} ${POST}`,
       PATH,
@@ -120,7 +120,7 @@ describe('contacts writes', () => {
     );
   });
 
-  it.each(INVALID)('update with %s %s', async (name, body) => {
+  it.each(INVALID)(`update with %s ${PUT}`, async (name, body) => {
     const path = await create('to-update-badly@example.com');
     await recordWrite(
       `update with ${name} ${PUT}`,
