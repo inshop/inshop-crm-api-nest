@@ -1,3 +1,4 @@
+import { query } from '../../harness/database.ts';
 import { matchesGolden } from '../project/golden.ts';
 import { send } from '../project/requests.ts';
 import { actorFor, actorName } from '../project/resource.ts';
@@ -26,28 +27,6 @@ async function demo(): Promise<string> {
   return (await actorFor(tasks)).authorization;
 }
 
-/**
- * Marks every open task due on or before the clock's date Done, in one read and one batch of
- * requests: the deadline list shows only the 20 earliest of them.
- */
-async function closeOpenTasks(authorization: string): Promise<void> {
-  const open = await send(
-    authorization,
-    'GET',
-    `${tasks.path}?status.id[]=1&status.id[]=2&deadline[before]=2024-01-15&itemsPerPage=100`,
-  );
-  const { 'hydra:member': members } = (await open.json()) as {
-    'hydra:member': { id: number }[];
-  };
-  await Promise.all(
-    members.map(({ id }) =>
-      send(authorization, 'PUT', `${tasks.path}/${String(id)}`, {
-        status: DONE,
-      }),
-    ),
-  );
-}
-
 describe('deadline list of the snapshot', () => {
   for (const action of WHO) {
     it(`snapshot as ${actorName(tasks, action)} [P:${DEADLINE_ROW}]`, () =>
@@ -64,9 +43,15 @@ describe('deadline list of the snapshot', () => {
 // Open tasks of the snapshot all fall due before the clock; closing them leaves room to see the
 // day before, the day of and the day after it, and a task that is Done.
 describe('deadline list around the fixed clock', () => {
-  // Two hooks, so that each has its own time limit on a slow machine.
+  // The recording needs only the closed state, so it is set through SQL on the snapshot; the
+  // tasks it shows are created through the API, in a hook of their own.
   beforeAll(async () => {
-    await closeOpenTasks(await demo());
+    // Status 3 is /task_statuses/3 (Done), 1 and 2 are the open ones: the same tasks as the
+    // list filter status.id[]=1&status.id[]=2&deadline[before]=2024-01-15.
+    await query(
+      'UPDATE task SET status_id = 3 WHERE status_id IN (1, 2) AND deadline <= $1',
+      ['2024-01-15'],
+    );
   });
 
   beforeAll(async () => {
