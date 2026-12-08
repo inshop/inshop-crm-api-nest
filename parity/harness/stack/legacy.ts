@@ -3,6 +3,7 @@ import {
   existsSync,
   mkdirSync,
   readFileSync,
+  symlinkSync,
   writeFileSync,
 } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -49,6 +50,12 @@ export function prepareLegacyApp(settings: ParitySettings): string {
       verbatimSymlinks: true,
       filter: (source) => !skipped.includes(source),
     });
+  }
+  // twig.yaml reads templates/, but the legacy keeps its mail views in src/Resources/views;
+  // the copy links them so the mail can render (the legacy dir is not touched).
+  const templates = join(appDir, 'templates');
+  if (!existsSync(templates)) {
+    symlinkSync(join(appDir, 'src', 'Resources', 'views'), templates);
   }
   const jwtDir = join(appDir, 'config', 'jwt');
   mkdirSync(jwtDir, { recursive: true });
