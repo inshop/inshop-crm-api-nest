@@ -1,0 +1,35 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "project_status": [
+      {
+        "created_at": "2018-06-17T10:46:22",
+        "created_by": "admin",
+        "id": 1,
+        "is_active": true,
+        "name": "Open",
+        "updated_at": "2018-06-17T10:46:22",
+        "updated_by": "admin"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /project_statuses/{id}.{_format}"
+    ],
+    "test": "bad token DELETE item [P:api:DELETE /project_statuses/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

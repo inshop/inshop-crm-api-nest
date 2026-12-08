@@ -1,0 +1,31 @@
+{
+  "database": {
+    "count": 2,
+    "history": [
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:15:\"Renamed (ID: 1)\";}",
+        "id": 435,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\Label",
+        "object_id": null,
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "label": []
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /labels/{id}.{_format}"
+    ],
+    "test": "delete as Demo [P:api:DELETE /labels/{id}.{_format}]"
+  },
+  "response": {
+    "body": "",
+    "headers": {
+      "cache-control": "no-cache, private"
+    },
+    "status": 204
+  }
+}

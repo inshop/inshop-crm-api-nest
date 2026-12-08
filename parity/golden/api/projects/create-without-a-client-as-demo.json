@@ -1,0 +1,33 @@
+{
+  "database": {
+    "count": 32,
+    "history": [],
+    "project": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /projects.{_format}"
+    ],
+    "test": "create without a client as Demo [P:api:POST /projects.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "client: This value should not be blank.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "client"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

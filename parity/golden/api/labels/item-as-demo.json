@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /labels/{id}.{_format}",
+      "entity:Label"
+    ],
+    "test": "item as Demo [P:api:GET /labels/{id}.{_format}] [P:entity:Label]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Label",
+      "@id": "/labels/1",
+      "@type": "Label",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "id": 1,
+      "isActive": true,
+      "name": "Alpha",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

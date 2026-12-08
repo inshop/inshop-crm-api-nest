@@ -1,0 +1,43 @@
+{
+  "database": {
+    "count": 90,
+    "history": [],
+    "task": [
+      {
+        "assignee_id": 1,
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "deadline": "2024-01-24",
+        "description": null,
+        "google_event_id": null,
+        "id": 1,
+        "is_active": true,
+        "name": "Prof. Malachi Schaden Jr.",
+        "project_id": 1,
+        "status_id": 3,
+        "time_estimated": 1560,
+        "time_spent": 1560,
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /tasks/{id}.{_format}"
+    ],
+    "test": "expired token PUT item [P:api:PUT /tasks/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

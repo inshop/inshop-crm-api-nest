@@ -1,0 +1,31 @@
+{
+  "database": {
+    "count": 30,
+    "history": [
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:16:\"Renamed (ID: 32)\";}",
+        "id": 435,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\Project",
+        "object_id": null,
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "project": []
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /projects/{id}.{_format}"
+    ],
+    "test": "delete as ROLE_PROJECT_DELETE [P:api:DELETE /projects/{id}.{_format}]"
+  },
+  "response": {
+    "body": "",
+    "headers": {
+      "cache-control": "no-cache, private"
+    },
+    "status": 204
+  }
+}

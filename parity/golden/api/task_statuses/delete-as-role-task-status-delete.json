@@ -1,0 +1,31 @@
+{
+  "database": {
+    "count": 4,
+    "history": [
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:15:\"Renamed (ID: 5)\";}",
+        "id": 436,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\TaskStatus",
+        "object_id": null,
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "task_status": []
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /task_statuses/{id}.{_format}"
+    ],
+    "test": "delete as ROLE_TASK_STATUS_DELETE [P:api:DELETE /task_statuses/{id}.{_format}]"
+  },
+  "response": {
+    "body": "",
+    "headers": {
+      "cache-control": "no-cache, private"
+    },
+    "status": 204
+  }
+}

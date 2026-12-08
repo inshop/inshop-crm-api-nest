@@ -1,0 +1,26 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "label": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /labels.{_format}"
+    ],
+    "test": "create with a number as name as Demo [P:api:POST /labels.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "The type of the \"name\" attribute must be \"string\", \"integer\" given.",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 400
+  }
+}

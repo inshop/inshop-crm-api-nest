@@ -1,0 +1,26 @@
+{
+  "database": {
+    "count": 97,
+    "history": [],
+    "task": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /tasks.{_format}"
+    ],
+    "test": "create with an impossible deadline as Demo [P:api:POST /tasks.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Failed to parse time string (2024-13-45) at position 6 (3): Unexpected character",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 400
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /task_statuses/{id}.{_format}",
+      "entity:TaskStatus"
+    ],
+    "test": "item as ROLE_TASK_STATUS_SHOW [P:api:GET /task_statuses/{id}.{_format}] [P:entity:TaskStatus]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/TaskStatus",
+      "@id": "/task_statuses/1",
+      "@type": "TaskStatus",
+      "createdAt": "2018-06-17T09:06:06+00:00",
+      "createdBy": "admin",
+      "id": 1,
+      "isActive": true,
+      "name": "To do",
+      "updatedAt": "2018-06-17T09:06:06+00:00",
+      "updatedBy": "admin"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

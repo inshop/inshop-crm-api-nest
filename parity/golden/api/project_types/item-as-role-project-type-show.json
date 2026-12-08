@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /project_types/{id}.{_format}",
+      "entity:ProjectType"
+    ],
+    "test": "item as ROLE_PROJECT_TYPE_SHOW [P:api:GET /project_types/{id}.{_format}] [P:entity:ProjectType]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ProjectType",
+      "@id": "/project_types/1",
+      "@type": "ProjectType",
+      "createdAt": "2018-07-19T20:31:09+00:00",
+      "createdBy": "admin",
+      "id": 1,
+      "isActive": true,
+      "name": "Internal",
+      "updatedAt": "2018-07-19T20:31:12+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

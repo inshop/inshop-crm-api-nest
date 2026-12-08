@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /project_statuses/{id}.{_format}",
+      "entity:ProjectStatus"
+    ],
+    "test": "item as ROLE_PROJECT_STATUS_SHOW [P:api:GET /project_statuses/{id}.{_format}] [P:entity:ProjectStatus]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ProjectStatus",
+      "@id": "/project_statuses/1",
+      "@type": "ProjectStatus",
+      "createdAt": "2018-06-17T10:46:22+00:00",
+      "createdBy": "admin",
+      "id": 1,
+      "isActive": true,
+      "name": "Open",
+      "updatedAt": "2018-06-17T10:46:22+00:00",
+      "updatedBy": "admin"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
