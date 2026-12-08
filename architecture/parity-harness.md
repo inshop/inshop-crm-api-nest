@@ -29,7 +29,7 @@ The suite hooks are in `parity/jest.config.json`: `suite-setup.ts` (refuse a rec
 
 ## Normalise
 
-`normalise/core.ts` replaces the values every area shares (JWTs, refresh tokens) with numbered placeholders such as `<jwt:1>`. `normalise/registry.ts` loads every `parity/api/*/normalise.ts` and `parity/e2e/*/normalise.ts`; each default-exports a `Rule[]` (`{ claim, placeholder, match? }`, where `claim` is the one key it rewrites). To add rules, an area creates `parity/api/<area>/normalise.ts` beside its tests and touches no other file. Two rules that claim the same key (the core included) make the registry throw, naming both files. Rules apply the same way to both targets.
+`normalise/core.ts` replaces the values every area shares (JWTs, refresh tokens) with numbered placeholders such as `<jwt:1>`. It also replaces every stored password hash it finds in a body or a database row with the single placeholder `<password_hash>` (no number): it matches the hash's own format (bcrypt `$2y$`/`$2b$`, argon2i, argon2id, as the legacy's Symfony `auto` hasher writes them), never a column name, and the core claims `password_hash`. `normalise/registry.ts` loads every `parity/api/*/normalise.ts` and `parity/e2e/*/normalise.ts`; each default-exports a `Rule[]` (`{ claim, placeholder, match? }`, where `claim` is the one key it rewrites). To add rules, an area creates `parity/api/<area>/normalise.ts` beside its tests and touches no other file. Two rules that claim the same key (the core included) make the registry throw, naming both files. Rules apply the same way to both targets.
 
 ## Compare
 
