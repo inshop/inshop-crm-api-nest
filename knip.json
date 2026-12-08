@@ -1,0 +1,4 @@
+{
+  "ignore": ["scripts/checks/fixtures/**"],
+  "ignoreBinaries": ["initdb", "pg_ctl"]
+}

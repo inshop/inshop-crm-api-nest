@@ -1,0 +1,31 @@
+name: CI
+
+on: push
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      RUN_CHECKS: |
+        const { execSync } = require('node:child_process');
+        const config = require('./.swarmloop.json');
+        for (const command of [config.setup, ...config.checks]) {
+          console.log('::group::' + command);
+          try {
+            execSync(command, { stdio: 'inherit' });
+          } catch {
+            console.log('::endgroup::');
+            process.exit(1);
+          }
+          console.log('::endgroup::');
+        }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the environment image
+        run: docker build -f .swarmloop/Dockerfile -t inshop-crm-api-nest-env .swarmloop
+      - name: Let the image's sandbox user (uid 1000) write to the checkout
+        run: sudo chown -R 1000:1000 "$GITHUB_WORKSPACE"
+      - name: Run the setup and every check of .swarmloop.json in order
+        run: >-
+          docker run --rm -e RUN_CHECKS -v "$GITHUB_WORKSPACE:/work" -w /work
+          inshop-crm-api-nest-env node -e "$RUN_CHECKS"
