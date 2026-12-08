@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "rows": [
+      "screen:login:redirect"
+    ],
+    "screen": "login",
+    "state": "logout",
+    "test": "[P:screen:login:redirect] logout",
+    "width": 390
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/",
+  "texts": [
+    "Sign in to start the session",
+    "Username",
+    "Password",
+    "SIGN IN",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}

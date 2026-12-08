@@ -26,7 +26,7 @@ test.describe('login screen', () => {
   }) => {
     await fillSignIn(page, { username: '', password: '' });
     await submitSignIn(page);
-    await expect(page.getByText(REFUSED).first()).toBeVisible();
+    await page.getByText(REFUSED).first().waitFor();
     await captureState(SCREEN, 'validation-errors', rowIds(test.info().title));
   });
 
@@ -36,13 +36,14 @@ test.describe('login screen', () => {
   }) => {
     await fillSignIn(page, { username: 'demo', password: 'wrong' });
     await submitSignIn(page);
-    await expect(page.getByText(REFUSED).first()).toBeVisible();
+    await page.getByText(REFUSED).first().waitFor();
     await captureState(SCREEN, 'wrong-password', rowIds(test.info().title));
   });
 
   test('[P:screen:login:success] signed in', async ({ page, captureState }) => {
     await signInAsGroup(page, 'Demo');
-    await page.waitForLoadState('networkidle');
+    // The dashboard fills in after its own requests; the deadline reminder's table footer is the last part.
+    await page.getByText('1-10 of 20').waitFor();
     await captureState(SCREEN, 'success', rowIds(test.info().title));
   });
 
@@ -51,7 +52,7 @@ test.describe('login screen', () => {
     await signOut(page);
     await page.goto('/dashboard');
     await expect(page).toHaveURL((url) => url.pathname === '/');
-    await expect(page.locator('input[name="login"]')).toBeVisible();
+    await page.locator('input[name="login"]').waitFor();
     await captureState(SCREEN, 'logout', rowIds(test.info().title));
   });
 });

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "rows": [
+      "screen:login:form"
+    ],
+    "screen": "login",
+    "state": "empty",
+    "test": "[P:screen:login:form] empty sign-in form",
+    "width": 1440
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/",
+  "texts": [
+    "Sign in to start the session",
+    "Username",
+    "Password",
+    "SIGN IN",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}
