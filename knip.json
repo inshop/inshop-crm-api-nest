@@ -1,4 +1,14 @@
 {
-  "ignore": ["scripts/checks/fixtures/**"],
-  "ignoreBinaries": ["initdb", "pg_ctl"]
+  "entry": [
+    "src/main.ts",
+    "parity/{api,e2e}/*/normalise.ts",
+    "parity/stubs/*/main.ts"
+  ],
+  "jest": { "config": ["jest.config.json", "parity/jest.config.json"] },
+  "ignore": [
+    "scripts/checks/fixtures/**",
+    "parity/harness/normalise/fixtures/**"
+  ],
+  "ignoreBinaries": ["initdb", "pg_ctl"],
+  "ignoreDependencies": ["@types/smtp-server"]
 }

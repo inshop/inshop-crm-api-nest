@@ -29,3 +29,17 @@ jobs:
         run: >-
           docker run --rm -e RUN_CHECKS -v "$GITHUB_WORKSPACE:/work" -w /work
           inshop-crm-api-nest-env node -e "$RUN_CHECKS"
+
+  parity-api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the environment image
+        run: docker build -f .swarmloop/Dockerfile -t inshop-crm-api-nest-env .swarmloop
+      - name: Let the image's sandbox user (uid 1000) write to the checkout
+        run: sudo chown -R 1000:1000 "$GITHUB_WORKSPACE"
+      - name: Run the parity suite twice in compare mode against legacy
+        run: >-
+          docker run --rm -v "$GITHUB_WORKSPACE:/work" -w /work
+          inshop-crm-api-nest-env sh -c
+          'npm ci && npm run parity:api && npm run parity:api'

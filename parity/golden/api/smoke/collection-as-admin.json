@@ -1,0 +1,739 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /roles.{_format}"
+    ],
+    "test": "collection as admin [P:api:GET /roles.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Role",
+      "@id": "/roles",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/roles/91",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 91,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/19",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Calendar",
+          "role": "ROLE_OTHER_CALENDAR",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/90",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 90,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/19",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Search",
+          "role": "ROLE_OTHER_SEARCH",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/89",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 89,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/18",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Dashboard",
+          "role": "ROLE_USER_DASHBOARD",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/88",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 88,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/18",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Delete",
+          "role": "ROLE_USER_DELETE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/87",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 87,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/18",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Update",
+          "role": "ROLE_USER_UPDATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/86",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 86,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/18",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Show",
+          "role": "ROLE_USER_SHOW",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/85",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 85,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/18",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Create",
+          "role": "ROLE_USER_CREATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/84",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 84,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/18",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "List",
+          "role": "ROLE_USER_LIST",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/83",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 83,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/17",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Delete",
+          "role": "ROLE_TASK_STATUS_DELETE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/82",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 82,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/17",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Update",
+          "role": "ROLE_TASK_STATUS_UPDATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/81",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 81,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/17",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Show",
+          "role": "ROLE_TASK_STATUS_SHOW",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/80",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 80,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/17",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Create",
+          "role": "ROLE_TASK_STATUS_CREATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/79",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 79,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/17",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "List",
+          "role": "ROLE_TASK_STATUS_LIST",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/78",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 78,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/16",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Deadline",
+          "role": "ROLE_TASK_DEADLINE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/77",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 77,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/16",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Delete",
+          "role": "ROLE_TASK_DELETE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/76",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 76,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/16",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Update",
+          "role": "ROLE_TASK_UPDATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/75",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 75,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/16",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Show",
+          "role": "ROLE_TASK_SHOW",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/74",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 74,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/16",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Create",
+          "role": "ROLE_TASK_CREATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/73",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 73,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/16",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "List",
+          "role": "ROLE_TASK_LIST",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/72",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 72,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/15",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Delete",
+          "role": "ROLE_ROLE_DELETE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/71",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 71,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/15",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Update",
+          "role": "ROLE_ROLE_UPDATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/70",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 70,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/15",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Show",
+          "role": "ROLE_ROLE_SHOW",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/69",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 69,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/15",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Create",
+          "role": "ROLE_ROLE_CREATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/68",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 68,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/15",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "List",
+          "role": "ROLE_ROLE_LIST",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/67",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 67,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/14",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Delete",
+          "role": "ROLE_PROJECT_TYPE_DELETE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/66",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 66,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/14",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Update",
+          "role": "ROLE_PROJECT_TYPE_UPDATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/65",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 65,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/14",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Show",
+          "role": "ROLE_PROJECT_TYPE_SHOW",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/64",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 64,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/14",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Create",
+          "role": "ROLE_PROJECT_TYPE_CREATE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/63",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 63,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/14",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "List",
+          "role": "ROLE_PROJECT_TYPE_LIST",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/roles/62",
+          "@type": "Role",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 62,
+          "isActive": true,
+          "module": {
+            "@id": "/modules/13",
+            "@type": "Module",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "isActive": true,
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "name": "Delete",
+          "role": "ROLE_PROJECT_STATUS_DELETE",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/roles{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 91,
+      "hydra:view": {
+        "@id": "/roles?page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/roles?page=1",
+        "hydra:last": "/roles?page=4",
+        "hydra:next": "/roles?page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

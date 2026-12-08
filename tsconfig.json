@@ -10,8 +10,9 @@
     "target": "ES2022",
     "skipLibCheck": true,
     "types": ["node", "jest"],
+    "rewriteRelativeImportExtensions": true,
     "noEmit": true
   },
-  "include": ["src/**/*", "scripts/**/*"],
+  "include": ["src/**/*", "parity/**/*", "scripts/**/*"],
   "exclude": ["scripts/checks/fixtures", "dist", "node_modules"]
 }

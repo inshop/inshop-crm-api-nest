@@ -8,6 +8,12 @@ const SKIPPED_FOLDERS = new Set([
   'fixtures',
   '__tests__',
 ]);
+const SKIPPED_PATHS = new Set([
+  'parity/api',
+  'parity/e2e',
+  'parity/scenarios',
+  'parity/golden',
+]);
 const GRAB_BAG_FOLDERS = new Set(['utils', 'helpers', 'misc', 'common']);
 const MAX_FILES_PER_FOLDER = 12;
 const MIN_FILES_PER_SUBFOLDER = 3;
@@ -32,16 +38,16 @@ function repeatsFolder(fileName: string, folderName: string): boolean {
 
 function checkFolder(folder: string, name: string, isRoot: boolean): void {
   const entries = readdirSync(folder, { withFileTypes: true });
-  const files = entries.filter(
-    (entry) => entry.isFile() && !isTestFile(entry.name),
-  );
+  const allFiles = entries.filter((entry) => entry.isFile());
+  const files = allFiles.filter((entry) => !isTestFile(entry.name));
 
   if (files.length > MAX_FILES_PER_FOLDER) {
     violations.push(
       `${folder}: ${String(files.length)} product files, at most ${String(MAX_FILES_PER_FOLDER)}`,
     );
   }
-  if (!isRoot && files.length < MIN_FILES_PER_SUBFOLDER) {
+  const groupsOnly = allFiles.length === 0;
+  if (!isRoot && !groupsOnly && files.length < MIN_FILES_PER_SUBFOLDER) {
     violations.push(
       `${folder}: ${String(files.length)} product files, a subfolder holds at least ${String(MIN_FILES_PER_SUBFOLDER)}`,
     );
@@ -57,8 +63,13 @@ function checkFolder(folder: string, name: string, isRoot: boolean): void {
     }
   }
   for (const entry of entries) {
-    if (entry.isDirectory() && !SKIPPED_FOLDERS.has(entry.name)) {
-      checkFolder(join(folder, entry.name), entry.name, false);
+    const path = join(folder, entry.name);
+    if (
+      entry.isDirectory() &&
+      !SKIPPED_FOLDERS.has(entry.name) &&
+      !SKIPPED_PATHS.has(path)
+    ) {
+      checkFolder(path, entry.name, false);
     }
   }
 }

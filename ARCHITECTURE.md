@@ -51,7 +51,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 | Folder            | Job                                                                                                   |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
 | `src/`            | The new API. `app.module.ts` is the one root module; `config/` holds the settings and their defaults. |
-| `parity/`         | The parity suite: recordings, stubs, the normaliser, golden files. Added by later tasks.              |
+| `parity/`         | The parity suite: recordings, stubs, the normaliser, golden files.                                    |
 | `docs/`           | Documents; `docs/PARITY.md` is the coverage list.                                                     |
 | `.swarmloop/`     | The environment image (`Dockerfile`) and the legacy repository pins (`legacy.lock`).                  |
 | `scripts/checks/` | The check scripts that are not an existing tool: structure, layers and smoke, with fixtures.          |
@@ -59,7 +59,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 
 ## Part 3: Processes
 
-No process has its own file yet. Each file under `architecture/` will describe one process and be linked here, one line each.
+- [Parity harness](architecture/parity-harness.md): how the legacy API starts on a fixed clock, how goldens are recorded, normalised and compared.
 
 ## Part 4: Decisions
 
@@ -71,3 +71,4 @@ No process has its own file yet. Each file under `architecture/` will describe o
 6. 2026-12-08: `package.json` and `package-lock.json` are made only by npm and committed together, because the environment's setup runs `npm ci` whenever a `package.json` exists.
 7. 2026-12-08: This base replaces task nest-base, whose branch could not get past environment setup.
 8. 2026-12-08: The project is ESM (`"type": "module"`) because the installed Nest packages are ES modules only; Jest runs in ESM mode for the same reason.
+9. 2026-12-08: A folder with only subfolders is exempt from the minimum of 3 files, and `parity/api`, `parity/e2e`, `parity/scenarios` and `parity/golden` are test and fixture folders the structure check skips, because a grouping folder is not a split of files and recorded tests and goldens are data. The parity suite's settings live in `parity/harness/settings.ts`, because `parity/` never imports `src/`.

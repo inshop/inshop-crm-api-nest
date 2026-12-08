@@ -20,6 +20,7 @@
     "npm run deps",
     "npm run knip",
     "npm run build",
-    "npm run smoke"
+    "npm run smoke",
+    "npm run parity:api"
   ]
 }

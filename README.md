@@ -1,6 +1,6 @@
 # inshop-crm-api-nest
 
-The new NestJS API for inshop CRM (strict TypeScript, TypeORM, PostgreSQL), plus the parity suite that records the legacy system and proves the new API against it. The parity suite lives under `parity/` and is added by later tasks.
+The new NestJS API for inshop CRM (strict TypeScript, TypeORM, PostgreSQL), plus the parity suite that records the legacy system and proves the new API against it. The parity suite lives under `parity/` (see [architecture/parity-harness.md](architecture/parity-harness.md)).
 
 Read [ARCHITECTURE.md](ARCHITECTURE.md) for the design and [AGENTS.md](AGENTS.md) for the rules every change follows.
 
@@ -23,15 +23,28 @@ Or export the variables and run `npm start`. The app answers on `PORT` (default 
 
 Each check is its own command, listed in `.swarmloop.json` in this order and run by the CI job `checks` (`.github/workflows/ci.yml`):
 
-| Command             | What it checks                                                              |
-| ------------------- | --------------------------------------------------------------------------- |
-| `npm run format`    | Prettier: every file is formatted.                                          |
-| `npm run lint`      | ESLint with the typescript-eslint strict type-checked preset.               |
-| `npm run typecheck` | `tsc` in strict mode.                                                       |
-| `npm run test`      | Jest unit tests, in random order.                                           |
-| `npm run size`      | A product file has at most 400 counted lines; a function has complexity 20. |
-| `npm run structure` | Folder shape: file counts, no repeated folder name, no grab-bag folders.    |
-| `npm run deps`      | No import cycles; `src/` and `parity/` never import each other.             |
-| `npm run knip`      | No unused files, exports or dependencies.                                   |
-| `npm run build`     | `nest build` compiles the app to `dist/`.                                   |
-| `npm run smoke`     | Starts the built app with a temporary PostgreSQL and checks it answers.     |
+| Command              | What it checks                                                                                         |
+| -------------------- | ------------------------------------------------------------------------------------------------------ |
+| `npm run format`     | Prettier: every file is formatted.                                                                     |
+| `npm run lint`       | ESLint with the typescript-eslint strict type-checked preset.                                          |
+| `npm run typecheck`  | `tsc` in strict mode.                                                                                  |
+| `npm run test`       | Jest unit tests, in random order.                                                                      |
+| `npm run size`       | A product file has at most 400 counted lines; a function has complexity 20.                            |
+| `npm run structure`  | Folder shape: file counts, no repeated folder name, no grab-bag folders.                               |
+| `npm run deps`       | No import cycles; `src/` and `parity/` never import each other.                                        |
+| `npm run knip`       | No unused files, exports or dependencies.                                                              |
+| `npm run build`      | `nest build` compiles the app to `dist/`.                                                              |
+| `npm run smoke`      | Starts the built app with a temporary PostgreSQL and checks it answers.                                |
+| `npm run parity:api` | Runs the recorded parity tests in compare mode against the legacy API; job `parity-api` runs it twice. |
+
+## Parity commands
+
+The parity suite runs against the legacy API from `/opt/legacy/api`. The CI job `parity-api` runs `npm run parity:api` twice.
+
+| Command                   | What it does                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------- |
+| `npm run parity:up`       | Starts PostgreSQL with the snapshot, the stubs and the legacy API on the fixed clock. |
+| `npm run parity:down`     | Stops every process of the stack.                                                     |
+| `npm run parity:snapshot` | Remakes `parity/fixtures/legacy.sql`.                                                 |
+| `npm run parity:record`   | Records the goldens from the legacy target; refuses any other target.                 |
+| `npm run parity:api`      | Runs the recorded tests in compare mode.                                              |
