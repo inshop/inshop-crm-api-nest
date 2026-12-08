@@ -39,7 +39,7 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 
 ### Rules
 
-1. The parity suite reaches a target only through HTTP, the browser and SQL reads of the database. A setting chooses the target (legacy or new).
+1. The parity suite reaches a target only through HTTP, the browser and SQL on the database: reads, and setup of state on the restored snapshot that no golden records. A setting chooses the target (legacy or new).
 2. Golden files are written only by running against the legacy target. They are never edited by hand or to make the new code pass.
 3. One normaliser handles every value that cannot be fixed, the same way for both targets: a core plus a registry that loads each recording area's `normalise.ts`.
 4. Each outside service is replaced by one stub that answers both targets and records what each asked for.
@@ -76,3 +76,4 @@ fixture snapshot -> target under a fixed clock -> request or screen -> normalise
 8. 2026-12-08: The project is ESM (`"type": "module"`) because the installed Nest packages are ES modules only; Jest runs in ESM mode for the same reason.
 9. 2026-12-08: A folder with only subfolders is exempt from the minimum of 3 files, and `parity/api`, `parity/e2e`, `parity/scenarios` and `parity/golden` are test and fixture folders the structure check skips, because a grouping folder is not a split of files and recorded tests and goldens are data. The parity suite's settings live in `parity/harness/settings.ts`, because `parity/` never imports `src/`.
 10. 2026-12-08: `@playwright/test` is pinned to the environment image's Playwright version, 1.65.2, so the Chromium the image installs is the one the tests drive.
+11. 2026-12-08: A recorded test sets up state that its golden does not record through SQL on the restored snapshot, not through a burst of legacy writes in a hook, because such a burst outruns Jest's hook limit on a loaded machine and leaves requests running into the next file's database, against rule 5. Writes a golden records stay API requests.

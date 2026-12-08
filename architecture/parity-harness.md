@@ -25,6 +25,8 @@ The suite hooks are in `parity/jest.config.json`: `suite-setup.ts` (refuse a rec
 
 `parity/fixtures/legacy.sql` is the state every test file starts from. Remake it with `npm run parity:snapshot`: it runs the steps of the legacy `setup.sh` (schema, migrations, doctrine fixtures load) on the fixed clock, with the Faker seeds set in `parity/fixtures/seed.php`, then `pg_dump`, and removes the random `\restrict` lines so the dump is the same each time.
 
+A recorded test sets up state that its golden does not record through `query()` in `parity/harness/database.ts`, on the selected target's database, the same way for both targets (the closed tasks of `parity/api/tasks/deadline.spec.ts` are an example). Writes a golden records (history, table rows, responses) stay API requests.
+
 ## Record and the guard
 
 `npm run parity:record` runs the suite with `PARITY_MODE=record`. `golden/guard.ts` (`assertRecordAllowed`) throws unless the target is legacy, and runs before any golden is written. A golden is never edited by hand.
