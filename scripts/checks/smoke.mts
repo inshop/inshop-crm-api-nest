@@ -71,7 +71,12 @@ async function waitForAnswer(
   throw new Error(`the app did not answer within ${String(POLL_LIMIT_MS)} ms`);
 }
 
+function buildApp(): void {
+  execFileSync('npm', ['run', 'build'], { stdio: 'inherit' });
+}
+
 async function main(): Promise<void> {
+  buildApp();
   const dir = mkdtempSync(join(tmpdir(), 'smoke-'));
   const [appPort, databasePort] = [await freePort(), await freePort()];
   let output = '';
