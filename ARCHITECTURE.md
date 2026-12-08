@@ -1,0 +1,73 @@
+# Architecture
+
+This repository holds the new inshop CRM API, a NestJS service in strict TypeScript with TypeORM and PostgreSQL, and the parity suite that records the legacy system and proves the new API against it.
+
+- Part 1 is the core: the concepts, the states, the flow and the rules, one per mechanism.
+- Part 2 maps the code by folder.
+- Part 3 indexes the processes, one file each under `architecture/`.
+- Part 4 lists the decisions with their dates and reasons.
+
+## Part 1: The core
+
+### Concepts
+
+| Concept          | Meaning                                                                                                                |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| legacy target    | The legacy API and admin, pinned in `.swarmloop/legacy.lock` and read-only, run from `/opt/legacy` in the image.       |
+| new target       | The API of this repository, built from `src/`.                                                                         |
+| golden file      | The normalised answer of the legacy target to one request or screen, stored under `parity/`.                           |
+| normaliser       | The one place that makes a value that cannot be fixed (ids, timestamps, tokens) comparable, the same for both targets. |
+| stub             | The one replacement of an outside service; it answers both targets and records what each asked for.                    |
+| fixture snapshot | The database state every test starts from, restored before each test.                                                  |
+| coverage list    | `docs/PARITY.md`: one row per behavior people rely on, each with an id that tests carry.                               |
+
+### States
+
+The coverage check computes the status of each row of the coverage list:
+
+| Status             | Meaning                                                                  |
+| ------------------ | ------------------------------------------------------------------------ |
+| not covered        | No test carries the row's id.                                            |
+| recorded on legacy | A test with the id has a golden file written by the legacy target.       |
+| holds on new       | The same test passes against the new target with the golden unchanged.   |
+| named difference   | The new target differs on purpose, and the requirements name the change. |
+
+### Flow
+
+fixture snapshot -> target under a fixed clock -> request or screen -> normaliser -> compare with golden
+
+### Rules
+
+1. The parity suite reaches a target only through HTTP, the browser and SQL reads of the database. A setting chooses the target (legacy or new).
+2. Golden files are written only by running against the legacy target. They are never edited by hand or to make the new code pass.
+3. One normaliser handles every value that cannot be fixed, the same way for both targets: a core plus a registry that loads each recording area's `normalise.ts`.
+4. Each outside service is replaced by one stub that answers both targets and records what each asked for.
+5. Runs are steady: one fixed clock for every process, fixed seeds, and the fixture snapshot restored before each test.
+6. `docs/PARITY.md` is the coverage list. Each row has an id, tests carry the ids, and the coverage check computes each row's status.
+7. The layer rule: `src/` never imports `parity/`, and `parity/` never imports `src/`. `npm run deps` enforces it and proves, on a fixture, that it rejects both imports.
+
+## Part 2: Map of the code
+
+| Folder            | Job                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------- |
+| `src/`            | The new API. `app.module.ts` is the one root module; `config/` holds the settings and their defaults. |
+| `parity/`         | The parity suite: recordings, stubs, the normaliser, golden files. Added by later tasks.              |
+| `docs/`           | Documents; `docs/PARITY.md` is the coverage list.                                                     |
+| `.swarmloop/`     | The environment image (`Dockerfile`) and the legacy repository pins (`legacy.lock`).                  |
+| `scripts/checks/` | The check scripts that are not an existing tool: structure, layers and smoke, with fixtures.          |
+| `.github/`        | The CI workflow, which runs the checks of `.swarmloop.json` in the image.                             |
+
+## Part 3: Processes
+
+No process has its own file yet. Each file under `architecture/` will describe one process and be linked here, one line each.
+
+## Part 4: Decisions
+
+1. 2026-12-07: The environment pins the legacy API and admin in `.swarmloop/legacy.lock`, so every run records the same legacy system.
+2. 2026-12-07: The legacy repositories are read-only, including the environment's copy under `/opt/legacy`, so a recording never changes what it records.
+3. 2026-12-07: The legacy API installs its committed Symfony 6.1.3 lock with Composer 2.4.1, the release of its production build period, so the install is the one that was shipped.
+4. 2026-12-07: The legacy admin builds on Node 16, the version it was built for.
+5. 2026-12-08: The new API is NestJS, strict TypeScript, TypeORM and PostgreSQL, as the requirements name.
+6. 2026-12-08: `package.json` and `package-lock.json` are made only by npm and committed together, because the environment's setup runs `npm ci` whenever a `package.json` exists.
+7. 2026-12-08: This base replaces task nest-base, whose branch could not get past environment setup.
+8. 2026-12-08: The project is ESM (`"type": "module"`) because the installed Nest packages are ES modules only; Jest runs in ESM mode for the same reason.

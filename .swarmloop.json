@@ -9,5 +9,17 @@
   ],
   "design": {
     "approval": "planner"
-  }
+  },
+  "checks": [
+    "npm run format",
+    "npm run lint",
+    "npm run typecheck",
+    "npm run test",
+    "npm run size",
+    "npm run structure",
+    "npm run deps",
+    "npm run knip",
+    "npm run build",
+    "npm run smoke"
+  ]
 }
