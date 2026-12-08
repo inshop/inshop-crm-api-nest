@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /countries.{_format}"
+    ],
+    "test": "list filter, search, order and page combined [P:api:GET /countries.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Country",
+      "@id": "/countries",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/countries/3",
+          "@type": "Country",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 3,
+          "isActive": true,
+          "name": "Montserrat",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/countries/2",
+          "@type": "Country",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 2,
+          "isActive": true,
+          "name": "Serbia",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/countries{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,order[id],order[name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 5,
+      "hydra:view": {
+        "@id": "/countries?name=e&createdAt%5Bafter%5D=2018-06-16T11%3A56%3A30&order%5Bname%5D=asc&itemsPerPage=2&page=2",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/countries?name=e&createdAt%5Bafter%5D=2018-06-16T11%3A56%3A30&order%5Bname%5D=asc&itemsPerPage=2&page=1",
+        "hydra:last": "/countries?name=e&createdAt%5Bafter%5D=2018-06-16T11%3A56%3A30&order%5Bname%5D=asc&itemsPerPage=2&page=3",
+        "hydra:next": "/countries?name=e&createdAt%5Bafter%5D=2018-06-16T11%3A56%3A30&order%5Bname%5D=asc&itemsPerPage=2&page=3",
+        "hydra:previous": "/countries?name=e&createdAt%5Bafter%5D=2018-06-16T11%3A56%3A30&order%5Bname%5D=asc&itemsPerPage=2&page=1"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

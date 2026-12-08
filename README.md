@@ -34,7 +34,7 @@ Each check is its own command, listed in `.swarmloop.json` in this order and run
 | `npm run deps`            | No import cycles; `src/` and `parity/` never import each other.                                                                                                    |
 | `npm run knip`            | No unused files, exports or dependencies.                                                                                                                          |
 | `npm run build`           | `nest build` compiles the app to `dist/`.                                                                                                                          |
-| `npm run smoke`           | Starts the built app with a temporary PostgreSQL and checks it answers.                                                                                            |
+| `npm run smoke`           | Builds the app, starts it with a temporary PostgreSQL and checks it answers.                                                                                       |
 | `npm run parity:api`      | Runs the recorded parity tests in compare mode against the legacy API; job `parity-api` runs it twice.                                                             |
 | `npm run parity:coverage` | Works out the status of each row of `docs/PARITY.md` from the goldens; fails on a dump route with no row, a golden id with no row, or an absent row with a golden. |
 
