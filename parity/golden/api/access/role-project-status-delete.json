@@ -1,0 +1,496 @@
+{
+  "meta": {
+    "rows": [
+      "access-api:ROLE_PROJECT_STATUS_DELETE"
+    ],
+    "test": "ROLE_PROJECT_STATUS_DELETE [P:access-api:ROLE_PROJECT_STATUS_DELETE]"
+  },
+  "routes": {
+    "api:ANY /contexts/{shortName}.{_format}": {
+      "access": "allowed",
+      "status": 404
+    },
+    "api:ANY /docs.{_format}": {
+      "access": "allowed",
+      "status": 401
+    },
+    "api:ANY /frontend/token/refresh": {
+      "access": "allowed",
+      "status": 500
+    },
+    "api:ANY /{index}.{_format}": {
+      "access": "allowed",
+      "status": 200
+    },
+    "api:DELETE /addresses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /clients/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /contact_types/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /contacts/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /countries/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /documents/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /files/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /groups/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /labels/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /languages/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /modules/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /project_statuses/{id}.{_format}": {
+      "access": "allowed",
+      "status": 500
+    },
+    "api:DELETE /project_types/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /projects/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /roles/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /task_statuses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /tasks/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:DELETE /users/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /addresses.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /addresses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /clients.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /clients/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /clients/{id}/addresses.{_format}": {
+      "access": "allowed",
+      "rows": [
+        "/addresses/13",
+        "/addresses/26",
+        "/addresses/40",
+        "/addresses/50"
+      ],
+      "status": 200,
+      "total": 4
+    },
+    "api:GET /clients/{id}/contacts.{_format}": {
+      "access": "allowed",
+      "rows": [
+        "/contacts/1",
+        "/contacts/2"
+      ],
+      "status": 200,
+      "total": 2
+    },
+    "api:GET /clients/{id}/documents.{_format}": {
+      "access": "allowed",
+      "rows": [
+        "/documents/1",
+        "/documents/2",
+        "/documents/3",
+        "/documents/4",
+        "/documents/5",
+        "/documents/6",
+        "/documents/7",
+        "/documents/8",
+        "/documents/9"
+      ],
+      "status": 200,
+      "total": 9
+    },
+    "api:GET /clients/{id}/documents/{documents}/files.{_format}": {
+      "access": "allowed",
+      "rows": [
+        "/files/7"
+      ],
+      "status": 200,
+      "total": 1
+    },
+    "api:GET /clients/{id}/projects.{_format}": {
+      "access": "allowed",
+      "rows": [
+        "/projects/1",
+        "/projects/2",
+        "/projects/3"
+      ],
+      "status": 200,
+      "total": 3
+    },
+    "api:GET /contact_types.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /contact_types/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /contacts.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /contacts/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /countries.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /countries/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /documents.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /documents/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /documents/{id}/files.{_format}": {
+      "access": "allowed",
+      "rows": [
+        "/files/7"
+      ],
+      "status": 200,
+      "total": 1
+    },
+    "api:GET /files.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /files/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /frontend/login/{token}": {
+      "access": "allowed",
+      "status": 401
+    },
+    "api:GET /frontend/profile/me": {
+      "access": "allowed",
+      "status": 401
+    },
+    "api:GET /groups.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /groups/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /histories.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /histories/{entity}/{entityId}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /histories/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /labels.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /labels/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /languages.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /languages/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /modules.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /modules/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /project_statuses.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /project_statuses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /project_types.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /project_types/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /projects.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /projects/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /roles.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /roles/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /task_statuses.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /task_statuses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /tasks.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /tasks/deadline": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /tasks/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /users.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /users/dashboard": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:GET /users/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /addresses.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /clients.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /contact_types.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /contacts.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /countries.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /documents.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /files": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /frontend/login": {
+      "access": "allowed",
+      "status": 400
+    },
+    "api:POST /frontend/remind/password": {
+      "access": "allowed",
+      "status": 422
+    },
+    "api:POST /frontend/signup": {
+      "access": "allowed",
+      "status": 500
+    },
+    "api:POST /groups.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /labels.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /languages.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /login": {
+      "access": "allowed",
+      "status": 400
+    },
+    "api:POST /modules.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /project_statuses.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /project_types.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /projects.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /roles.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /task_statuses.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /tasks.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:POST /users.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /addresses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /clients/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /contact_types/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /contacts/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /countries/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /documents/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /files/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /frontend/profile/me": {
+      "access": "allowed",
+      "status": 401
+    },
+    "api:PUT /groups/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /labels/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /languages/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /modules/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /project_statuses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /project_types/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /projects/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /roles/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /task_statuses/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /tasks/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    },
+    "api:PUT /users/{id}.{_format}": {
+      "access": "denied",
+      "status": 403
+    }
+  }
+}
