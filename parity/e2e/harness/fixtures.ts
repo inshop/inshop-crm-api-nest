@@ -1,6 +1,7 @@
 import { test as base, expect } from '@playwright/test';
 import { closeDatabase } from '../../harness/database.ts';
 import { readParitySettings } from '../../harness/settings.ts';
+import { adminBaseUrl } from '../../harness/target.ts';
 import { clockInstant } from '../../harness/stack/clock.ts';
 import { restoreSnapshot } from '../../harness/stack/postgres.ts';
 import { captureState } from './capture.ts';
@@ -11,7 +12,11 @@ type CaptureState = (
   rowIds: string[],
 ) => Promise<void>;
 
-/** The Playwright test: every test starts from the snapshot, and its browser runs on the fixed clock. */
+/**
+ * The Playwright test: every test starts from the snapshot, and its browser runs on the fixed clock
+ * and talks to the admin only (the admin's web font comes from the network, so a screenshot would
+ * differ between a machine with a network and one without).
+ */
 export const test = base.extend<{
   snapshot: undefined;
   captureState: CaptureState;
@@ -27,7 +32,13 @@ export const test = base.extend<{
     { auto: true },
   ],
   page: async ({ page }, use) => {
-    await page.clock.setFixedTime(clockInstant(readParitySettings()));
+    const settings = readParitySettings();
+    const adminOrigin = new URL(adminBaseUrl(settings)).origin;
+    await page.route(
+      (url) => url.origin !== adminOrigin,
+      (route) => route.abort(),
+    );
+    await page.clock.setFixedTime(clockInstant(settings));
     await use(page);
   },
   captureState: async ({ page }, use, testInfo) => {
