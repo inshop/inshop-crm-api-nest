@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /contacts.{_format}"
+    ],
+    "test": "list [P:api:GET /contacts.{_format}] expired token"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

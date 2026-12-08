@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients/{id}/documents/{documents}/files.{_format}"
+    ],
+    "test": "document files as role ROLE_FILE_LIST [P:api:GET /clients/{id}/documents/{documents}/files.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/File",
+      "@id": "/clients/1/documents/1/files",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/files/7",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:totalItems": 1
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

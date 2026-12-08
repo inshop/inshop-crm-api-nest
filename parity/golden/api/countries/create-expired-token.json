@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "rows": [
+      "api:POST /countries.{_format}"
+    ],
+    "test": "create [P:api:POST /countries.{_format}] expired token"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

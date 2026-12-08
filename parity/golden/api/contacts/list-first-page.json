@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /contacts.{_format}"
+    ],
+    "test": "list first page [P:api:GET /contacts.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Contact",
+      "@id": "/contacts",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/contacts/22",
+          "@type": "Contact",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "contactType": {
+            "@id": "/contact_types/2",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mobile",
+            "updatedAt": "2018-06-16T11:56:39+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "id": 22,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1",
+          "value": "filled-21@example.com"
+        },
+        {
+          "@id": "/contacts/21",
+          "@type": "Contact",
+          "client": {
+            "@id": "/clients/1",
+            "@type": "Client",
+            "createdAt": "2024-01-10T19:29:32+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Ashly Smitham",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "contactType": {
+            "@id": "/contact_types/2",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mobile",
+            "updatedAt": "2018-06-16T11:56:39+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": "1",
+          "id": 21,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": "1",
+          "value": "filled-20@example.com"
+        },
+        {
+          "@id": "/contacts/20",
+          "@type": "Contact",
+          "client": {
+            "@id": "/clients/10",
+            "@type": "Client",
+            "createdAt": "2023-12-24T17:52:01+00:00",
+            "createdBy": null,
+            "id": 10,
+            "isActive": true,
+            "name": "Rebekah Ullrich",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "contactType": {
+            "@id": "/contact_types/2",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mobile",
+            "updatedAt": "2018-06-16T11:56:39+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 20,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "forest13@lueilwitz.com"
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "value",
+            "required": false,
+            "variable": "value"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "contactType.name",
+            "required": false,
+            "variable": "contactType.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "value",
+            "required": false,
+            "variable": "order[value]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "contactType.name",
+            "required": false,
+            "variable": "order[contactType.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/contacts{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],value,contactType.name,order[id],order[value],order[contactType.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 22,
+      "hydra:view": {
+        "@id": "/contacts?itemsPerPage=3&page=1",
+        "@type": "hydra:PartialCollectionView",
+        "hydra:first": "/contacts?itemsPerPage=3&page=1",
+        "hydra:last": "/contacts?itemsPerPage=3&page=8",
+        "hydra:next": "/contacts?itemsPerPage=3&page=2"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

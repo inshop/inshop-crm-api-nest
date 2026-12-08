@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients/{id}.{_format}"
+    ],
+    "test": "read unknown id [P:api:GET /clients/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Not Found",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 404
+  }
+}
