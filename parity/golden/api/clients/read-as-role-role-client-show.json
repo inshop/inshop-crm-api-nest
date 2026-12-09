@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /clients/{id}.{_format}"
+    ],
+    "test": "read as role ROLE_CLIENT_SHOW [P:api:GET /clients/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Client",
+      "@id": "/clients/2",
+      "@type": "Client",
+      "addresses": [
+        {
+          "@id": "/addresses/45",
+          "@type": "Address",
+          "apartment": "140",
+          "building": "28",
+          "city": "Port Kennedimouth",
+          "comment": "Dr. Arely Morissette",
+          "country": {
+            "@id": "/countries/5",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 5,
+            "isActive": true,
+            "name": "Serbia",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "172 Irma View\nLake Ellenbury, IL 65195",
+          "id": 45,
+          "isActive": true,
+          "postCode": "60199",
+          "region": "23616 Willow Ways\nJasperfurt, VT 74977-0942",
+          "street": "74923 Stamm Cape",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/30",
+          "@type": "Address",
+          "apartment": "85",
+          "building": "98",
+          "city": "Chasebury",
+          "comment": "Leonardo Jast II",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Thailand",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "826 Meredith Well Suite 998\nRosenbaumborough, MT 44622-8490",
+          "id": 30,
+          "isActive": true,
+          "postCode": "92155",
+          "region": "4838 Langosh Tunnel\nFabiolahaven, WI 31959",
+          "street": "6428 Ratke Dale",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/22",
+          "@type": "Address",
+          "apartment": "128",
+          "building": "161",
+          "city": "South Oranton",
+          "comment": "Carley Hammes",
+          "country": {
+            "@id": "/countries/1",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Thailand",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "1466 Reggie Flats\nRodgertown, AZ 76301",
+          "id": 22,
+          "isActive": true,
+          "postCode": "67969-3883",
+          "region": "23579 Johnson Tunnel\nNorachester, MD 18209-0472",
+          "street": "48195 Labadie Streets Apt. 070",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/10",
+          "@type": "Address",
+          "apartment": "65",
+          "building": "92",
+          "city": "Hegmannfort",
+          "comment": "Joy Stracke",
+          "country": {
+            "@id": "/countries/4",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 4,
+            "isActive": true,
+            "name": "Kazakhstan",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "4503 Reilly Isle\nLegrosshire, GA 27832",
+          "id": 10,
+          "isActive": true,
+          "postCode": "59080-0149",
+          "region": "99348 Santina Path Suite 875\nWunschmouth, MA 62788",
+          "street": "83227 Madeline Key",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/addresses/2",
+          "@type": "Address",
+          "apartment": "90",
+          "building": "107",
+          "city": "Breitenbergland",
+          "comment": "Curtis Olson",
+          "country": {
+            "@id": "/countries/3",
+            "@type": "Country",
+            "createdAt": "2024-01-15T10:00:00+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Montserrat",
+            "updatedAt": "2024-01-15T10:00:00+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "district": "27681 Kohler Pass Apt. 520\nSouth Bridgette, AK 47706",
+          "id": 2,
+          "isActive": true,
+          "postCode": "54654",
+          "region": "8886 Fay Crossing\nNathenside, MS 17926",
+          "street": "48292 Steuber Pike",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "contacts": [
+        {
+          "@id": "/contacts/4",
+          "@type": "Contact",
+          "contactType": {
+            "@id": "/contact_types/2",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "Mobile",
+            "updatedAt": "2018-06-16T11:56:39+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 4,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "zrice@gmail.com"
+        },
+        {
+          "@id": "/contacts/3",
+          "@type": "Contact",
+          "contactType": {
+            "@id": "/contact_types/1",
+            "@type": "ContactType",
+            "createdAt": "2018-06-16T11:56:28+00:00",
+            "createdBy": null,
+            "id": 1,
+            "isActive": true,
+            "name": "Phone",
+            "updatedAt": "2018-06-16T11:56:28+00:00",
+            "updatedBy": null
+          },
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 3,
+          "isActive": true,
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null,
+          "value": "502.239.3060"
+        }
+      ],
+      "createdAt": "2024-01-01T09:52:35+00:00",
+      "createdBy": null,
+      "description": "Totam et sed ratione amet et. Rerum adipisci nemo velit nihil. Aut praesentium perferendis hic autem.",
+      "id": 2,
+      "isActive": true,
+      "labels": [],
+      "name": "Alvena Dibbert",
+      "projects": [
+        {
+          "@id": "/projects/6",
+          "@type": "Project",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 6,
+          "isActive": true,
+          "name": "Dr. Odessa Thompson IV",
+          "status": {
+            "@id": "/project_statuses/3",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T10:26:45+00:00",
+            "createdBy": null,
+            "id": 3,
+            "isActive": true,
+            "name": "Closed",
+            "updatedAt": "2018-06-17T10:27:48+00:00",
+            "updatedBy": null
+          },
+          "type": {
+            "@id": "/project_types/3",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Other",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/5",
+          "@type": "Project",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 5,
+          "isActive": true,
+          "name": "Weston Pfannerstill",
+          "status": {
+            "@id": "/project_statuses/2",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T09:17:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "In Progress",
+            "updatedAt": "2018-06-17T09:17:39+00:00",
+            "updatedBy": null
+          },
+          "type": {
+            "@id": "/project_types/2",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "External",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/projects/4",
+          "@type": "Project",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 4,
+          "isActive": true,
+          "name": "Cyril Medhurst",
+          "status": {
+            "@id": "/project_statuses/2",
+            "@type": "ProjectStatus",
+            "createdAt": "2018-06-17T09:17:39+00:00",
+            "createdBy": null,
+            "id": 2,
+            "isActive": true,
+            "name": "In Progress",
+            "updatedAt": "2018-06-17T09:17:39+00:00",
+            "updatedBy": null
+          },
+          "type": {
+            "@id": "/project_types/2",
+            "@type": "ProjectType",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "External",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null,
+      "username": "dwisoky@yahoo.com"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

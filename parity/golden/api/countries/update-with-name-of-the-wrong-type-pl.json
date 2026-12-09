@@ -1,0 +1,89 @@
+{
+  "database": {
+    "country": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "id": 1,
+        "is_active": true,
+        "name": "Thailand",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "id": 2,
+        "is_active": true,
+        "name": "Serbia",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "id": 3,
+        "is_active": true,
+        "name": "Montserrat",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "id": 4,
+        "is_active": true,
+        "name": "Kazakhstan",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "id": 5,
+        "is_active": true,
+        "name": "Serbia",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null
+      },
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "id": 6,
+        "is_active": true,
+        "name": "To update badly",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1"
+      },
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "id": 7,
+        "is_active": true,
+        "name": "To update badly",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1"
+      }
+    ],
+    "history": []
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /countries/{id}.{_format}"
+    ],
+    "test": "update with name of the wrong type [P:api:PUT /countries/{id}.{_format}] (pl)"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "The type of the \"name\" attribute must be \"string\", \"integer\" given.",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 400
+  }
+}

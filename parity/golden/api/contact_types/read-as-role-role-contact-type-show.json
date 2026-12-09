@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /contact_types/{id}.{_format}"
+    ],
+    "test": "read as role ROLE_CONTACT_TYPE_SHOW [P:api:GET /contact_types/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ContactType",
+      "@id": "/contact_types/2",
+      "@type": "ContactType",
+      "createdAt": "2018-06-16T11:56:39+00:00",
+      "createdBy": null,
+      "id": 2,
+      "isActive": true,
+      "name": "Mobile",
+      "updatedAt": "2018-06-16T11:56:39+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

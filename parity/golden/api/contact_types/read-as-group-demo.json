@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /contact_types/{id}.{_format}"
+    ],
+    "test": "read as group Demo [P:api:GET /contact_types/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ContactType",
+      "@id": "/contact_types/1",
+      "@type": "ContactType",
+      "createdAt": "2018-06-16T11:56:28+00:00",
+      "createdBy": null,
+      "id": 1,
+      "isActive": true,
+      "name": "Phone",
+      "updatedAt": "2018-06-16T11:56:28+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}
