@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "rows": [
+      "screen:group:filter"
+    ],
+    "screen": "group",
+    "state": "filter-no-match",
+    "test": "[P:screen:group:filter] filter with no match",
+    "width": 390
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/group",
+  "texts": [
+    "Roxanne Doyle",
+    "Groups list",
+    "ID",
+    "Name",
+    "Is active",
+    "Created at",
+    "Updated at",
+    "Actions",
+    "No matching records",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}

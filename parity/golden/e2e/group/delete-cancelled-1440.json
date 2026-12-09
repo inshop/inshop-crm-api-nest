@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "rows": [
+      "screen:group:delete-confirm"
+    ],
+    "screen": "group",
+    "state": "delete-cancelled",
+    "test": "[P:screen:group:delete-confirm] cancelled from show",
+    "width": 1440
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/group/2/show",
+  "texts": [
+    "Dashboard",
+    "Calendar",
+    "Clients",
+    "Projects",
+    "Tasks",
+    "Documents",
+    "Contacts",
+    "Dictionaries",
+    "Users",
+    "Maintenance",
+    "Inshop CRM",
+    "Roxanne Doyle",
+    "Group 02",
+    "GENERAL INFORMATION",
+    "ROLES",
+    "HISTORY",
+    "Field\tValue",
+    "Name\tGroup 02",
+    "Is active",
+    "Yes",
+    "Created at\t01-02-2024",
+    "Updated at\t01-02-2024",
+    "Updated by",
+    "EDIT",
+    "BACK TO LIST",
+    "DELETE",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "rows": [
+      "screen:group:show"
+    ],
+    "screen": "group",
+    "state": "show",
+    "test": "[P:screen:group:show] detail view",
+    "width": 390
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/group/2/show",
+  "texts": [
+    "Roxanne Doyle",
+    "Group 02",
+    "GENERAL INFORMATION",
+    "ROLES",
+    "HISTORY",
+    "Field",
+    "Name",
+    "Value",
+    "Group 02",
+    "Field",
+    "Is active",
+    "Value",
+    "Yes",
+    "Field",
+    "Created at",
+    "Value",
+    "01-02-2024",
+    "Field",
+    "Updated at",
+    "Value",
+    "01-02-2024",
+    "Field",
+    "Updated by",
+    "Value",
+    "EDIT",
+    "BACK TO LIST",
+    "DELETE",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}
