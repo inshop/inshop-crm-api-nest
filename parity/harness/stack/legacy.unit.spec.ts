@@ -24,6 +24,7 @@ describe('legacy stack configuration', () => {
     PARITY_LEGACY_PORT: '18088',
     PARITY_MAIL_PORT: '12525',
     PARITY_DB_PORT: '15432',
+    PARITY_PHP_WORKERS: '3',
   });
 
   beforeAll(() => {
@@ -69,6 +70,8 @@ describe('legacy stack configuration', () => {
     expect(nginx).toContain('daemon off;');
     expect(nginx).toContain(`pid ${runDir}/nginx.master.pid;`);
     expect(nginx).toContain(`error_log ${runDir}/nginx.error.log;`);
+    expect(fpm).toContain('pm = static');
+    expect(fpm).toContain('pm.max_children = 3');
     expect(fpm).toContain('clear_env = no');
     expect(fpm).toContain('daemonize = no');
     expect(fpm).toContain(`pid = ${runDir}/php-fpm.master.pid`);

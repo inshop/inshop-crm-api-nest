@@ -1,4 +1,4 @@
-import { tmpdir } from 'node:os';
+import { availableParallelism, tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { readParitySettings } from './settings.ts';
 
@@ -12,6 +12,7 @@ describe('readParitySettings', () => {
     legacyPort: 8088,
     databasePort: 55432,
     mailPort: 2525,
+    phpWorkers: availableParallelism(),
     legacyDatabase: 'inshop_crm_legacy',
     newUrl: 'http://127.0.0.1:3000',
     newDatabase: 'inshop_crm',
@@ -45,6 +46,7 @@ describe('readParitySettings', () => {
         PARITY_LEGACY_PORT: '9000',
         PARITY_DB_PORT: '9001',
         PARITY_MAIL_PORT: '9002',
+        PARITY_PHP_WORKERS: '6',
         PARITY_LEGACY_DATABASE: 'old',
         PARITY_NEW_URL: 'http://127.0.0.1:4000',
         PARITY_NEW_DATABASE: 'fresh',
@@ -65,6 +67,7 @@ describe('readParitySettings', () => {
       legacyPort: 9000,
       databasePort: 9001,
       mailPort: 9002,
+      phpWorkers: 6,
       legacyDatabase: 'old',
       newUrl: 'http://127.0.0.1:4000',
       newDatabase: 'fresh',
@@ -100,6 +103,14 @@ describe('readParitySettings', () => {
     expect(() =>
       readParitySettings({ PARITY_SCREENSHOT_TOLERANCE: '2' }),
     ).toThrow('PARITY_SCREENSHOT_TOLERANCE must be a number from 0 to 1');
+  });
+
+  it('throws on an invalid PARITY_PHP_WORKERS', () => {
+    for (const value of ['0', 'x']) {
+      expect(() => readParitySettings({ PARITY_PHP_WORKERS: value })).toThrow(
+        'PARITY_PHP_WORKERS must be an integer of at least 1',
+      );
+    }
   });
 
   it('throws on an invalid port', () => {

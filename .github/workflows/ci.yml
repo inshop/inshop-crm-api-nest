@@ -32,17 +32,21 @@ jobs:
 
   parity-api:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2]
     steps:
       - uses: actions/checkout@v4
       - name: Build the environment image
         run: docker build -f .swarmloop/Dockerfile -t inshop-crm-api-nest-env .swarmloop
       - name: Let the image's sandbox user (uid 1000) write to the checkout
         run: sudo chown -R 1000:1000 "$GITHUB_WORKSPACE"
-      - name: Run the parity suite twice in compare mode against legacy
+      - name: Run the shard's files twice in compare mode against legacy, with each file's time
         run: >-
           docker run --rm -v "$GITHUB_WORKSPACE:/work" -w /work
           inshop-crm-api-nest-env sh -c
-          'npm ci && npm run parity:api && npm run parity:api'
+          'npm ci && npm run parity:api -- --shard=${{ matrix.shard }}/2 && npm run parity:api -- --shard=${{ matrix.shard }}/2'
 
   parity-e2e:
     runs-on: ubuntu-latest
