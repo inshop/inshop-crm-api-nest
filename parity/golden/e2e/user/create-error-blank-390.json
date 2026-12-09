@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "rows": [
+      "screen:user:create-errors"
+    ],
+    "screen": "user",
+    "state": "create-error-blank",
+    "test": "[P:screen:user:create-errors] every field blank",
+    "width": 390
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/user/create",
+  "texts": [
+    "Roxanne Doyle",
+    "Add user",
+    "username: This value should not be blank. password: This value should not be blank. name: This value should not be blank. email: This value should not be blank. language: This value should not be null.",
+    "​",
+    "Name",
+    "This value should not be blank.",
+    "​",
+    "Email",
+    "This value should not be blank.",
+    "​",
+    "Password",
+    "​",
+    "Groups",
+    "​",
+    "Language",
+    "This value should not be null.",
+    "Is active",
+    "SUBMIT",
+    "BACK TO LIST",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}

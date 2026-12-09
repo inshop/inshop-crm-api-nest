@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "rows": [
+      "screen:user:edit-errors"
+    ],
+    "screen": "user",
+    "state": "edit-error-email-taken",
+    "test": "[P:screen:user:edit-errors] email already taken",
+    "width": 390
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/user/2/update",
+  "texts": [
+    "Roxanne Doyle",
+    "Edit user \"User 02\"",
+    "username: This value is already used. username: This value is not a valid email address.",
+    "​",
+    "Name",
+    "​",
+    "Email",
+    "This value is not a valid email address.",
+    "​",
+    "Password",
+    "​",
+    "Groups",
+    "Demo",
+    "​",
+    "Language",
+    "Is active",
+    "SUBMIT",
+    "BACK TO LIST",
+    "SHOW",
+    "DELETE",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}

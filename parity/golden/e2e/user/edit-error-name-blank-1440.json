@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "rows": [
+      "screen:user:edit-errors"
+    ],
+    "screen": "user",
+    "state": "edit-error-name-blank",
+    "test": "[P:screen:user:edit-errors] name blank",
+    "width": 1440
+  },
+  "origin": "<admin_origin:1>",
+  "path": "/user/2/update",
+  "texts": [
+    "Dashboard",
+    "Calendar",
+    "Clients",
+    "Projects",
+    "Tasks",
+    "Documents",
+    "Contacts",
+    "Dictionaries",
+    "Users",
+    "Maintenance",
+    "Inshop CRM",
+    "Roxanne Doyle",
+    "Edit user \"\"",
+    "name: This value should not be blank.",
+    "​",
+    "Name",
+    "This value should not be blank.",
+    "​",
+    "Email",
+    "​",
+    "Password",
+    "​",
+    "Groups",
+    "Demo",
+    "​",
+    "Language",
+    "Is active",
+    "SUBMIT",
+    "BACK TO LIST",
+    "SHOW",
+    "DELETE",
+    "2024, Inshop CRM , v3.0.1",
+    "Powered by Inshop Group"
+  ],
+  "title": "Homepage title - v2"
+}
