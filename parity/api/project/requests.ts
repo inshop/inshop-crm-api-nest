@@ -8,12 +8,14 @@ export function send(
   method: Method,
   path: string,
   body?: unknown,
+  headers?: Record<string, string>,
 ): Promise<Response> {
   return request(path, {
     method,
     headers: {
       'content-type': 'application/json',
       ...(authorization === undefined ? {} : { authorization }),
+      ...headers,
     },
     ...(body === undefined ? {} : { body: JSON.stringify(body) }),
   });

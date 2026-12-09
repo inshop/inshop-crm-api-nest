@@ -10,6 +10,8 @@ export interface WriteCase {
   /** The item the request names; left out for a request on the collection. */
   id?: number;
   body?: unknown;
+  /** Extra request headers, such as `accept-language`. */
+  headers?: Record<string, string>;
   /** Send it as the one role that grants the method instead of group Demo. */
   asRole?: boolean;
 }
@@ -37,14 +39,25 @@ export async function recordWrite(
   resource: Resource,
   title: string,
   authorization: string | undefined,
-  write: { method: Method; id?: number; body?: unknown },
+  write: {
+    method: Method;
+    id?: number;
+    body?: unknown;
+    headers?: Record<string, string>;
+  },
 ): Promise<void> {
   const mark = await historyMark();
   const path =
     write.id === undefined
       ? resource.path
       : `${resource.path}/${String(write.id)}`;
-  const response = await send(authorization, write.method, path, write.body);
+  const response = await send(
+    authorization,
+    write.method,
+    path,
+    write.body,
+    write.headers,
+  );
   await matchesGolden(resource.area, title, response, {
     database: await databaseAfter(
       resource.table,
