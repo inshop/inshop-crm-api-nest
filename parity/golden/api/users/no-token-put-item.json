@@ -1,0 +1,43 @@
+{
+  "database": {
+    "count": 1,
+    "history": [],
+    "user": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": null,
+        "email": "demo",
+        "google_access_token": null,
+        "google_calendar_id": null,
+        "google_calendars": null,
+        "id": 1,
+        "is_active": true,
+        "is_google_sync_enabled": false,
+        "language_id": 1,
+        "name": "Roxanne Doyle",
+        "password": "<password_hash>",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": null,
+        "username": "demo"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /users/{id}.{_format}"
+    ],
+    "test": "no token PUT item [P:api:PUT /users/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "JWT Token not found"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

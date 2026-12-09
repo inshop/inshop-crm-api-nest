@@ -1,0 +1,87 @@
+{
+  "database": {
+    "count": 3,
+    "history": [
+      {
+        "action": "update",
+        "data": "a:1:{s:4:\"name\";s:15:\"Renamed by role\";}",
+        "id": 433,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\User",
+        "object_id": "3",
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "user": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "email": "role@example.com",
+        "google_access_token": null,
+        "google_calendar_id": null,
+        "google_calendars": null,
+        "id": 3,
+        "is_active": true,
+        "is_google_sync_enabled": false,
+        "language_id": 1,
+        "name": "Renamed by role",
+        "password": "<password_hash>",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1",
+        "username": "role@example.com"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /users/{id}.{_format}"
+    ],
+    "test": "update as ROLE_USER_UPDATE [P:api:PUT /users/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/User",
+      "@id": "/users/3",
+      "@type": "User",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "email": "role@example.com",
+      "groups": [
+        {
+          "@id": "/groups/1",
+          "@type": "Group",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Demo",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "id": 3,
+      "isActive": true,
+      "language": {
+        "@id": "/languages/1",
+        "@type": "Language",
+        "createdAt": "2018-07-19T20:31:09+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "English",
+        "updatedAt": "2018-07-19T20:31:12+00:00",
+        "updatedBy": null
+      },
+      "name": "Renamed by role",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1",
+      "username": "role@example.com"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

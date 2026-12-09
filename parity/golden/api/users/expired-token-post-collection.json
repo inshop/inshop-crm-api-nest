@@ -1,0 +1,25 @@
+{
+  "database": {
+    "count": 1,
+    "history": [],
+    "user": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /users.{_format}"
+    ],
+    "test": "expired token POST collection [P:api:POST /users.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

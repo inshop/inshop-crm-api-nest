@@ -1,0 +1,51 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "user": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "email": "created@example.com",
+        "google_access_token": null,
+        "google_calendar_id": null,
+        "google_calendars": null,
+        "id": 2,
+        "is_active": true,
+        "is_google_sync_enabled": false,
+        "language_id": 1,
+        "name": "Created",
+        "password": "<password_hash>",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1",
+        "username": "created@example.com"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /users/{id}.{_format}"
+    ],
+    "test": "update with a blank name as Demo [P:api:PUT /users/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "name: This value should not be blank.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "name"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}
