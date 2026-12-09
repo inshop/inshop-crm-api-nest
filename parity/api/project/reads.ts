@@ -91,7 +91,7 @@ function defineCollection(resource: Resource, reads: Reads): void {
   );
 }
 
-function defineItem(resource: Resource, reads: Reads): void {
+function defineItem(resource: Resource, itemId: number): void {
   const rows = [itemRow(resource, 'GET'), resource.entityRow];
   const tags = rows.map((row) => `[P:${row}]`).join(' ');
   const unknown = `[P:${itemRow(resource, 'GET')}]`;
@@ -115,8 +115,7 @@ function defineItem(resource: Resource, reads: Reads): void {
   };
   for (const action of [undefined, 'SHOW'] as const) {
     const who = actorName(resource, action);
-    it(`item as ${who} ${tags}`, () =>
-      read('item', reads.itemId, tags, action));
+    it(`item as ${who} ${tags}`, () => read('item', itemId, tags, action));
     it(`unknown item as ${who} ${unknown}`, () =>
       read('unknown item', 9999, unknown, action));
   }
@@ -129,6 +128,16 @@ export function defineReads(resource: Resource, reads: Reads): void {
       await reads.seed?.();
     });
     defineCollection(resource, reads);
-    defineItem(resource, reads);
+    defineItem(resource, reads.itemId);
+  });
+}
+
+/**
+ * Item reads only (the item and an unknown item, as Demo and as the granting role), for a resource with no collection reads.
+ * @public Used by the area specs of the sibling tasks; knip does not report it until they merge.
+ */
+export function defineItemReads(resource: Resource, itemId: number): void {
+  describe(`${resource.area} item reads`, () => {
+    defineItem(resource, itemId);
   });
 }
