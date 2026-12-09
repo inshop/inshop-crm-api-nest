@@ -1,0 +1,38 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "user": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /users.{_format}"
+    ],
+    "test": "create without a language in Polish as Demo [P:api:POST /users.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "username: This value is already used.\nlanguage: This value should not be null.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "23bd9dbf-6b9b-41cd-a99e-4844bcf3077f",
+          "message": "This value is already used.",
+          "propertyPath": "username"
+        },
+        {
+          "code": "ad32d13f-c3d4-423b-909a-857b961eb720",
+          "message": "This value should not be null.",
+          "propertyPath": "language"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /users/{id}.{_format}",
+      "entity:User"
+    ],
+    "test": "item as ROLE_USER_SHOW [P:api:GET /users/{id}.{_format}] [P:entity:User]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/User",
+      "@id": "/users/1",
+      "@type": "User",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "email": "demo",
+      "groups": [
+        {
+          "@id": "/groups/1",
+          "@type": "Group",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "id": 1,
+          "isActive": true,
+          "name": "Demo",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "id": 1,
+      "isActive": true,
+      "language": {
+        "@id": "/languages/1",
+        "@type": "Language",
+        "createdAt": "2018-07-19T20:31:09+00:00",
+        "createdBy": "admin",
+        "id": 1,
+        "isActive": true,
+        "name": "English",
+        "updatedAt": "2018-07-19T20:31:12+00:00",
+        "updatedBy": null
+      },
+      "name": "Roxanne Doyle",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null,
+      "username": "demo"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

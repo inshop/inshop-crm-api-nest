@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /users.{_format}"
+    ],
+    "test": "sort order[name]=asc as Demo [P:api:GET /users.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/User",
+      "@id": "/users",
+      "@type": "hydra:Collection",
+      "hydra:member": [
+        {
+          "@id": "/users/2",
+          "@type": "User",
+          "createdAt": "2024-01-10T09:00:00+00:00",
+          "createdBy": null,
+          "email": "alice@example.com",
+          "groups": [
+            {
+              "@id": "/groups/1",
+              "@type": "Group",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Demo",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 2,
+          "isActive": true,
+          "language": {
+            "@id": "/languages/2",
+            "@type": "Language",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 2,
+            "isActive": true,
+            "name": "German",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "name": "Alice Adams",
+          "updatedAt": "2024-01-10T09:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/users/3",
+          "@type": "User",
+          "createdAt": "2024-01-20T09:00:00+00:00",
+          "createdBy": null,
+          "email": "bob@example.com",
+          "groups": [
+            {
+              "@id": "/groups/1",
+              "@type": "Group",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Demo",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 3,
+          "isActive": true,
+          "language": {
+            "@id": "/languages/3",
+            "@type": "Language",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 3,
+            "isActive": true,
+            "name": "Polish",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "name": "Bob Brown",
+          "updatedAt": "2024-01-20T09:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/users/4",
+          "@type": "User",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "email": "carol@example.com",
+          "groups": [
+            {
+              "@id": "/groups/1",
+              "@type": "Group",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Demo",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 4,
+          "isActive": true,
+          "language": {
+            "@id": "/languages/4",
+            "@type": "Language",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 4,
+            "isActive": true,
+            "name": "Ukrainian",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "name": "Carol Clark",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/users/5",
+          "@type": "User",
+          "createdAt": "2024-02-01T09:00:00+00:00",
+          "createdBy": null,
+          "email": "dave@example.com",
+          "groups": [
+            {
+              "@id": "/groups/1",
+              "@type": "Group",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Demo",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 5,
+          "isActive": true,
+          "language": {
+            "@id": "/languages/1",
+            "@type": "Language",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "English",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "name": "Dave Dunn",
+          "updatedAt": "2024-02-01T09:00:00+00:00",
+          "updatedBy": null
+        },
+        {
+          "@id": "/users/1",
+          "@type": "User",
+          "createdAt": "2024-01-15T10:00:00+00:00",
+          "createdBy": null,
+          "email": "demo",
+          "groups": [
+            {
+              "@id": "/groups/1",
+              "@type": "Group",
+              "createdAt": "2024-01-15T10:00:00+00:00",
+              "createdBy": null,
+              "id": 1,
+              "isActive": true,
+              "name": "Demo",
+              "updatedAt": "2024-01-15T10:00:00+00:00",
+              "updatedBy": null
+            }
+          ],
+          "id": 1,
+          "isActive": true,
+          "language": {
+            "@id": "/languages/1",
+            "@type": "Language",
+            "createdAt": "2018-07-19T20:31:09+00:00",
+            "createdBy": "admin",
+            "id": 1,
+            "isActive": true,
+            "name": "English",
+            "updatedAt": "2018-07-19T20:31:12+00:00",
+            "updatedBy": null
+          },
+          "name": "Roxanne Doyle",
+          "updatedAt": "2024-01-15T10:00:00+00:00",
+          "updatedBy": null
+        }
+      ],
+      "hydra:search": {
+        "@type": "hydra:IriTemplate",
+        "hydra:mapping": [
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "createdAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_before]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "updatedAt[strictly_after]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "id[]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "email",
+            "required": false,
+            "variable": "email"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "groups.name",
+            "required": false,
+            "variable": "groups.name"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "id",
+            "required": false,
+            "variable": "order[id]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "name",
+            "required": false,
+            "variable": "order[name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "email",
+            "required": false,
+            "variable": "order[email]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "groups.name",
+            "required": false,
+            "variable": "order[groups.name]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "createdAt",
+            "required": false,
+            "variable": "order[createdAt]"
+          },
+          {
+            "@type": "IriTemplateMapping",
+            "property": "updatedAt",
+            "required": false,
+            "variable": "order[updatedAt]"
+          }
+        ],
+        "hydra:template": "/users{?createdAt[before],createdAt[strictly_before],createdAt[after],createdAt[strictly_after],updatedAt[before],updatedAt[strictly_before],updatedAt[after],updatedAt[strictly_after],id,id[],name,email,groups.name,order[id],order[name],order[email],order[groups.name],order[createdAt],order[updatedAt]}",
+        "hydra:variableRepresentation": "BasicRepresentation"
+      },
+      "hydra:totalItems": 5,
+      "hydra:view": {
+        "@id": "/users?order%5Bname%5D=asc&itemsPerPage=5",
+        "@type": "hydra:PartialCollectionView"
+      }
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

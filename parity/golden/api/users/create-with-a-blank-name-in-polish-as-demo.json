@@ -1,0 +1,38 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "user": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /users.{_format}"
+    ],
+    "test": "create with a blank name in Polish as Demo [P:api:POST /users.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "username: This value is already used.\nname: This value should not be blank.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "23bd9dbf-6b9b-41cd-a99e-4844bcf3077f",
+          "message": "This value is already used.",
+          "propertyPath": "username"
+        },
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "name"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "user": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /users.{_format}"
+    ],
+    "test": "create with a username that is no email as Demo [P:api:POST /users.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "username: This value is not a valid email address.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "bd79c0ab-ddba-46cc-a703-a7a4b08de310",
+          "message": "This value is not a valid email address.",
+          "propertyPath": "username"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

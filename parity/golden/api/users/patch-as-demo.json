@@ -1,0 +1,39 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "user": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "email": "created@example.com",
+        "google_access_token": null,
+        "google_calendar_id": null,
+        "google_calendars": null,
+        "id": 2,
+        "is_active": true,
+        "is_google_sync_enabled": false,
+        "language_id": 1,
+        "name": "Created",
+        "password": "<password_hash>",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1",
+        "username": "created@example.com"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:GET /users/{id}.{_format}"
+    ],
+    "test": "patch as Demo [P:api:GET /users/{id}.{_format}]"
+  },
+  "response": {
+    "body": "<!DOCTYPE html>\n<html>\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\" />\n    <title>An Error Occurred: Method Not Allowed</title>\n    <style>body { background-color: #fff; color: #222; font: 16px/1.5 -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif; margin: 0; }\n.container { margin: 30px; max-width: 600px; }\nh1 { color: #dc3545; font-size: 24px; }\nh2 { font-size: 18px; }</style>\n</head>\n<body>\n<div class=\"container\">\n    <h1>Oops! An Error Occurred</h1>\n    <h2>The server returned a \"405 Method Not Allowed\".</h2>\n\n    <p>\n        Something is broken. Please let us know what you were doing when this error occurred.\n        We will fix it as soon as possible. Sorry for any inconvenience caused.\n    </p>\n</div>\n</body>\n</html>",
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "text/html; charset=UTF-8"
+    },
+    "status": 405
+  }
+}

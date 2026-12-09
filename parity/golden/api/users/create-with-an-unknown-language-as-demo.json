@@ -1,0 +1,26 @@
+{
+  "database": {
+    "count": 3,
+    "history": [],
+    "user": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /users.{_format}"
+    ],
+    "test": "create with an unknown language as Demo [P:api:POST /users.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Item not found for \"/languages/9999\".",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 400
+  }
+}
