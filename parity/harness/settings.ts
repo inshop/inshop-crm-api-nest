@@ -1,4 +1,4 @@
-import { tmpdir } from 'node:os';
+import { availableParallelism, tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const TARGETS = ['legacy', 'new'] as const;
@@ -14,6 +14,7 @@ export interface ParitySettings {
   legacyPort: number;
   databasePort: number;
   mailPort: number;
+  phpWorkers: number;
   legacyDatabase: string;
   newUrl: string;
   newDatabase: string;
@@ -49,6 +50,22 @@ function readPort(
     throw new Error(
       `${name} must be an integer from 1 to ${String(MAX_PORT)}, got "${raw}"`,
     );
+  }
+  return value;
+}
+
+function readCount(
+  env: NodeJS.ProcessEnv,
+  name: string,
+  fallback: number,
+): number {
+  const raw = env[name];
+  if (raw === undefined || raw === '') {
+    return fallback;
+  }
+  const value = Number(raw);
+  if (!Number.isInteger(value) || value < 1) {
+    throw new Error(`${name} must be an integer of at least 1, got "${raw}"`);
   }
   return value;
 }
@@ -97,6 +114,7 @@ export function readParitySettings(
     legacyPort: readPort(env, 'PARITY_LEGACY_PORT', 8088),
     databasePort: readPort(env, 'PARITY_DB_PORT', 55432),
     mailPort: readPort(env, 'PARITY_MAIL_PORT', 2525),
+    phpWorkers: readCount(env, 'PARITY_PHP_WORKERS', availableParallelism()),
     legacyDatabase: readText(
       env,
       'PARITY_LEGACY_DATABASE',

@@ -5,6 +5,7 @@
   "testMatch": ["<rootDir>/parity/api/**/*.spec.ts"],
   "testPathIgnorePatterns": ["\\.unit\\.spec\\.ts$"],
   "maxWorkers": 1,
+  "slowTestThreshold": 0,
   "extensionsToTreatAsEsm": [".ts"],
   "moduleNameMapper": { "^(\\.{1,2}/.*)\\.js$": "$1" },
   "transform": {

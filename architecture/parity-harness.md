@@ -4,11 +4,13 @@ The parity harness records what the legacy API does and compares it with what th
 
 ## Settings and target
 
-Every setting and its default is in `parity/harness/settings.ts` and listed in `.env.example`. `PARITY_TARGET` (`legacy` or `new`, default `legacy`) picks the base URL and the database the tests use (`parity/harness/target.ts`); `new` is this repository's API. `PARITY_MODE` is `compare` (default) or `record`. `PARITY_ADMIN_TARGET` (`legacy` or `new`, default `legacy`) picks the admin URL the browser tests open (`adminBaseUrl` in `target.ts`); `PARITY_LEGACY_ADMIN_DIR`, `PARITY_LEGACY_NODE_BIN`, `PARITY_ADMIN_PORT`, `PARITY_NEW_ADMIN_URL` and `PARITY_SCREENSHOT_TOLERANCE` are the admin and browser settings, used by [parity e2e](parity-e2e.md).
+Every setting and its default is in `parity/harness/settings.ts` and listed in `.env.example`. `PARITY_TARGET` (`legacy` or `new`, default `legacy`) picks the base URL and the database the tests use (`parity/harness/target.ts`); `new` is this repository's API. `PARITY_MODE` is `compare` (default) or `record`. `PARITY_PHP_WORKERS` (a whole number of at least 1, default one per CPU, `os.availableParallelism()`) is the size of the legacy php-fpm pool. `PARITY_ADMIN_TARGET` (`legacy` or `new`, default `legacy`) picks the admin URL the browser tests open (`adminBaseUrl` in `target.ts`); `PARITY_LEGACY_ADMIN_DIR`, `PARITY_LEGACY_NODE_BIN`, `PARITY_ADMIN_PORT`, `PARITY_NEW_ADMIN_URL` and `PARITY_SCREENSHOT_TOLERANCE` are the admin and browser settings, used by [parity e2e](parity-e2e.md).
 
 ## Start
 
 `npm run parity:up` (`stack/up.ts`) starts PostgreSQL and restores the snapshot, starts the stubs, and for the legacy target php-fpm8.1 and nginx serving `/opt/legacy/api/public` (copied under `PARITY_RUN_DIR`, so `/opt/legacy` is never written). The legacy `.env` values plus the test settings (`DATABASE_URL`, the test JWT keypair in `parity/fixtures/jwt/`, `MAILER_DSN` on the mail stub) are built in `stack/legacy.ts`. With the admin on (`npm run parity:up` and the e2e setup; `parity:api` leaves it off), `stack/admin.ts` copies `/opt/legacy/admin` into `PARITY_RUN_DIR/legacy-admin`, builds it with the legacy Node (`PARITY_LEGACY_NODE_BIN`, Node 16: the Nuxt 2 webpack 4 build fails on newer Node) and serves it with `nuxt start` on `PARITY_ADMIN_PORT`, with `NUXT_ENV_API_PROXY_URL` set to the target API. Nuxt inlines the `NUXT_ENV_*` values at build, so the build is kept in the copy with a stamp of those values and made again when they change. `npm run parity:down` stops every process by its pid file.
+
+php-fpm runs a static pool of `PARITY_PHP_WORKERS` workers (`writePhpFpmConfig`). The access matrix is one file that takes most of a pass (about 500 s of about 595 s in a measured pass of 35 files), and it sends its reads, POSTs and PUTs all at once, which a fixed pool of 2 serves two at a time; the pool follows the machine's CPUs instead, and no recorded request changes.
 
 Once nginx listens, `startLegacy` makes one refused `POST /login` (wrong password, so it writes nothing), so the legacy builds its prod cache, firewall and database connection before the first test, not inside a test's timeout. (`bin/console cache:warmup` is not used: on the frozen clock it never returns.)
 
@@ -20,6 +22,10 @@ The stack differs from the legacy's own setup in two places, both in `stack/lega
 Every process (PostgreSQL, php-fpm, nginx, the admin build and server, every `php bin/console` call, the stubs) is started through `stack/processes.ts`, which adds the environment of `stack/clock.ts`: libfaketime freezes wall time at `PARITY_CLOCK`, so all of them run on the same fixed instant.
 
 The suite hooks are in `parity/jest.config.json`: `suite-setup.ts` (refuse a record run on another target, then `up`), `suite-teardown.ts` (`down`) and `file-setup.ts` (before each test file: restore the snapshot and clear the mail inbox; after it: close the database connection).
+
+## CI
+
+Job `parity-api` is a matrix of 2 shards on Jest's `--shard` (`--shard=<n>/2`). Each shard builds the image, starts its own legacy stack in its own container and runs its share of the files twice in compare mode, so every file passes two compare passes in a row (rule 5 of Part 1 of ARCHITECTURE.md). The matrix keeps the job id `parity-api`. The job names no test file or folder: Jest assigns every spec file matched by `testMatch` (`parity/api/**/*.spec.ts`) to a shard by itself, so a new recording needs no edit to `.github/workflows/ci.yml`. `slowTestThreshold` is 0 in `parity/jest.config.json`, so Jest's reporter prints `PASS <file> (<n> s)` for every file in each shard's job log and a slow run shows where the time goes. Job `checks` runs `parity:api` once, unsharded.
 
 ## Snapshot
 

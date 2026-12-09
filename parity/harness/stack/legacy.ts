@@ -80,7 +80,7 @@ daemonize = no
 [www]
 listen = ${phpSocket(settings)}
 pm = static
-pm.max_children = 2
+pm.max_children = ${String(settings.phpWorkers)}
 clear_env = no
 catch_workers_output = yes
 `,

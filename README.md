@@ -35,13 +35,13 @@ Each check is its own command, listed in `.swarmloop.json` in this order and run
 | `npm run knip`            | No unused files, exports or dependencies.                                                                                                                          |
 | `npm run build`           | `nest build` compiles the app to `dist/`.                                                                                                                          |
 | `npm run smoke`           | Builds the app with `npm run build`, starts `dist/main.js` with a temporary PostgreSQL and checks it answers.                                                      |
-| `npm run parity:api`      | Runs the recorded parity tests in compare mode against the legacy API; job `parity-api` runs it twice.                                                             |
+| `npm run parity:api`      | Runs the recorded parity tests in compare mode against the legacy API; job `parity-api` runs it in two Jest shards, each running its files twice.                  |
 | `npm run parity:e2e`      | Runs the recorded browser tests in compare mode against the legacy admin at two widths; job `parity-e2e` runs it twice and uploads the diff images on a failure.   |
 | `npm run parity:coverage` | Works out the status of each row of `docs/PARITY.md` from the goldens; fails on a dump route with no row, a golden id with no row, or an absent row with a golden. |
 
 ## Parity commands
 
-The parity suite runs against the legacy API from `/opt/legacy/api` and the legacy admin from `/opt/legacy/admin`. The CI job `parity-api` runs `npm run parity:api` twice and the job `parity-e2e` runs `npm run parity:e2e` twice (see [architecture/parity-e2e.md](architecture/parity-e2e.md)).
+The parity suite runs against the legacy API from `/opt/legacy/api` and the legacy admin from `/opt/legacy/admin`. The CI job `parity-api` runs `npm run parity:api` in two Jest shards, each running its files twice, and the job `parity-e2e` runs `npm run parity:e2e` twice (see [architecture/parity-e2e.md](architecture/parity-e2e.md)).
 
 | Command                     | What it does                                                                                            |
 | --------------------------- | ------------------------------------------------------------------------------------------------------- |
