@@ -1,0 +1,33 @@
+{
+  "database": {
+    "count": 93,
+    "history": [],
+    "role": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /roles.{_format}"
+    ],
+    "test": "create without a role in Polish as Demo [P:api:POST /roles.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/ConstraintViolationList",
+      "@type": "ConstraintViolationList",
+      "hydra:description": "role: This value should not be blank.",
+      "hydra:title": "An error occurred",
+      "violations": [
+        {
+          "code": "c1051bb4-d103-4f74-8988-acbcafc7fdc3",
+          "message": "This value should not be blank.",
+          "propertyPath": "role"
+        }
+      ]
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 422
+  }
+}

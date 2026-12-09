@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /languages/{id}.{_format}",
+      "entity:Language"
+    ],
+    "test": "item as Demo [P:api:GET /languages/{id}.{_format}] [P:entity:Language]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Access Denied.",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 403
+  }
+}

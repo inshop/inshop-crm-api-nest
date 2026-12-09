@@ -134,7 +134,6 @@ export function defineReads(resource: Resource, reads: Reads): void {
 
 /**
  * Item reads only (the item and an unknown item, as Demo and as the granting role), for a resource with no collection reads.
- * @public Used by the area specs of the sibling tasks; knip does not report it until they merge.
  */
 export function defineItemReads(resource: Resource, itemId: number): void {
   describe(`${resource.area} item reads`, () => {

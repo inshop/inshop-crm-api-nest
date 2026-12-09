@@ -1,0 +1,37 @@
+{
+  "database": {
+    "count": 7,
+    "history": [],
+    "language": [
+      {
+        "code": "en",
+        "created_at": "2018-07-19T20:31:09",
+        "created_by": "admin",
+        "id": 1,
+        "is_active": true,
+        "name": "English",
+        "updated_at": "2018-07-19T20:31:12",
+        "updated_by": null
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:PUT /languages/{id}.{_format}"
+    ],
+    "test": "update as Demo [P:api:PUT /languages/{id}.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Error",
+      "@type": "hydra:Error",
+      "hydra:description": "Access Denied.",
+      "hydra:title": "An error occurred"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 403
+  }
+}

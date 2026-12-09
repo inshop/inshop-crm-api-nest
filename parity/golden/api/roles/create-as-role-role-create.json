@@ -1,0 +1,66 @@
+{
+  "database": {
+    "count": 93,
+    "history": [
+      {
+        "action": "create",
+        "data": "a:4:{s:2:\"id\";s:2:\"93\";s:4:\"name\";s:7:\"Created\";s:4:\"role\";s:15:\"ROLE_PARITY_TWO\";s:8:\"isActive\";s:3:\"yes\";}",
+        "id": 431,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\Role",
+        "object_id": "93",
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "role": [
+      {
+        "created_at": "2024-01-15T10:00:00",
+        "created_by": "1",
+        "id": 93,
+        "is_active": true,
+        "module_id": 19,
+        "name": "Created",
+        "role": "ROLE_PARITY_TWO",
+        "updated_at": "2024-01-15T10:00:00",
+        "updated_by": "1"
+      }
+    ]
+  },
+  "meta": {
+    "rows": [
+      "api:POST /roles.{_format}"
+    ],
+    "test": "create as ROLE_ROLE_CREATE [P:api:POST /roles.{_format}]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Role",
+      "@id": "/roles/93",
+      "@type": "Role",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": "1",
+      "id": 93,
+      "isActive": true,
+      "module": {
+        "@id": "/modules/19",
+        "@type": "Module",
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "isActive": true,
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "name": "Created",
+      "role": "ROLE_PARITY_TWO",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": "1"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8",
+      "location": "/roles/93"
+    },
+    "status": 201
+  }
+}
