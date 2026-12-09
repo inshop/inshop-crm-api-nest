@@ -1,0 +1,25 @@
+{
+  "database": {
+    "count": 7,
+    "history": [],
+    "language": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /languages.{_format}"
+    ],
+    "test": "bad token POST collection [P:api:POST /languages.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Invalid JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}

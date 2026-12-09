@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "rows": [
+      "api:GET /roles/{id}.{_format}",
+      "entity:Role"
+    ],
+    "test": "item as ROLE_ROLE_SHOW [P:api:GET /roles/{id}.{_format}] [P:entity:Role]"
+  },
+  "response": {
+    "body": {
+      "@context": "/contexts/Role",
+      "@id": "/roles/90",
+      "@type": "Role",
+      "createdAt": "2024-01-15T10:00:00+00:00",
+      "createdBy": null,
+      "id": 90,
+      "isActive": true,
+      "module": {
+        "@id": "/modules/19",
+        "@type": "Module",
+        "createdAt": "2024-01-15T10:00:00+00:00",
+        "createdBy": null,
+        "isActive": true,
+        "updatedAt": "2024-01-15T10:00:00+00:00",
+        "updatedBy": null
+      },
+      "name": "Search",
+      "role": "ROLE_OTHER_SEARCH",
+      "updatedAt": "2024-01-15T10:00:00+00:00",
+      "updatedBy": null
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/ld+json; charset=utf-8"
+    },
+    "status": 200
+  }
+}

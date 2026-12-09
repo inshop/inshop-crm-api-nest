@@ -1,0 +1,31 @@
+{
+  "database": {
+    "count": 92,
+    "history": [
+      {
+        "action": "remove",
+        "data": "a:1:{s:4:\"name\";s:16:\"Renamed (ID: 92)\";}",
+        "id": 434,
+        "logged_at": "2024-01-15T10:00:00",
+        "object_class": "App\\Entity\\Role",
+        "object_id": null,
+        "username": "demo",
+        "version": 1705312800
+      }
+    ],
+    "role": []
+  },
+  "meta": {
+    "rows": [
+      "api:DELETE /roles/{id}.{_format}"
+    ],
+    "test": "delete as Demo [P:api:DELETE /roles/{id}.{_format}]"
+  },
+  "response": {
+    "body": "",
+    "headers": {
+      "cache-control": "no-cache, private"
+    },
+    "status": 204
+  }
+}

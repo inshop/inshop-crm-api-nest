@@ -1,0 +1,25 @@
+{
+  "database": {
+    "count": 91,
+    "history": [],
+    "role": []
+  },
+  "meta": {
+    "rows": [
+      "api:POST /roles.{_format}"
+    ],
+    "test": "expired token POST collection [P:api:POST /roles.{_format}]"
+  },
+  "response": {
+    "body": {
+      "code": 401,
+      "message": "Expired JWT Token"
+    },
+    "headers": {
+      "cache-control": "no-cache, private",
+      "content-type": "application/json",
+      "www-authenticate": "Bearer"
+    },
+    "status": 401
+  }
+}
